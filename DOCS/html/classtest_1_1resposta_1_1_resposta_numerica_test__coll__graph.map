@@ -1,0 +1,7 @@
+<map id="test.resposta.RespostaNumericaTest" name="test.resposta.RespostaNumericaTest">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,188,244,215"/>
+<area shape="rect" id="Node000002" href="$classclasses_1_1pregunta_1_1_pregunta_numerica.html" title="Representació d&#39;una pregunta numèrica." alt="" coords="36,81,213,124"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="127,138,127,189,122,187,122,141"/>
+<area shape="rect" id="Node000003" href="$classclasses_1_1pregunta_1_1_pregunta.html" title="Representació abstracta d&#39;una pregunta qualsevol." alt="" coords="36,5,213,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="126,45,127,82,122,81,123,50"/>
+</map>

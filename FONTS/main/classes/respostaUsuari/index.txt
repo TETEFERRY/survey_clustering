@@ -1,0 +1,30 @@
+================================================================================
+DIRECTORI RESPOSTAUSUARI
+================================================================================
+
+Aquest directori conte la classe que representa la resposta completa d'un
+usuari a una enquesta.
+
+FITXER:
+
+  RespostaUsuari.java
+    Representacio de totes les respostes d'un usuari a una enquesta.
+    
+    Atributs principals:
+    - Identificador de l'usuari
+    - Enquesta a la qual respon
+    - Llista de respostes a cada pregunta
+    
+    Funcionalitats:
+    - Afegir respostes a preguntes
+    - Validar que totes les preguntes obligatories tenen resposta
+    - Obtenir respostes especifiques
+    - Exportar/importar des de CSV
+    - Normalitzar dades per clustering
+
+NOTES:
+  - Una RespostaUsuari conte tantes respostes com preguntes te l'enquesta
+  - Les preguntes opcionals poden quedar sense resposta
+  - S'utilitza per l'analisi de clustering
+
+================================================================================

@@ -1,0 +1,20 @@
+Numerica;Edat;obligatoria
+QualitativaNoOrdenada;Gènere;opcional;Home;Dona;Altre;Prefereixo no dir-ho
+Numerica;Alçada (cm);opcional
+Numerica;Pes (kg);opcional
+QualitativaOrdenada;Hores de son per nit;obligatoria;Menys de 5h;5-6h;6-7h;7-8h;Més de 8h
+QualitativaOrdenada;Dies d'exercici per setmana;obligatoria;0;1-2;3-4;5-6;7
+QualitativaNoOrdenada;Tipus d'exercici preferit;opcional;Cardio;Peses;Ioga;Esports d'equip;Cap
+Numerica;Gots d'aigua al dia;opcional
+QualitativaNoOrdenada;Fumes?;obligatoria;Sí;No;Ocasionalment
+QualitativaOrdenada;Consum d'alcohol per setmana;opcional;Mai;1-2 cops;3-5 cops;6+ cops
+QualitativaNoOrdenada;Dieta principal;opcional;Omnívora;Vegetariana;Vegana;Pescetariana;Sense gluten
+QualitativaOrdenada;Menjar ràpid per setmana;obligatoria;Mai;1 cop;2-3 cops;4-5 cops;Cada dia
+QualitativaNoOrdenada;Prens suplements vitamínics?;opcional;Sí;No
+Numerica;Hores davant pantalla al dia;opcional
+QualitativaOrdenada;Nivell d'estrès diari;obligatoria;Molt baix;Baix;Moderat;Alt;Molt alt
+QualitativaNoOrdenada;Practiques meditació o mindfulness?;opcional;Sí, diàriament;Sí, ocasionalment;No
+Numerica;Visites al metge l'últim any;opcional
+QualitativaNoOrdenada;Tens malalties cròniques?;opcional;Sí;No;Prefereixo no dir-ho
+QualitativaOrdenada;Qualitat del son;obligatoria;Molt dolenta;Dolenta;Regular;Bona;Molt bona
+QualitativaNoOrdenada;Esmorzar diari?;obligatoria;Sí, sempre;Sovint;Rarament;Mai

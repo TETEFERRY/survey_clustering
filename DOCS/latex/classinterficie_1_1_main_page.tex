@@ -1,0 +1,340 @@
+\doxysection{Referència de la Classe interficie.\+Main\+Page}
+\hypertarget{classinterficie_1_1_main_page}{}\label{classinterficie_1_1_main_page}\index{interficie.MainPage@{interficie.MainPage}}
+
+
+Vista de la pàgina principal.  
+
+
+
+
+Diagrama d\textquotesingle{}Herència per a interficie.\+Main\+Page\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=179pt]{classinterficie_1_1_main_page__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Diagrama de col·laboració per a interficie.\+Main\+Page\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classinterficie_1_1_main_page__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Mètodes públics}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classinterficie_1_1_main_page_ab3bf07a933bb10f5b8b3b01d03f17050}{Main\+Page}} ()
+\begin{DoxyCompactList}\small\item\em Constructor principal de la vista \doxylink{classinterficie_1_1_main_page}{Main\+Page}. Inicialitza tota la vista, inicialitzant els paràmetres i cridant a totes les funcions per generar la UI. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Mètodes Privats}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classinterficie_1_1_main_page_a47826a23ebe0fb4496188fdbf572d1e6}{initialize\+UI}} ()
+\begin{DoxyCompactList}\small\item\em Genera les diferents seccions de la interfície. \end{DoxyCompactList}\item 
+HBox \mbox{\hyperlink{classinterficie_1_1_main_page_a5e5c54ed4ed0d7873ae0e2a8efca26e4}{create\+Top\+Bar}} ()
+\begin{DoxyCompactList}\small\item\em Genera la part superior de la interfície. Només afegeix l\textquotesingle{}usuari que ha fet login i la lògica necessària per fer logout. \end{DoxyCompactList}\item 
+VBox \mbox{\hyperlink{classinterficie_1_1_main_page_a1f16215c29af42c7fc70318381f16eb5}{create\+Center\+Content}} ()
+\begin{DoxyCompactList}\small\item\em Genera el contingut del centre de la pantalla. Conté el títol de la secció, els botons per crear enquestes o importar-\/les i el llistat d\textquotesingle{}enquestes per gestionar. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_main_page_a50add7844538b15a333a9e80780ae55b}{navigate\+Menu\+Creacio}} (String eq)
+\begin{DoxyCompactList}\small\item\em Canvia a la vista \doxylink{classinterficie_1_1_creacio_view}{Creacio\+View}. Es crida quan l\textquotesingle{}usuari prem el botó Crear Nova Enquesta. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_main_page_af15480b0e20e05b0e047854f8d673bdc}{importar\+Enquesta}} ()
+\begin{DoxyCompactList}\small\item\em Lògica per seleccionar quina enquesta es vol importar. Es mostra un pop-\/up amb el llistat de les possibles enquestes que es poden importar. Hi han botons per importar les enquestes i un per cancel·lar la operació. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_main_page_ab842dd367205e96bd3ecdc864006b390}{crear\+\_\+llistat}} ()
+\begin{DoxyCompactList}\small\item\em Genera el llistat d\textquotesingle{}enquestes que l\textquotesingle{}usuari pot gestionar. S\textquotesingle{}afegeixen botons a cada enquesta per modificar, eliminar i exportar. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_main_page_a200c25bebde12c53b44010a03d8cf69a}{eliminar\+Enquesta}} (String nom\+\_\+e)
+\begin{DoxyCompactList}\small\item\em Elimina una enquesta d\textquotesingle{}un usuari. Al prèmer el botó eliminar d\textquotesingle{}una enquesta es mostra un pop-\/up on es pregunta a l\textquotesingle{}usuari si està segur que vol eliminar aquella enquesta. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_main_page_a28c54d6206bd00e457f98225fb3adab3}{exportar\+Enquesta}} (String nom\+\_\+e)
+\begin{DoxyCompactList}\small\item\em Exporta una enquesta d\textquotesingle{}un usuari. Al prèmer el botó exportar es mostra un pop-\/up informatiu si s\textquotesingle{}ha realitzat l\textquotesingle{}acció correctament. En cas contrari es mostra un pop-\/up d\textquotesingle{}error. \end{DoxyCompactList}\item 
+HBox \mbox{\hyperlink{classinterficie_1_1_main_page_a870bc671f59675e4455272e3eb59a112}{create\+Navigation\+Bar}} ()
+\begin{DoxyCompactList}\small\item\em Crea la barra de navegació inferior. S\textquotesingle{}utilitza per navegar entre aquesta vista i la de gestió de respostes i anàlisi. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_main_page_a3a9359322a53c6736d9f4af284ec6b71}{navigate\+To\+Analisi\+View}} ()
+\begin{DoxyCompactList}\small\item\em Canvia a la vista Analisi\+View. Es crida quan l\textquotesingle{}usuari prem el botó inferior Anàlisi. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_main_page_a92929114ceb0735c1963f2ae76960a8a}{navigate\+To\+Gestio\+Respostes\+View}} ()
+\begin{DoxyCompactList}\small\item\em Canvia a la vista \doxylink{classinterficie_1_1_gestio_respostes_view}{Gestio\+Respostes\+View} Es crida quan l\textquotesingle{}usuari prem el botó inferior Respostes. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_main_page_a2a0936fb901ae2f30a44a7c658e74912}{handle\+Logout}} ()
+\begin{DoxyCompactList}\small\item\em Gestiona el log out de l\textquotesingle{}usuari actual. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_main_page_aa5dbc8ba77f9bf2ea032e0c0d50f25b1}{navigate\+To\+Login}} ()
+\begin{DoxyCompactList}\small\item\em Canvia a la vista \doxylink{classinterficie_1_1_login_view}{Login\+View} Es crida quan l\textquotesingle{}usuari actual fa logout. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_main_page_a86dcfc794fd5a83a02d7ba8c98d3ac76}{navigate\+To\+Gestionar\+Usuaris}} ()
+\begin{DoxyCompactList}\small\item\em Navega a la vista de gestió d\textquotesingle{}usuaris (només Admin) \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_main_page_ae3982c43f823c45195b1dd6c37127881}{mostra\+Alerta\+Error}} (String titol, String missatge)
+\begin{DoxyCompactList}\small\item\em Mostra un pop-\/up d\textquotesingle{}error. L\textquotesingle{}usuari no pot fer res més que acceptar l\textquotesingle{}error. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Atributs Privats}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classinterficie_1_1_session_manager}{Session\+Manager}} \mbox{\hyperlink{classinterficie_1_1_main_page_a65880859a2a7665bc1dc83f298c4c2bb}{session\+Manager}}
+\item 
+\mbox{\hyperlink{classcontroladors_1_1_controlador_presentacio}{Controlador\+Presentacio}} \mbox{\hyperlink{classinterficie_1_1_main_page_aa99aeac4ddacd053fc222e18542d7303}{controlador\+Presentacio}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Descripció Detallada}
+Vista de la pàgina principal. 
+
+\begin{DoxyVerb}   Permet a l'usuari gestionar les seves enquestes.
+   L'usuari pot crear una enquesta nova, importar una ja feta i
+   modificar, eliminar o exportar les seves.
+\end{DoxyVerb}
+ \begin{DoxyAuthor}{Autor}
+Adrián Rodríguez 
+\end{DoxyAuthor}
+
+
+\doxysubsection{Documentació del Constructor i el Destructor}
+\Hypertarget{classinterficie_1_1_main_page_ab3bf07a933bb10f5b8b3b01d03f17050}\index{interficie.MainPage@{interficie.MainPage}!MainPage@{MainPage}}
+\index{MainPage@{MainPage}!interficie.MainPage@{interficie.MainPage}}
+\doxysubsubsection{\texorpdfstring{MainPage()}{MainPage()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_main_page_ab3bf07a933bb10f5b8b3b01d03f17050} 
+interficie.\+Main\+Page.\+Main\+Page (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Constructor principal de la vista \doxylink{classinterficie_1_1_main_page}{Main\+Page}. Inicialitza tota la vista, inicialitzant els paràmetres i cridant a totes les funcions per generar la UI. 
+
+\begin{DoxyPostcond}{Postcondició}
+Interfície construida. 
+\end{DoxyPostcond}
+
+
+\doxysubsection{Documentació de les Funcions Membre}
+\Hypertarget{classinterficie_1_1_main_page_ab842dd367205e96bd3ecdc864006b390}\index{interficie.MainPage@{interficie.MainPage}!crear\_llistat@{crear\_llistat}}
+\index{crear\_llistat@{crear\_llistat}!interficie.MainPage@{interficie.MainPage}}
+\doxysubsubsection{\texorpdfstring{crear\_llistat()}{crear\_llistat()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_main_page_ab842dd367205e96bd3ecdc864006b390} 
+void interficie.\+Main\+Page.\+crear\+\_\+llistat (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Genera el llistat d\textquotesingle{}enquestes que l\textquotesingle{}usuari pot gestionar. S\textquotesingle{}afegeixen botons a cada enquesta per modificar, eliminar i exportar. 
+
+\Hypertarget{classinterficie_1_1_main_page_a1f16215c29af42c7fc70318381f16eb5}\index{interficie.MainPage@{interficie.MainPage}!createCenterContent@{createCenterContent}}
+\index{createCenterContent@{createCenterContent}!interficie.MainPage@{interficie.MainPage}}
+\doxysubsubsection{\texorpdfstring{createCenterContent()}{createCenterContent()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_main_page_a1f16215c29af42c7fc70318381f16eb5} 
+VBox interficie.\+Main\+Page.\+create\+Center\+Content (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Genera el contingut del centre de la pantalla. Conté el títol de la secció, els botons per crear enquestes o importar-\/les i el llistat d\textquotesingle{}enquestes per gestionar. 
+
+\begin{DoxyReturn}{Retorna}
+Objecte que conté el descrit anteriorment. 
+\end{DoxyReturn}
+\Hypertarget{classinterficie_1_1_main_page_a870bc671f59675e4455272e3eb59a112}\index{interficie.MainPage@{interficie.MainPage}!createNavigationBar@{createNavigationBar}}
+\index{createNavigationBar@{createNavigationBar}!interficie.MainPage@{interficie.MainPage}}
+\doxysubsubsection{\texorpdfstring{createNavigationBar()}{createNavigationBar()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_main_page_a870bc671f59675e4455272e3eb59a112} 
+HBox interficie.\+Main\+Page.\+create\+Navigation\+Bar (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Crea la barra de navegació inferior. S\textquotesingle{}utilitza per navegar entre aquesta vista i la de gestió de respostes i anàlisi. 
+
+\begin{DoxyReturn}{Retorna}
+L\textquotesingle{}objecte que conté els elements necessaris. 
+\end{DoxyReturn}
+\Hypertarget{classinterficie_1_1_main_page_a5e5c54ed4ed0d7873ae0e2a8efca26e4}\index{interficie.MainPage@{interficie.MainPage}!createTopBar@{createTopBar}}
+\index{createTopBar@{createTopBar}!interficie.MainPage@{interficie.MainPage}}
+\doxysubsubsection{\texorpdfstring{createTopBar()}{createTopBar()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_main_page_a5e5c54ed4ed0d7873ae0e2a8efca26e4} 
+HBox interficie.\+Main\+Page.\+create\+Top\+Bar (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Genera la part superior de la interfície. Només afegeix l\textquotesingle{}usuari que ha fet login i la lògica necessària per fer logout. 
+
+\begin{DoxyReturn}{Retorna}
+Objecte per posar a la part superior. 
+\end{DoxyReturn}
+\Hypertarget{classinterficie_1_1_main_page_a200c25bebde12c53b44010a03d8cf69a}\index{interficie.MainPage@{interficie.MainPage}!eliminarEnquesta@{eliminarEnquesta}}
+\index{eliminarEnquesta@{eliminarEnquesta}!interficie.MainPage@{interficie.MainPage}}
+\doxysubsubsection{\texorpdfstring{eliminarEnquesta()}{eliminarEnquesta()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_main_page_a200c25bebde12c53b44010a03d8cf69a} 
+void interficie.\+Main\+Page.\+eliminar\+Enquesta (\begin{DoxyParamCaption}\item[{String}]{nom\+\_\+e}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Elimina una enquesta d\textquotesingle{}un usuari. Al prèmer el botó eliminar d\textquotesingle{}una enquesta es mostra un pop-\/up on es pregunta a l\textquotesingle{}usuari si està segur que vol eliminar aquella enquesta. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em nom\+\_\+e} & Nom de l\textquotesingle{}enquesta a eliminar. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+L\textquotesingle{}enquesta {\ttfamily nom\+\_\+e} ha d\textquotesingle{}existir a la base de dades i ha de pertànyer a l\textquotesingle{}usuari actual. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+S\textquotesingle{}ha eliminat l\textquotesingle{}enquesta {\ttfamily nom\+\_\+e}. 
+\end{DoxyPostcond}
+\Hypertarget{classinterficie_1_1_main_page_a28c54d6206bd00e457f98225fb3adab3}\index{interficie.MainPage@{interficie.MainPage}!exportarEnquesta@{exportarEnquesta}}
+\index{exportarEnquesta@{exportarEnquesta}!interficie.MainPage@{interficie.MainPage}}
+\doxysubsubsection{\texorpdfstring{exportarEnquesta()}{exportarEnquesta()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_main_page_a28c54d6206bd00e457f98225fb3adab3} 
+void interficie.\+Main\+Page.\+exportar\+Enquesta (\begin{DoxyParamCaption}\item[{String}]{nom\+\_\+e}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Exporta una enquesta d\textquotesingle{}un usuari. Al prèmer el botó exportar es mostra un pop-\/up informatiu si s\textquotesingle{}ha realitzat l\textquotesingle{}acció correctament. En cas contrari es mostra un pop-\/up d\textquotesingle{}error. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em nom\+\_\+e} & Nom de l\textquotesingle{}enquesta a exportar. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+L\textquotesingle{}enquesta {\ttfamily nom\+\_\+e} ha d\textquotesingle{}existir a la base de dades i ha de pertànyer a l\textquotesingle{}usuari actual. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+S\textquotesingle{}ha exportat l\textquotesingle{}enquesta {\ttfamily nom\+\_\+e}. 
+\end{DoxyPostcond}
+\Hypertarget{classinterficie_1_1_main_page_a2a0936fb901ae2f30a44a7c658e74912}\index{interficie.MainPage@{interficie.MainPage}!handleLogout@{handleLogout}}
+\index{handleLogout@{handleLogout}!interficie.MainPage@{interficie.MainPage}}
+\doxysubsubsection{\texorpdfstring{handleLogout()}{handleLogout()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_main_page_a2a0936fb901ae2f30a44a7c658e74912} 
+void interficie.\+Main\+Page.\+handle\+Logout (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Gestiona el log out de l\textquotesingle{}usuari actual. 
+
+\begin{DoxyPostcond}{Postcondició}
+L\textquotesingle{}usuari actual ha deixat de ser l\textquotesingle{}usuari actual. 
+\end{DoxyPostcond}
+\Hypertarget{classinterficie_1_1_main_page_af15480b0e20e05b0e047854f8d673bdc}\index{interficie.MainPage@{interficie.MainPage}!importarEnquesta@{importarEnquesta}}
+\index{importarEnquesta@{importarEnquesta}!interficie.MainPage@{interficie.MainPage}}
+\doxysubsubsection{\texorpdfstring{importarEnquesta()}{importarEnquesta()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_main_page_af15480b0e20e05b0e047854f8d673bdc} 
+void interficie.\+Main\+Page.\+importar\+Enquesta (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Lògica per seleccionar quina enquesta es vol importar. Es mostra un pop-\/up amb el llistat de les possibles enquestes que es poden importar. Hi han botons per importar les enquestes i un per cancel·lar la operació. 
+
+\Hypertarget{classinterficie_1_1_main_page_a47826a23ebe0fb4496188fdbf572d1e6}\index{interficie.MainPage@{interficie.MainPage}!initializeUI@{initializeUI}}
+\index{initializeUI@{initializeUI}!interficie.MainPage@{interficie.MainPage}}
+\doxysubsubsection{\texorpdfstring{initializeUI()}{initializeUI()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_main_page_a47826a23ebe0fb4496188fdbf572d1e6} 
+void interficie.\+Main\+Page.\+initialize\+UI (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Genera les diferents seccions de la interfície. 
+
+\Hypertarget{classinterficie_1_1_main_page_ae3982c43f823c45195b1dd6c37127881}\index{interficie.MainPage@{interficie.MainPage}!mostraAlertaError@{mostraAlertaError}}
+\index{mostraAlertaError@{mostraAlertaError}!interficie.MainPage@{interficie.MainPage}}
+\doxysubsubsection{\texorpdfstring{mostraAlertaError()}{mostraAlertaError()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_main_page_ae3982c43f823c45195b1dd6c37127881} 
+void interficie.\+Main\+Page.\+mostra\+Alerta\+Error (\begin{DoxyParamCaption}\item[{String}]{titol}{, }\item[{String}]{missatge}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Mostra un pop-\/up d\textquotesingle{}error. L\textquotesingle{}usuari no pot fer res més que acceptar l\textquotesingle{}error. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em titol} & Títol de l\textquotesingle{}error. \\
+\hline
+{\em missatge} & Missatge informatiu de l\textquotesingle{}error. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPostcond}{Postcondició}
+L\textquotesingle{}usuari queda informat de l\textquotesingle{}estat actual de l\textquotesingle{}aplicació. 
+\end{DoxyPostcond}
+\Hypertarget{classinterficie_1_1_main_page_a50add7844538b15a333a9e80780ae55b}\index{interficie.MainPage@{interficie.MainPage}!navigateMenuCreacio@{navigateMenuCreacio}}
+\index{navigateMenuCreacio@{navigateMenuCreacio}!interficie.MainPage@{interficie.MainPage}}
+\doxysubsubsection{\texorpdfstring{navigateMenuCreacio()}{navigateMenuCreacio()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_main_page_a50add7844538b15a333a9e80780ae55b} 
+void interficie.\+Main\+Page.\+navigate\+Menu\+Creacio (\begin{DoxyParamCaption}\item[{String}]{eq}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Canvia a la vista \doxylink{classinterficie_1_1_creacio_view}{Creacio\+View}. Es crida quan l\textquotesingle{}usuari prem el botó Crear Nova Enquesta. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em eq} & Nom de l\textquotesingle{}enquesta en el cas en que es vulgui modificar en comptes de crear una nova. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+{\ttfamily eq} ha de ser una enquesta vàlida. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+La vista actual és \doxylink{classinterficie_1_1_creacio_view}{Creacio\+View}. 
+\end{DoxyPostcond}
+\Hypertarget{classinterficie_1_1_main_page_a3a9359322a53c6736d9f4af284ec6b71}\index{interficie.MainPage@{interficie.MainPage}!navigateToAnalisiView@{navigateToAnalisiView}}
+\index{navigateToAnalisiView@{navigateToAnalisiView}!interficie.MainPage@{interficie.MainPage}}
+\doxysubsubsection{\texorpdfstring{navigateToAnalisiView()}{navigateToAnalisiView()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_main_page_a3a9359322a53c6736d9f4af284ec6b71} 
+void interficie.\+Main\+Page.\+navigate\+To\+Analisi\+View (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Canvia a la vista Analisi\+View. Es crida quan l\textquotesingle{}usuari prem el botó inferior Anàlisi. 
+
+\begin{DoxyPostcond}{Postcondició}
+La vista actual és Analisi\+View. 
+\end{DoxyPostcond}
+\Hypertarget{classinterficie_1_1_main_page_a86dcfc794fd5a83a02d7ba8c98d3ac76}\index{interficie.MainPage@{interficie.MainPage}!navigateToGestionarUsuaris@{navigateToGestionarUsuaris}}
+\index{navigateToGestionarUsuaris@{navigateToGestionarUsuaris}!interficie.MainPage@{interficie.MainPage}}
+\doxysubsubsection{\texorpdfstring{navigateToGestionarUsuaris()}{navigateToGestionarUsuaris()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_main_page_a86dcfc794fd5a83a02d7ba8c98d3ac76} 
+void interficie.\+Main\+Page.\+navigate\+To\+Gestionar\+Usuaris (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Navega a la vista de gestió d\textquotesingle{}usuaris (només Admin) 
+
+\begin{DoxyPostcond}{Postcondició}
+La vista actual és \doxylink{classinterficie_1_1_gestionar_usuaris_view}{Gestionar\+Usuaris\+View} 
+\end{DoxyPostcond}
+\Hypertarget{classinterficie_1_1_main_page_a92929114ceb0735c1963f2ae76960a8a}\index{interficie.MainPage@{interficie.MainPage}!navigateToGestioRespostesView@{navigateToGestioRespostesView}}
+\index{navigateToGestioRespostesView@{navigateToGestioRespostesView}!interficie.MainPage@{interficie.MainPage}}
+\doxysubsubsection{\texorpdfstring{navigateToGestioRespostesView()}{navigateToGestioRespostesView()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_main_page_a92929114ceb0735c1963f2ae76960a8a} 
+void interficie.\+Main\+Page.\+navigate\+To\+Gestio\+Respostes\+View (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Canvia a la vista \doxylink{classinterficie_1_1_gestio_respostes_view}{Gestio\+Respostes\+View} Es crida quan l\textquotesingle{}usuari prem el botó inferior Respostes. 
+
+\begin{DoxyPostcond}{Postcondició}
+La vista actual és \doxylink{classinterficie_1_1_gestio_respostes_view}{Gestio\+Respostes\+View} 
+\end{DoxyPostcond}
+\Hypertarget{classinterficie_1_1_main_page_aa5dbc8ba77f9bf2ea032e0c0d50f25b1}\index{interficie.MainPage@{interficie.MainPage}!navigateToLogin@{navigateToLogin}}
+\index{navigateToLogin@{navigateToLogin}!interficie.MainPage@{interficie.MainPage}}
+\doxysubsubsection{\texorpdfstring{navigateToLogin()}{navigateToLogin()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_main_page_aa5dbc8ba77f9bf2ea032e0c0d50f25b1} 
+void interficie.\+Main\+Page.\+navigate\+To\+Login (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Canvia a la vista \doxylink{classinterficie_1_1_login_view}{Login\+View} Es crida quan l\textquotesingle{}usuari actual fa logout. 
+
+\begin{DoxyPostcond}{Postcondició}
+La vista actual és \doxylink{classinterficie_1_1_login_view}{Login\+View}. 
+\end{DoxyPostcond}
+
+
+\doxysubsection{Documentació de les Dades Membre}
+\Hypertarget{classinterficie_1_1_main_page_aa99aeac4ddacd053fc222e18542d7303}\index{interficie.MainPage@{interficie.MainPage}!controladorPresentacio@{controladorPresentacio}}
+\index{controladorPresentacio@{controladorPresentacio}!interficie.MainPage@{interficie.MainPage}}
+\doxysubsubsection{\texorpdfstring{controladorPresentacio}{controladorPresentacio}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_main_page_aa99aeac4ddacd053fc222e18542d7303} 
+\mbox{\hyperlink{classcontroladors_1_1_controlador_presentacio}{Controlador\+Presentacio}} interficie.\+Main\+Page.\+controlador\+Presentacio\hspace{0.3cm}{\ttfamily [private]}}
+
+Instància del controlador de Presentació. \Hypertarget{classinterficie_1_1_main_page_a65880859a2a7665bc1dc83f298c4c2bb}\index{interficie.MainPage@{interficie.MainPage}!sessionManager@{sessionManager}}
+\index{sessionManager@{sessionManager}!interficie.MainPage@{interficie.MainPage}}
+\doxysubsubsection{\texorpdfstring{sessionManager}{sessionManager}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_main_page_a65880859a2a7665bc1dc83f298c4c2bb} 
+\mbox{\hyperlink{classinterficie_1_1_session_manager}{Session\+Manager}} interficie.\+Main\+Page.\+session\+Manager\hspace{0.3cm}{\ttfamily [private]}}
+
+Instància del gestor de sessió. 
+
+La documentació d\textquotesingle{}aquesta classe es va generar a partir del següent fitxer\+:\begin{DoxyCompactItemize}
+\item 
+C\+:/\+Users/mario/\+Documents/uni/prop/subgrup-\/prop33.\+2/\+FONTS/main/interficie/\mbox{\hyperlink{_main_page_8java}{Main\+Page.\+java}}\end{DoxyCompactItemize}

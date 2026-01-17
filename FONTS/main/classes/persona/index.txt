@@ -1,0 +1,39 @@
+================================================================================
+DIRECTORI PERSONA
+================================================================================
+
+Aquest directori conte les classes relacionades amb la gestio d'usuaris i
+administradors del sistema.
+
+FITXERS:
+
+  Persona.java
+    Representa una persona qualsevol registrada al programa.
+    
+    Atributs:
+    - Nom d'usuari (username)
+    - Contrasenya xifrada (hashedPW)
+    - Salt per xifrat
+    
+    Funcionalitats:
+    - Autenticacio amb contrasenya
+    - Gestio de credencials
+    - Metode abstract esAdmin()
+
+  Admin.java
+    Representa un administrador del sistema.
+    
+    Funcionalitats:
+    - Totes les funcionalitats d'usuari
+    - Crear i gestionar enquestes
+    - Importar/exportar dades
+    - Gestionar usuaris
+    - Realitzar analisis de clustering
+    - Accedir a totes les respostes
+
+NOTES:
+  - Les contrasenyes es guarden xifrades amb salt
+  - Hi ha un admin predefinit: admin/admin123
+  - Els usuaris (persones) es gestionen des de usuaris.csv
+
+================================================================================

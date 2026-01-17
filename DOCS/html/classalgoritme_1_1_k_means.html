@@ -1,0 +1,515 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ca">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.11.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>CLUSTERING D&#39;ENQUESTES-GRUP33.2: Referència de la Classe algoritme.KMeans</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">CLUSTERING D&#39;ENQUESTES-GRUP33.2
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generat per Doxygen 1.11.0 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() { codefold.init(0); });
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Cerca',false);
+  $(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function(){ initResizable(false); });
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregant...</div>
+<div class="SRStatus" id="Searching">Cercant...</div>
+<div class="SRStatus" id="NoMatches">Cap coincidència</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="namespacealgoritme.html">algoritme</a></li><li class="navelem"><a class="el" href="classalgoritme_1_1_k_means.html">KMeans</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Mètodes públics</a> &#124;
+<a href="#pri-methods">Mètodes Privats</a> &#124;
+<a href="#pri-attribs">Atributs Privats</a> &#124;
+<a href="#pri-static-attribs">Atributs Privats Estàtics</a> &#124;
+<a href="classalgoritme_1_1_k_means-members.html">Llista de tots els membres</a>  </div>
+  <div class="headertitle"><div class="title">Referència de la Classe algoritme.KMeans</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Implementació de K-means amb multi-start per a objectes de tipus RespostaUsuari.  
+ <a href="#details">Més...</a></p>
+<div class="dynheader">
+Diagrama d'Herència per a algoritme.KMeans:</div>
+<div class="dyncontent">
+<div class="center"><img src="classalgoritme_1_1_k_means__inherit__graph.png" border="0" usemap="#aalgoritme_8_k_means_inherit__map" alt="Inheritance graph"/></div>
+<map name="aalgoritme_8_k_means_inherit__map" id="aalgoritme_8_k_means_inherit__map">
+<area shape="rect" title="Implementació de K&#45;means amb multi&#45;start per a objectes de tipus RespostaUsuari." alt="" coords="9,80,135,107"/>
+<area shape="rect" href="interfacealgoritme_1_1_algoritmo.html" title="Contracte per a algoritmes de clustering." alt="" coords="5,5,139,32"/>
+<area shape="poly" title=" " alt="" coords="74,46,75,80,69,79,70,50"/>
+</map>
+<center><span class="legend">[<a href="graph_legend.html">llegenda</a>]</span></center></div>
+<div class="dynheader">
+Diagrama de col·laboració per a algoritme.KMeans:</div>
+<div class="dyncontent">
+<div class="center"><img src="classalgoritme_1_1_k_means__coll__graph.png" border="0" usemap="#aalgoritme_8_k_means_coll__map" alt="Collaboration graph"/></div>
+<map name="aalgoritme_8_k_means_coll__map" id="aalgoritme_8_k_means_coll__map">
+<area shape="rect" title="Implementació de K&#45;means amb multi&#45;start per a objectes de tipus RespostaUsuari." alt="" coords="72,96,198,123"/>
+<area shape="rect" href="interfacealgoritme_1_1_algoritmo.html" title="Contracte per a algoritmes de clustering." alt="" coords="5,5,139,32"/>
+<area shape="poly" title=" " alt="" coords="91,42,128,95,123,96,88,47"/>
+<area shape="rect" title=" " alt="" coords="162,5,232,32"/>
+<area shape="poly" title=" " alt="" coords="182,44,145,97,142,93,177,46"/>
+</map>
+<center><span class="legend">[<a href="graph_legend.html">llegenda</a>]</span></center></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Mètodes públics</h2></td></tr>
+<tr class="memitem:a1a6bd7e29ed6afbcca8547f7fb354de4" id="r_a1a6bd7e29ed6afbcca8547f7fb354de4"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1a6bd7e29ed6afbcca8547f7fb354de4">KMeans</a> ()</td></tr>
+<tr class="separator:a1a6bd7e29ed6afbcca8547f7fb354de4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa8f16a9a9eb4135b263ac238eb7cceb1" id="r_aa8f16a9a9eb4135b263ac238eb7cceb1"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa8f16a9a9eb4135b263ac238eb7cceb1">KMeans</a> (long seed)</td></tr>
+<tr class="separator:aa8f16a9a9eb4135b263ac238eb7cceb1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a19e3f13183f01091719688c993a7bd5e" id="r_a19e3f13183f01091719688c993a7bd5e"><td class="memItemLeft" align="right" valign="top">List&lt; <a class="el" href="classclasses_1_1cluster_1_1_cluster.html">Cluster</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a19e3f13183f01091719688c993a7bd5e">ejecutar</a> (ArrayList&lt; <a class="el" href="classclasses_1_1resposta_usuari_1_1_resposta_usuari.html">RespostaUsuari</a> &gt; dataset, int k, ArrayList&lt; <a class="el" href="classclasses_1_1pregunta_1_1_pregunta.html">Pregunta</a> &gt; preguntes)</td></tr>
+<tr class="separator:a19e3f13183f01091719688c993a7bd5e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3c9c3e4afafd23b157bb54829156b14d" id="r_a3c9c3e4afafd23b157bb54829156b14d"><td class="memItemLeft" align="right" valign="top">List&lt; <a class="el" href="classclasses_1_1cluster_1_1_cluster.html">Cluster</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3c9c3e4afafd23b157bb54829156b14d">ejecutarMillor</a> (ArrayList&lt; <a class="el" href="classclasses_1_1resposta_usuari_1_1_resposta_usuari.html">RespostaUsuari</a> &gt; dataset, int k, ArrayList&lt; <a class="el" href="classclasses_1_1pregunta_1_1_pregunta.html">Pregunta</a> &gt; preguntes, int numIntents)</td></tr>
+<tr class="separator:a3c9c3e4afafd23b157bb54829156b14d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Mètodes Privats</h2></td></tr>
+<tr class="memitem:a3b62e61c768d91ac026dff75629b8ed4" id="r_a3b62e61c768d91ac026dff75629b8ed4"><td class="memItemLeft" align="right" valign="top">List&lt; <a class="el" href="classclasses_1_1cluster_1_1_cluster.html">Cluster</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3b62e61c768d91ac026dff75629b8ed4">executarUnaVegada</a> (ArrayList&lt; <a class="el" href="classclasses_1_1resposta_usuari_1_1_resposta_usuari.html">RespostaUsuari</a> &gt; dataset, int k, ArrayList&lt; <a class="el" href="classclasses_1_1pregunta_1_1_pregunta.html">Pregunta</a> &gt; preguntes)</td></tr>
+<tr class="separator:a3b62e61c768d91ac026dff75629b8ed4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab2626dfcf996e89292dac15605ade162" id="r_ab2626dfcf996e89292dac15605ade162"><td class="memItemLeft" align="right" valign="top">ArrayList&lt; <a class="el" href="classclasses_1_1resposta_usuari_1_1_resposta_usuari.html">RespostaUsuari</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab2626dfcf996e89292dac15605ade162">inicialitzarCentroidesAleatoris</a> (ArrayList&lt; <a class="el" href="classclasses_1_1resposta_usuari_1_1_resposta_usuari.html">RespostaUsuari</a> &gt; dataset, int k)</td></tr>
+<tr class="separator:ab2626dfcf996e89292dac15605ade162"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4d985fef06dcc7e4a7e0f99d811bb60f" id="r_a4d985fef06dcc7e4a7e0f99d811bb60f"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4d985fef06dcc7e4a7e0f99d811bb60f">trobarClusterMesProper</a> (<a class="el" href="classclasses_1_1resposta_usuari_1_1_resposta_usuari.html">RespostaUsuari</a> resposta, ArrayList&lt; <a class="el" href="classclasses_1_1resposta_usuari_1_1_resposta_usuari.html">RespostaUsuari</a> &gt; centroides)</td></tr>
+<tr class="separator:a4d985fef06dcc7e4a7e0f99d811bb60f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a63c776ad52cbc3154bf5088b7146f1fa" id="r_a63c776ad52cbc3154bf5088b7146f1fa"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a63c776ad52cbc3154bf5088b7146f1fa">calcularInercia</a> (List&lt; <a class="el" href="classclasses_1_1cluster_1_1_cluster.html">Cluster</a> &gt; clusters)</td></tr>
+<tr class="separator:a63c776ad52cbc3154bf5088b7146f1fa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Atributs Privats</h2></td></tr>
+<tr class="memitem:addd4fa96abb3f2d1ec9bd63cb79a9e34" id="r_addd4fa96abb3f2d1ec9bd63cb79a9e34"><td class="memItemLeft" align="right" valign="top">final Random&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#addd4fa96abb3f2d1ec9bd63cb79a9e34">random</a></td></tr>
+<tr class="separator:addd4fa96abb3f2d1ec9bd63cb79a9e34"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-static-attribs" name="pri-static-attribs"></a>
+Atributs Privats Estàtics</h2></td></tr>
+<tr class="memitem:acc9381a2595b4269745159d404a50ea0" id="r_acc9381a2595b4269745159d404a50ea0"><td class="memItemLeft" align="right" valign="top">static final int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acc9381a2595b4269745159d404a50ea0">MAX_ITERACIONS</a> = 100</td></tr>
+<tr class="separator:acc9381a2595b4269745159d404a50ea0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">Descripció Detallada</h2>
+<div class="textblock"><p>Implementació de K-means amb multi-start per a objectes de tipus RespostaUsuari. </p>
+<p>Agrupa les respostes en k clústers:</p><ol type="1">
+<li>Inicialitza centroides aleatoris.</li>
+<li>Assigna cada resposta al centroide més proper.</li>
+<li>Recalcula els centroides com la resposta mitjana o representativa.</li>
+<li>Repeteix fins a convergència o fins al màxim d'iteracions.</li>
+<li>Executa múltiples vegades (multi-start) i retorna la millor solució per inèrcia.</li>
+</ol>
+<dl class="section author"><dt>Autor</dt><dd>Ferran C </dd></dl>
+</div><h2 class="groupheader">Documentació del Constructor i el Destructor</h2>
+<a id="a1a6bd7e29ed6afbcca8547f7fb354de4" name="a1a6bd7e29ed6afbcca8547f7fb354de4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1a6bd7e29ed6afbcca8547f7fb354de4">&#9670;&#160;</a></span>KMeans() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">algoritme.KMeans.KMeans </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<dl class="section pre"><dt>Precondició</dt><dd>Cert. </dd></dl>
+<dl class="section post"><dt>Postcondició</dt><dd>Crea una instància de <a class="el" href="classalgoritme_1_1_k_means.html" title="Implementació de K-means amb multi-start per a objectes de tipus RespostaUsuari.">KMeans</a> amb generador aleatori per defecte. </dd></dl>
+
+</div>
+</div>
+<a id="aa8f16a9a9eb4135b263ac238eb7cceb1" name="aa8f16a9a9eb4135b263ac238eb7cceb1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa8f16a9a9eb4135b263ac238eb7cceb1">&#9670;&#160;</a></span>KMeans() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">algoritme.KMeans.KMeans </td>
+          <td>(</td>
+          <td class="paramtype">long</td>          <td class="paramname"><span class="paramname"><em>seed</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<dl class="params"><dt>Paràmetres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">seed</td><td>llavor per inicialitzar el generador aleatori. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondició</dt><dd>Cert. </dd></dl>
+<dl class="section post"><dt>Postcondició</dt><dd>Crea una instància de <a class="el" href="classalgoritme_1_1_k_means.html" title="Implementació de K-means amb multi-start per a objectes de tipus RespostaUsuari.">KMeans</a> utilitzant la llavor indicada, garantint reproduïbilitat en la inicialització dels centroides. </dd></dl>
+
+</div>
+</div>
+<h2 class="groupheader">Documentació de les Funcions Membre</h2>
+<a id="a63c776ad52cbc3154bf5088b7146f1fa" name="a63c776ad52cbc3154bf5088b7146f1fa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a63c776ad52cbc3154bf5088b7146f1fa">&#9670;&#160;</a></span>calcularInercia()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double algoritme.KMeans.calcularInercia </td>
+          <td>(</td>
+          <td class="paramtype">List&lt; <a class="el" href="classclasses_1_1cluster_1_1_cluster.html">Cluster</a> &gt;</td>          <td class="paramname"><span class="paramname"><em>clusters</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Calcula la inèrcia total del clustering.</p>
+<p>La inèrcia és la suma de les distàncies quadràtiques de cada punt al centroide del seu clúster. Valor més baix indica millor clustering.</p>
+<dl class="params"><dt>Paràmetres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">clusters</td><td>llista de clústers a avaluar.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondició</dt><dd>clusters no és null. </dd></dl>
+<dl class="section post"><dt>Postcondició</dt><dd>Retorna un valor &gt;= 0 que representa la inèrcia total.</dd></dl>
+<dl class="section return"><dt>Retorna</dt><dd>inèrcia total del clustering. </dd></dl>
+
+</div>
+</div>
+<a id="a19e3f13183f01091719688c993a7bd5e" name="a19e3f13183f01091719688c993a7bd5e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a19e3f13183f01091719688c993a7bd5e">&#9670;&#160;</a></span>ejecutar()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">List&lt; <a class="el" href="classclasses_1_1cluster_1_1_cluster.html">Cluster</a> &gt; algoritme.KMeans.ejecutar </td>
+          <td>(</td>
+          <td class="paramtype">ArrayList&lt; <a class="el" href="classclasses_1_1resposta_usuari_1_1_resposta_usuari.html">RespostaUsuari</a> &gt;</td>          <td class="paramname"><span class="paramname"><em>dataset</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>k</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ArrayList&lt; <a class="el" href="classclasses_1_1pregunta_1_1_pregunta.html">Pregunta</a> &gt;</td>          <td class="paramname"><span class="paramname"><em>preguntes</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Executa l'algorisme k-means amb multi-start sobre un conjunt de respostes. Executa 5 intents amb diferents inicialitzacions aleatòries i retorna el clustering amb menor inèrcia.</p>
+<dl class="params"><dt>Paràmetres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">dataset</td><td>conjunt de respostes dels usuaris. </td></tr>
+    <tr><td class="paramname">k</td><td>nombre de clústers que es volen crear. </td></tr>
+    <tr><td class="paramname">preguntes</td><td>llista de preguntes associades a les respostes.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondició</dt><dd>dataset no és null. preguntes no és null. 0 &lt; k ≤ dataset.size(). </dd></dl>
+<dl class="section post"><dt>Postcondició</dt><dd>Retorna una llista de k clústers amb les respostes assignades i els centroides calculats. Si k és invàlid o dataset és buit, retorna una llista buida.</dd></dl>
+<dl class="section return"><dt>Retorna</dt><dd>llista de clústers resultants amb la millor inèrcia. </dd></dl>
+
+<p>Implementa <a class="el" href="interfacealgoritme_1_1_algoritmo.html#a128954f9b6df498e6acca91df11dd9d5">algoritme.Algoritmo</a>.</p>
+
+</div>
+</div>
+<a id="a3c9c3e4afafd23b157bb54829156b14d" name="a3c9c3e4afafd23b157bb54829156b14d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3c9c3e4afafd23b157bb54829156b14d">&#9670;&#160;</a></span>ejecutarMillor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">List&lt; <a class="el" href="classclasses_1_1cluster_1_1_cluster.html">Cluster</a> &gt; algoritme.KMeans.ejecutarMillor </td>
+          <td>(</td>
+          <td class="paramtype">ArrayList&lt; <a class="el" href="classclasses_1_1resposta_usuari_1_1_resposta_usuari.html">RespostaUsuari</a> &gt;</td>          <td class="paramname"><span class="paramname"><em>dataset</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>k</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ArrayList&lt; <a class="el" href="classclasses_1_1pregunta_1_1_pregunta.html">Pregunta</a> &gt;</td>          <td class="paramname"><span class="paramname"><em>preguntes</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>numIntents</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Executa K-Means múltiples vegades i retorna la millor solució segons inèrcia.</p>
+<dl class="params"><dt>Paràmetres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">dataset</td><td>conjunt de respostes dels usuaris. </td></tr>
+    <tr><td class="paramname">k</td><td>nombre de clústers desitjat. </td></tr>
+    <tr><td class="paramname">preguntes</td><td>llista de preguntes associades. </td></tr>
+    <tr><td class="paramname">numIntents</td><td>nombre d'execucions a realitzar.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondició</dt><dd>dataset no és null. k &gt; 0. numIntents &gt; 0. </dd></dl>
+<dl class="section post"><dt>Postcondició</dt><dd>Retorna el clustering amb menor inèrcia de tots els intents.</dd></dl>
+<dl class="section return"><dt>Retorna</dt><dd>millor solució de clustering trobada. </dd></dl>
+
+</div>
+</div>
+<a id="a3b62e61c768d91ac026dff75629b8ed4" name="a3b62e61c768d91ac026dff75629b8ed4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3b62e61c768d91ac026dff75629b8ed4">&#9670;&#160;</a></span>executarUnaVegada()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">List&lt; <a class="el" href="classclasses_1_1cluster_1_1_cluster.html">Cluster</a> &gt; algoritme.KMeans.executarUnaVegada </td>
+          <td>(</td>
+          <td class="paramtype">ArrayList&lt; <a class="el" href="classclasses_1_1resposta_usuari_1_1_resposta_usuari.html">RespostaUsuari</a> &gt;</td>          <td class="paramname"><span class="paramname"><em>dataset</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>k</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ArrayList&lt; <a class="el" href="classclasses_1_1pregunta_1_1_pregunta.html">Pregunta</a> &gt;</td>          <td class="paramname"><span class="paramname"><em>preguntes</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Executa una única vegada l'algorisme K-Means (lògica original sense modificar).</p>
+<dl class="params"><dt>Paràmetres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">dataset</td><td>conjunt de respostes dels usuaris. </td></tr>
+    <tr><td class="paramname">k</td><td>nombre de clústers. </td></tr>
+    <tr><td class="paramname">preguntes</td><td>llista de preguntes associades.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondició</dt><dd>dataset no és buit. 0 &lt; k ≤ dataset.size(). </dd></dl>
+<dl class="section post"><dt>Postcondició</dt><dd>Retorna una llista de k clústers amb les respostes assignades i els centroides calculats.</dd></dl>
+<dl class="section return"><dt>Retorna</dt><dd>llista de clústers resultants d'una execució. </dd></dl>
+
+</div>
+</div>
+<a id="ab2626dfcf996e89292dac15605ade162" name="ab2626dfcf996e89292dac15605ade162"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab2626dfcf996e89292dac15605ade162">&#9670;&#160;</a></span>inicialitzarCentroidesAleatoris()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">ArrayList&lt; <a class="el" href="classclasses_1_1resposta_usuari_1_1_resposta_usuari.html">RespostaUsuari</a> &gt; algoritme.KMeans.inicialitzarCentroidesAleatoris </td>
+          <td>(</td>
+          <td class="paramtype">ArrayList&lt; <a class="el" href="classclasses_1_1resposta_usuari_1_1_resposta_usuari.html">RespostaUsuari</a> &gt;</td>          <td class="paramname"><span class="paramname"><em>dataset</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>k</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Inicialitza k centroides aleatoris escollint respostes del dataset sense repetició.</p>
+<dl class="params"><dt>Paràmetres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">dataset</td><td>conjunt de respostes disponibles. </td></tr>
+    <tr><td class="paramname">k</td><td>nombre de centroides a inicialitzar.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondició</dt><dd>dataset no és buit. 0 &lt; k ≤ dataset.size(). </dd></dl>
+<dl class="section post"><dt>Postcondició</dt><dd>Retorna una llista de k respostes seleccionades aleatòriament com a centroides, sense duplicats i copiades profundament.</dd></dl>
+<dl class="section return"><dt>Retorna</dt><dd>llista de centroides inicials. </dd></dl>
+
+</div>
+</div>
+<a id="a4d985fef06dcc7e4a7e0f99d811bb60f" name="a4d985fef06dcc7e4a7e0f99d811bb60f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4d985fef06dcc7e4a7e0f99d811bb60f">&#9670;&#160;</a></span>trobarClusterMesProper()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int algoritme.KMeans.trobarClusterMesProper </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classclasses_1_1resposta_usuari_1_1_resposta_usuari.html">RespostaUsuari</a></td>          <td class="paramname"><span class="paramname"><em>resposta</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ArrayList&lt; <a class="el" href="classclasses_1_1resposta_usuari_1_1_resposta_usuari.html">RespostaUsuari</a> &gt;</td>          <td class="paramname"><span class="paramname"><em>centroides</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Troba el clúster (centroide) més proper a una resposta.</p>
+<dl class="params"><dt>Paràmetres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">resposta</td><td>resposta de l'usuari a avaluar. </td></tr>
+    <tr><td class="paramname">centroides</td><td>llista de centroides actuals.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondició</dt><dd>resposta no és null. centroides no és buit. </dd></dl>
+<dl class="section post"><dt>Postcondició</dt><dd>Retorna l'índex del centroide amb distància mínima respecte la resposta.</dd></dl>
+<dl class="section return"><dt>Retorna</dt><dd>índex del millor clúster. </dd></dl>
+
+</div>
+</div>
+<h2 class="groupheader">Documentació de les Dades Membre</h2>
+<a id="acc9381a2595b4269745159d404a50ea0" name="acc9381a2595b4269745159d404a50ea0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acc9381a2595b4269745159d404a50ea0">&#9670;&#160;</a></span>MAX_ITERACIONS</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">final int algoritme.KMeans.MAX_ITERACIONS = 100</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="addd4fa96abb3f2d1ec9bd63cb79a9e34" name="addd4fa96abb3f2d1ec9bd63cb79a9e34"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#addd4fa96abb3f2d1ec9bd63cb79a9e34">&#9670;&#160;</a></span>random</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">final Random algoritme.KMeans.random</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<hr/>La documentació d'aquesta classe es va generar a partir del següent fitxer:<ul>
+<li>C:/Users/mario/Documents/uni/prop/subgrup-prop33.2/FONTS/main/algoritme/<a class="el" href="_k_means_8java.html">KMeans.java</a></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Generat per&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.11.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

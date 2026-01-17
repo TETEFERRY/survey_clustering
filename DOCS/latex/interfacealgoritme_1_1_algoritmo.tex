@@ -1,0 +1,77 @@
+\doxysection{Referència de la Interfície algoritme.\+Algoritmo}
+\hypertarget{interfacealgoritme_1_1_algoritmo}{}\label{interfacealgoritme_1_1_algoritmo}\index{algoritme.Algoritmo@{algoritme.Algoritmo}}
+
+
+Contracte per a algoritmes de clustering.  
+
+
+
+
+Diagrama d\textquotesingle{}Herència per a algoritme.\+Algoritmo\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=326pt]{interfacealgoritme_1_1_algoritmo__inherit__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Mètodes públics}
+\begin{DoxyCompactItemize}
+\item 
+List$<$ \mbox{\hyperlink{classclasses_1_1cluster_1_1_cluster}{Cluster}} $>$ \mbox{\hyperlink{interfacealgoritme_1_1_algoritmo_a128954f9b6df498e6acca91df11dd9d5}{ejecutar}} (Array\+List$<$ \mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} $>$ dataset, int k, Array\+List$<$ \mbox{\hyperlink{classclasses_1_1pregunta_1_1_pregunta}{Pregunta}} $>$ preguntes)
+\begin{DoxyCompactList}\small\item\em Executa l\textquotesingle{}algorisme de clustering sobre el dataset. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Descripció Detallada}
+Contracte per a algoritmes de clustering. 
+
+Defineix el mètode principal per executar clustering sobre un dataset vectorial. Cada implementació (\doxylink{classalgoritme_1_1_k_means}{KMeans}, \doxylink{classalgoritme_1_1_k_means_plus_plus}{KMeans\+Plus\+Plus}, KMedoids) proporciona la seva pròpia estratègia d\textquotesingle{}agrupament, però totes retornen una llista de clústers amb els punts assignats.
+
+\begin{DoxyAuthor}{Autor}
+Ferran C 
+\end{DoxyAuthor}
+
+
+\doxysubsection{Documentació de les Funcions Membre}
+\Hypertarget{interfacealgoritme_1_1_algoritmo_a128954f9b6df498e6acca91df11dd9d5}\index{algoritme.Algoritmo@{algoritme.Algoritmo}!ejecutar@{ejecutar}}
+\index{ejecutar@{ejecutar}!algoritme.Algoritmo@{algoritme.Algoritmo}}
+\doxysubsubsection{\texorpdfstring{ejecutar()}{ejecutar()}}
+{\footnotesize\ttfamily \label{interfacealgoritme_1_1_algoritmo_a128954f9b6df498e6acca91df11dd9d5} 
+List$<$ \mbox{\hyperlink{classclasses_1_1cluster_1_1_cluster}{Cluster}} $>$ algoritme.\+Algoritmo.\+ejecutar (\begin{DoxyParamCaption}\item[{Array\+List$<$ \mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} $>$}]{dataset}{, }\item[{int}]{k}{, }\item[{Array\+List$<$ \mbox{\hyperlink{classclasses_1_1pregunta_1_1_pregunta}{Pregunta}} $>$}]{preguntes}{}\end{DoxyParamCaption})}
+
+
+
+Executa l\textquotesingle{}algorisme de clustering sobre el dataset. 
+
+Aquest mètode rep un conjunt de punts (respostes vectoritzades), el nombre de clústers desitjat i els tipus de preguntes per calcular distàncies heterogènies. Retorna els clústers resultants amb els punts assignats a cadascun.
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em dataset} & Representació vectorial de les respostes. Cada Array\+List$<$\+Object$>$ és un punt amb N components corresponents a les N preguntes de l\textquotesingle{}enquesta. \\
+\hline
+{\em k} & Nombre de clústers desitjat (k \texorpdfstring{$>$}{>} 0).\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+dataset no buit, k \texorpdfstring{$>$}{>} 0, k \texorpdfstring{$<$}{<}= dataset.\+size(), vt\+\_\+preg.\+size() == dataset.\+get(0).size() 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+Retorna exactament k clústers (o menys si algun queda buit durant l\textquotesingle{}execució). Cada punt del dataset està assignat a exactament un clúster.
+\end{DoxyPostcond}
+\begin{DoxyReturn}{Retorna}
+Llista de clústers resultants. Cada Cluster conté\+:
+\begin{DoxyItemize}
+\item Un centroide (Array\+List$<$\+Double$>$)
+\item Les respostes assignades (però aquest mètode treballa amb vectors, no amb Resposta)
+\item Per tant, el controlador haurà de mapear els punts a Resposta després. 
+\end{DoxyItemize}
+\end{DoxyReturn}
+
+
+Implementat a \mbox{\hyperlink{classalgoritme_1_1_k_means_a19e3f13183f01091719688c993a7bd5e}{algoritme.\+KMeans}} i \mbox{\hyperlink{classalgoritme_1_1_k_means_plus_plus_acef69100714e35be53c9268109f64878}{algoritme.\+KMeans\+Plus\+Plus}}.
+
+
+
+La documentació d\textquotesingle{}aquesta interfície es va generar a partir del següent fitxer\+:\begin{DoxyCompactItemize}
+\item 
+C\+:/\+Users/mario/\+Documents/uni/prop/subgrup-\/prop33.\+2/\+FONTS/main/algoritme/\mbox{\hyperlink{_algoritmo_8java}{Algoritmo.\+java}}\end{DoxyCompactItemize}

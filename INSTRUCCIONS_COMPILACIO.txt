@@ -1,0 +1,223 @@
+================================================================================
+  INSTRUCCIONS DE COMPILACIO I EXECUCIO DEL PROJECTE
+  CLUSTERING D'ENQUESTES - GRUP 33.2
+================================================================================
+
+INDEX:
+  1. Requisits previs
+  2. Compilacio i execucio de l'aplicacio
+  3. Generacio de documentacio amb Doxygen (opcional)
+  4. Solucio de problemes
+
+================================================================================
+1. REQUISITS PREVIS
+================================================================================
+
+Per compilar i executar aquest projecte, necessiteu tenir instal·lat:
+
+  ✓ Java Development Kit (JDK) versio 11 o superior
+  ✓ NO cal tenir Maven instal·lat (s'utilitza Maven Wrapper)
+
+Per verificar que teniu Java instal·lat, executeu en terminal:
+  
+  java -version
+
+Si no teniu Java instal·lat, podeu descarregar-lo de:
+  https://www.oracle.com/java/technologies/downloads/
+
+================================================================================
+2. COMPILACIO I EXECUCIO DE L'APLICACIO
+================================================================================
+
+Aquest projecte utilitza Maven Wrapper, que descarrega automaticament la 
+versio correcta de Maven la primera vegada que s'executa. Aixo significa que
+NO cal tenir Maven instal·lat al vostre sistema.
+
+----------------------------
+2.1. EN WINDOWS
+----------------------------
+
+OPCIO 1
+-------
+1. Feu doble clic sobre el fitxer 'run.bat'
+
+OPCIO 2
+-------
+
+1. Obriu una terminal (CMD o PowerShell) a la carpeta del projecte:
+   
+   cd "ruta\al\projecte\subgrup-prop33.2-main"
+
+2. Executeu el següent comandament per compilar i executar l'aplicació:
+   
+   mvnw.cmd clean compile javafx:run
+
+   NOTA: La primera vegada pot trigar uns minuts perque descarrega Maven
+         i totes les dependencies necessaries.
+
+3. L'aplicacio JavaFX s'obrira en una nova finestra.
+
+----------------------------
+2.2. EN LINUX / macOS
+----------------------------
+
+OPCIO 1
+-------
+
+1. Doneu permisos d'execucio als scripts (nomes la primera vegada):
+   
+   chmod +x mvnw
+   
+   chmod +x run.sh
+   
+2. Feu clic dret sobre el fitxer 'run.sh' i seleccioneu 'executar' o be
+   
+   utilitzeu la comanda './run.sh'
+
+
+OPCIO 2
+-------
+
+1. Obriu una terminal a la carpeta del projecte:
+   
+   cd /ruta/al/projecte/subgrup-prop33.2-main
+
+2. Doneu permisos d'execucio al script Maven Wrapper (nomes la primera vegada):
+   
+   chmod +x mvnw
+
+3. Executeu el següent comandament per compilar i executar l'aplicacio:
+   
+   ./mvnw clean compile javafx:run
+
+   NOTA: La primera vegada pot trigar uns minuts perque descarrega Maven
+         i totes les dependencies necessaries.
+
+4. L'aplicacio JavaFX s'obrira en una nova finestra.
+
+----------------------------
+2.3. ALTRES COMANDAMENTS ÚTILS
+----------------------------
+
+• Nomes compilar (sense executar):
+  Windows:  mvnw.cmd clean compile
+  Linux:    ./mvnw clean compile
+
+• Netejar els fitxers compilats:
+  Windows:  mvnw.cmd clean
+  Linux:    ./mvnw clean
+
+• Crear un paquet JAR:
+  Windows:  mvnw.cmd clean package
+  Linux:    ./mvnw clean package
+
+================================================================================
+3. GENERACIO DE DOCUMENTACIO AMB DOXYGEN (OPCIONAL)
+================================================================================
+
+Si voleu generar la documentacio del codi font en format HTML, podeu utilitzar
+Doxygen. Aquest pas es OPCIONAL.
+
+----------------------------
+3.1. INSTAL·LACIO DE DOXYGEN
+----------------------------
+
+Windows:
+  Descarregueu i instal·leu Doxygen des de:
+  https://www.doxygen.nl/download.html
+
+Linux (Ubuntu/Debian):
+  sudo apt update
+  sudo apt install doxygen graphviz
+
+macOS:
+  brew install doxygen graphviz
+
+----------------------------
+3.2. GENERAR LA DOCUMENTACIO
+----------------------------
+
+1. Obriu una terminal a la carpeta DOCS del projecte:
+   
+   cd DOCS
+
+2. Executeu Doxygen:
+   
+   doxygen Doxyfile
+
+3. La documentacio es generara a la carpeta DOCS/html/
+
+4. Per visualitzar-la, obriu el fitxer:
+   
+   DOCS/html/index.html
+   
+   amb qualsevol navegador web.
+
+================================================================================
+4. SOLUCIO DE PROBLEMES
+================================================================================
+
+----------------------------
+PROBLEMA: "Java not found" o "java: command not found"
+----------------------------
+SOLUCIO: Assegureu-vos que Java JDK esta instal·lat i afegit al PATH del 
+         sistema. Executeu "java -version" per verificar-ho.
+
+----------------------------
+PROBLEMA: "Permission denied" en Linux/macOS
+----------------------------
+SOLUCIO: Doneu permisos d'execucio al script:
+         chmod +x mvnw
+
+----------------------------
+PROBLEMA: La compilacio falla amb errors de dependencies
+----------------------------
+SOLUCIO: Assegureu-vos que teniu connexio a Internet. Maven necessita 
+         descarregar les dependencies del projecte la primera vegada.
+         Proveu d'executar:
+         Windows: mvnw.cmd clean install
+         Linux:   ./mvnw clean install
+
+----------------------------
+PROBLEMA: L'aplicacio no s'obre o es tanca immediatament
+----------------------------
+SOLUCIO: Verifiqueu que teniu JavaFX correctament configurat. El Maven
+         Wrapper hauria de gestionar aixo automàticament, pero si el 
+         problema persisteix, assegureu-vos que utilitzeu JDK 11 o superior.
+
+================================================================================
+5. COMPILACIO I EXECUCIO DELS TESTS
+================================================================================
+
+1. Obrir una terminal.
+
+2. Situar-se al directori FONTS.
+
+3. Compilar els tests amb "make compile-test", "make all" o simplement "make".
+
+4. Executar els tests o be individualment amb "make run-test-*nom del test*" o
+   amb "make run-all-test".
+
+================================================================================
+CONTACTE
+================================================================================
+
+Per qualsevol dubte o problema amb la compilacio, contacteu amb:
+Grup 33.2 - Projectes de Programació
+
+================================================================================
+NOTES ADDICIONALS
+================================================================================
+
+• Estructura del projecte:
+  - FONTS/       : Codi font Java
+  - DOCS/        : Documentacio i Doxyfile
+  - EXE/DATA/    : Fitxers de dades (CSV)
+  - pom.xml      : Configuracio de Maven
+  - mvnw / mvnw.cmd : Scripts de Maven Wrapper
+
+• El projecte utilitza JavaFX per la interfície grafica
+• Les dades es guarden en fitxers CSV a la carpeta EXE/DATA/
+• La documentacio del codi esta generada amb Doxygen
+
+================================================================================

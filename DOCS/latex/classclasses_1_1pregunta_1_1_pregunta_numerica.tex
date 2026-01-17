@@ -1,0 +1,266 @@
+\doxysection{Referència de la Classe classes.\+pregunta.\+Pregunta\+Numerica}
+\hypertarget{classclasses_1_1pregunta_1_1_pregunta_numerica}{}\label{classclasses_1_1pregunta_1_1_pregunta_numerica}\index{classes.pregunta.PreguntaNumerica@{classes.pregunta.PreguntaNumerica}}
+
+
+Representació d\textquotesingle{}una pregunta numèrica.  
+
+
+
+
+Diagrama d\textquotesingle{}Herència per a classes.\+pregunta.\+Pregunta\+Numerica\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=212pt]{classclasses_1_1pregunta_1_1_pregunta_numerica__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Diagrama de col·laboració per a classes.\+pregunta.\+Pregunta\+Numerica\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=212pt]{classclasses_1_1pregunta_1_1_pregunta_numerica__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Mètodes públics}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classclasses_1_1pregunta_1_1_pregunta_numerica_a2c6a9ab7151c8bbf3958e39691a528c2}{Pregunta\+Numerica}} (String \mbox{\hyperlink{classclasses_1_1pregunta_1_1_pregunta_a9935b739dc584caffd31260e83416d15}{enunciat}}, boolean \mbox{\hyperlink{classclasses_1_1pregunta_1_1_pregunta_aae56c23e2aa365f05f95db850fbb53fc}{opcional}})
+\begin{DoxyCompactList}\small\item\em Constructora de la pregunta numèrica. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classclasses_1_1resposta_1_1_resposta_numerica}{Resposta\+Numerica}} \mbox{\hyperlink{classclasses_1_1pregunta_1_1_pregunta_numerica_a6ae2de17741a51949004f3eee230f023}{mitjana}} (Array\+List$<$ \mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} $>$ punts, final int index)
+\begin{DoxyCompactList}\small\item\em Calcula la mitjana d\textquotesingle{}una columna (equivalent a una resposta numèrica) \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classclasses_1_1pregunta_1_1_pregunta_numerica_adc4ce76f1dd79d5de67accf64ad90e9a}{arreglar\+Opcionals\+Nuls}} (Hash\+Map$<$ \mbox{\hyperlink{classclasses_1_1persona_1_1_persona}{Persona}}, \mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} $>$ enquesta, final int index)
+\begin{DoxyCompactList}\small\item\em Calcula la mitjana d\textquotesingle{}una columna sense tenir en compte els nulls, als que dóna aquest valor mitjà \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classclasses_1_1resposta_1_1_resposta_numerica}{Resposta\+Numerica}} \mbox{\hyperlink{classclasses_1_1pregunta_1_1_pregunta_numerica_aee725fa4f7ff16d979f29efe8f3b29ab}{generar\+Resposta}} ()
+\begin{DoxyCompactList}\small\item\em Genera una resposta numèrica nova. \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classclasses_1_1pregunta_1_1_pregunta_numerica_a21144378a36d0c2a5340c27ee33b78ee}{get\+Tipus}} ()
+\begin{DoxyCompactList}\small\item\em Obté de quin tipus és la pregunta. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classclasses_1_1pregunta_1_1_pregunta_numerica_a49fe28b607901f749bf7e7dbff654dca}{imprimir}} ()
+\begin{DoxyCompactList}\small\item\em Treu per pantalla la pregunta. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classclasses_1_1pregunta_1_1_pregunta_numerica_a525644d82b271222b3c3ad8e33c0699b}{set\+Max\+If\+Possible}} (double val)
+\begin{DoxyCompactList}\small\item\em Canvia el valor del màxim si el paràmetre és major. \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{classclasses_1_1pregunta_1_1_pregunta_numerica_aac83dce241796644381802c0746afd70}{get\+Max}} ()
+\begin{DoxyCompactList}\small\item\em Retorna max. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classclasses_1_1pregunta_1_1_pregunta_numerica_a9305c5ba6d87a9cce5888c5e6e783670}{set\+Min\+If\+Possible}} (double val)
+\begin{DoxyCompactList}\small\item\em Canvia el valor del mínim si el paràmetre és menor. \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{classclasses_1_1pregunta_1_1_pregunta_numerica_ab0e483395eea53bdee6579f0ccb18e7d}{get\+Min}} ()
+\begin{DoxyCompactList}\small\item\em Retorna min. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Mètodes públics inherited from \mbox{\hyperlink{classclasses_1_1pregunta_1_1_pregunta}{classes.\+pregunta.\+Pregunta}}}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classclasses_1_1pregunta_1_1_pregunta_a47fb198dbef3c1ee0c01029ac63f4184}{set\+Enunciat}} (String text)
+\begin{DoxyCompactList}\small\item\em Canvia l\textquotesingle{}enunciat que hi havia per un de nou. \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classclasses_1_1pregunta_1_1_pregunta_ac4983356b82a9200b573330dd2150c61}{get\+Enunciat}} ()
+\begin{DoxyCompactList}\small\item\em Obté l\textquotesingle{}enunciat. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classclasses_1_1pregunta_1_1_pregunta_ab64ffee33e66b9933721ba751e8133f3}{set\+Opcional}} (boolean \mbox{\hyperlink{classclasses_1_1pregunta_1_1_pregunta_aae56c23e2aa365f05f95db850fbb53fc}{opcional}})
+\begin{DoxyCompactList}\small\item\em Canvia la opcinalitat de la pregunta. \end{DoxyCompactList}\item 
+boolean \mbox{\hyperlink{classclasses_1_1pregunta_1_1_pregunta_a493082ff997111c2ec8fa8d4d2e1ad1b}{es\+Opcional}} ()
+\begin{DoxyCompactList}\small\item\em Obté si la pregunta és opcional o no. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Additional Inherited Members}
+\doxysubsection*{Atributs Protegits inherited from \mbox{\hyperlink{classclasses_1_1pregunta_1_1_pregunta}{classes.\+pregunta.\+Pregunta}}}
+\begin{DoxyCompactItemize}
+\item 
+String \mbox{\hyperlink{classclasses_1_1pregunta_1_1_pregunta_a9935b739dc584caffd31260e83416d15}{enunciat}}
+\item 
+boolean \mbox{\hyperlink{classclasses_1_1pregunta_1_1_pregunta_aae56c23e2aa365f05f95db850fbb53fc}{opcional}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Descripció Detallada}
+Representació d\textquotesingle{}una pregunta numèrica. 
+
+Una pregunta numèrica és aquella que pot ser resposta amb números reals. 
+
+\doxysubsection{Documentació del Constructor i el Destructor}
+\Hypertarget{classclasses_1_1pregunta_1_1_pregunta_numerica_a2c6a9ab7151c8bbf3958e39691a528c2}\index{classes.pregunta.PreguntaNumerica@{classes.pregunta.PreguntaNumerica}!PreguntaNumerica@{PreguntaNumerica}}
+\index{PreguntaNumerica@{PreguntaNumerica}!classes.pregunta.PreguntaNumerica@{classes.pregunta.PreguntaNumerica}}
+\doxysubsubsection{\texorpdfstring{PreguntaNumerica()}{PreguntaNumerica()}}
+{\footnotesize\ttfamily \label{classclasses_1_1pregunta_1_1_pregunta_numerica_a2c6a9ab7151c8bbf3958e39691a528c2} 
+classes.\+pregunta.\+Pregunta\+Numerica.\+Pregunta\+Numerica (\begin{DoxyParamCaption}\item[{String}]{enunciat}{, }\item[{boolean}]{opcional}{}\end{DoxyParamCaption})}
+
+
+
+Constructora de la pregunta numèrica. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em enunciat} & L\textquotesingle{}enunciat de la pregunta. \\
+\hline
+{\em opcional} & Si la pregunta és o no opcional.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+L\textquotesingle{}enunciat no pot ser null. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+S\textquotesingle{}ha creat una nova pregunta numèrica amb enunciat i opcionalitat corresponents. 
+\end{DoxyPostcond}
+
+
+\doxysubsection{Documentació de les Funcions Membre}
+\Hypertarget{classclasses_1_1pregunta_1_1_pregunta_numerica_adc4ce76f1dd79d5de67accf64ad90e9a}\index{classes.pregunta.PreguntaNumerica@{classes.pregunta.PreguntaNumerica}!arreglarOpcionalsNuls@{arreglarOpcionalsNuls}}
+\index{arreglarOpcionalsNuls@{arreglarOpcionalsNuls}!classes.pregunta.PreguntaNumerica@{classes.pregunta.PreguntaNumerica}}
+\doxysubsubsection{\texorpdfstring{arreglarOpcionalsNuls()}{arreglarOpcionalsNuls()}}
+{\footnotesize\ttfamily \label{classclasses_1_1pregunta_1_1_pregunta_numerica_adc4ce76f1dd79d5de67accf64ad90e9a} 
+void classes.\+pregunta.\+Pregunta\+Numerica.\+arreglar\+Opcionals\+Nuls (\begin{DoxyParamCaption}\item[{Hash\+Map$<$ \mbox{\hyperlink{classclasses_1_1persona_1_1_persona}{Persona}}, \mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} $>$}]{enquesta}{, }\item[{final int}]{index}{}\end{DoxyParamCaption})}
+
+
+
+Calcula la mitjana d\textquotesingle{}una columna sense tenir en compte els nulls, als que dóna aquest valor mitjà 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em enquesta} & Enquesta a arreglar. \\
+\hline
+{\em index} & Índex per determinar la columna a utilitzar.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPostcond}{Postcondició}
+L\textquotesingle{}enquesta no té respostes nules a l\textquotesingle{}índex. Aqueslles que eren nules ara tenen el valor mitjà de les que no ho eren des d\textquotesingle{}un principi. 
+\end{DoxyPostcond}
+
+
+Reimplementat de \mbox{\hyperlink{classclasses_1_1pregunta_1_1_pregunta_a7daeaf366856eeb9562241c86fc8b1af}{classes.\+pregunta.\+Pregunta}}.
+
+\Hypertarget{classclasses_1_1pregunta_1_1_pregunta_numerica_aee725fa4f7ff16d979f29efe8f3b29ab}\index{classes.pregunta.PreguntaNumerica@{classes.pregunta.PreguntaNumerica}!generarResposta@{generarResposta}}
+\index{generarResposta@{generarResposta}!classes.pregunta.PreguntaNumerica@{classes.pregunta.PreguntaNumerica}}
+\doxysubsubsection{\texorpdfstring{generarResposta()}{generarResposta()}}
+{\footnotesize\ttfamily \label{classclasses_1_1pregunta_1_1_pregunta_numerica_aee725fa4f7ff16d979f29efe8f3b29ab} 
+\mbox{\hyperlink{classclasses_1_1resposta_1_1_resposta_numerica}{Resposta\+Numerica}} classes.\+pregunta.\+Pregunta\+Numerica.\+generar\+Resposta (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Genera una resposta numèrica nova. 
+
+\begin{DoxyReturn}{Retorna}
+Una resposta numèrica nova. 
+\end{DoxyReturn}
+
+
+Reimplementat de \mbox{\hyperlink{classclasses_1_1pregunta_1_1_pregunta_a693deae211b28d118b102ee4b79783d6}{classes.\+pregunta.\+Pregunta}}.
+
+\Hypertarget{classclasses_1_1pregunta_1_1_pregunta_numerica_aac83dce241796644381802c0746afd70}\index{classes.pregunta.PreguntaNumerica@{classes.pregunta.PreguntaNumerica}!getMax@{getMax}}
+\index{getMax@{getMax}!classes.pregunta.PreguntaNumerica@{classes.pregunta.PreguntaNumerica}}
+\doxysubsubsection{\texorpdfstring{getMax()}{getMax()}}
+{\footnotesize\ttfamily \label{classclasses_1_1pregunta_1_1_pregunta_numerica_aac83dce241796644381802c0746afd70} 
+double classes.\+pregunta.\+Pregunta\+Numerica.\+get\+Max (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Retorna max. 
+
+\begin{DoxyReturn}{Retorna}
+Retorna el valor numèric més gran de totes les respostes de la pregunta. 
+\end{DoxyReturn}
+\Hypertarget{classclasses_1_1pregunta_1_1_pregunta_numerica_ab0e483395eea53bdee6579f0ccb18e7d}\index{classes.pregunta.PreguntaNumerica@{classes.pregunta.PreguntaNumerica}!getMin@{getMin}}
+\index{getMin@{getMin}!classes.pregunta.PreguntaNumerica@{classes.pregunta.PreguntaNumerica}}
+\doxysubsubsection{\texorpdfstring{getMin()}{getMin()}}
+{\footnotesize\ttfamily \label{classclasses_1_1pregunta_1_1_pregunta_numerica_ab0e483395eea53bdee6579f0ccb18e7d} 
+double classes.\+pregunta.\+Pregunta\+Numerica.\+get\+Min (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Retorna min. 
+
+\begin{DoxyReturn}{Retorna}
+Retorna el valor numèric més petit de totes les respostes de la pregunta. 
+\end{DoxyReturn}
+\Hypertarget{classclasses_1_1pregunta_1_1_pregunta_numerica_a21144378a36d0c2a5340c27ee33b78ee}\index{classes.pregunta.PreguntaNumerica@{classes.pregunta.PreguntaNumerica}!getTipus@{getTipus}}
+\index{getTipus@{getTipus}!classes.pregunta.PreguntaNumerica@{classes.pregunta.PreguntaNumerica}}
+\doxysubsubsection{\texorpdfstring{getTipus()}{getTipus()}}
+{\footnotesize\ttfamily \label{classclasses_1_1pregunta_1_1_pregunta_numerica_a21144378a36d0c2a5340c27ee33b78ee} 
+String classes.\+pregunta.\+Pregunta\+Numerica.\+get\+Tipus (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Obté de quin tipus és la pregunta. 
+
+\begin{DoxyReturn}{Retorna}
+Un String amb el tipus de la pregunta en minúscula. 
+\end{DoxyReturn}
+
+
+Reimplementat de \mbox{\hyperlink{classclasses_1_1pregunta_1_1_pregunta_a14a20bbf4245ca91bdb90f06e7bbff2f}{classes.\+pregunta.\+Pregunta}}.
+
+\Hypertarget{classclasses_1_1pregunta_1_1_pregunta_numerica_a49fe28b607901f749bf7e7dbff654dca}\index{classes.pregunta.PreguntaNumerica@{classes.pregunta.PreguntaNumerica}!imprimir@{imprimir}}
+\index{imprimir@{imprimir}!classes.pregunta.PreguntaNumerica@{classes.pregunta.PreguntaNumerica}}
+\doxysubsubsection{\texorpdfstring{imprimir()}{imprimir()}}
+{\footnotesize\ttfamily \label{classclasses_1_1pregunta_1_1_pregunta_numerica_a49fe28b607901f749bf7e7dbff654dca} 
+void classes.\+pregunta.\+Pregunta\+Numerica.\+imprimir (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Treu per pantalla la pregunta. 
+
+
+
+Reimplementat de \mbox{\hyperlink{classclasses_1_1pregunta_1_1_pregunta_af9e10839ada038f950b109b1032c0ebd}{classes.\+pregunta.\+Pregunta}}.
+
+\Hypertarget{classclasses_1_1pregunta_1_1_pregunta_numerica_a6ae2de17741a51949004f3eee230f023}\index{classes.pregunta.PreguntaNumerica@{classes.pregunta.PreguntaNumerica}!mitjana@{mitjana}}
+\index{mitjana@{mitjana}!classes.pregunta.PreguntaNumerica@{classes.pregunta.PreguntaNumerica}}
+\doxysubsubsection{\texorpdfstring{mitjana()}{mitjana()}}
+{\footnotesize\ttfamily \label{classclasses_1_1pregunta_1_1_pregunta_numerica_a6ae2de17741a51949004f3eee230f023} 
+\mbox{\hyperlink{classclasses_1_1resposta_1_1_resposta_numerica}{Resposta\+Numerica}} classes.\+pregunta.\+Pregunta\+Numerica.\+mitjana (\begin{DoxyParamCaption}\item[{Array\+List$<$ \mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} $>$}]{punts}{, }\item[{final int}]{index}{}\end{DoxyParamCaption})}
+
+
+
+Calcula la mitjana d\textquotesingle{}una columna (equivalent a una resposta numèrica) 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em punts} & Els punts d\textquotesingle{}un cluster. \\
+\hline
+{\em index} & Índex per determinar la columna a utilitzar.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Una resposta amb la mitjana de les respostes a l\textquotesingle{}índex donat 
+\end{DoxyReturn}
+
+
+Reimplementat de \mbox{\hyperlink{classclasses_1_1pregunta_1_1_pregunta_a190860eaf033dedbc6b78f624d107101}{classes.\+pregunta.\+Pregunta}}.
+
+\Hypertarget{classclasses_1_1pregunta_1_1_pregunta_numerica_a525644d82b271222b3c3ad8e33c0699b}\index{classes.pregunta.PreguntaNumerica@{classes.pregunta.PreguntaNumerica}!setMaxIfPossible@{setMaxIfPossible}}
+\index{setMaxIfPossible@{setMaxIfPossible}!classes.pregunta.PreguntaNumerica@{classes.pregunta.PreguntaNumerica}}
+\doxysubsubsection{\texorpdfstring{setMaxIfPossible()}{setMaxIfPossible()}}
+{\footnotesize\ttfamily \label{classclasses_1_1pregunta_1_1_pregunta_numerica_a525644d82b271222b3c3ad8e33c0699b} 
+void classes.\+pregunta.\+Pregunta\+Numerica.\+set\+Max\+If\+Possible (\begin{DoxyParamCaption}\item[{double}]{val}{}\end{DoxyParamCaption})}
+
+
+
+Canvia el valor del màxim si el paràmetre és major. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em val} & Valor numèric. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPostcond}{Postcondició}
+max ara té el valor val si aquest és major. 
+\end{DoxyPostcond}
+\Hypertarget{classclasses_1_1pregunta_1_1_pregunta_numerica_a9305c5ba6d87a9cce5888c5e6e783670}\index{classes.pregunta.PreguntaNumerica@{classes.pregunta.PreguntaNumerica}!setMinIfPossible@{setMinIfPossible}}
+\index{setMinIfPossible@{setMinIfPossible}!classes.pregunta.PreguntaNumerica@{classes.pregunta.PreguntaNumerica}}
+\doxysubsubsection{\texorpdfstring{setMinIfPossible()}{setMinIfPossible()}}
+{\footnotesize\ttfamily \label{classclasses_1_1pregunta_1_1_pregunta_numerica_a9305c5ba6d87a9cce5888c5e6e783670} 
+void classes.\+pregunta.\+Pregunta\+Numerica.\+set\+Min\+If\+Possible (\begin{DoxyParamCaption}\item[{double}]{val}{}\end{DoxyParamCaption})}
+
+
+
+Canvia el valor del mínim si el paràmetre és menor. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em val} & Valor numèric. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPostcond}{Postcondició}
+min ara té el valor val si aquest és menor. 
+\end{DoxyPostcond}
+
+
+La documentació d\textquotesingle{}aquesta classe es va generar a partir del següent fitxer\+:\begin{DoxyCompactItemize}
+\item 
+C\+:/\+Users/mario/\+Documents/uni/prop/subgrup-\/prop33.\+2/\+FONTS/main/classes/pregunta/\mbox{\hyperlink{_pregunta_numerica_8java}{Pregunta\+Numerica.\+java}}\end{DoxyCompactItemize}

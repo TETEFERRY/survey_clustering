@@ -1,0 +1,18 @@
+<map id="test.pregunta.PreguntaNumericaTest" name="test.pregunta.PreguntaNumericaTest">
+<area shape="rect" id="Node000001" title=" " alt="" coords="937,85,1171,112"/>
+<area shape="rect" id="Node000002" href="$classclasses_1_1resposta_1_1_resposta_numerica.html" title="Resposta Numerica." alt="" coords="547,16,728,59"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="743,50,961,84,956,85,743,55"/>
+<area shape="rect" id="Node000003" href="$classclasses_1_1resposta_1_1_resposta.html" title="Classe abstracta que representa una resposta genèrica." alt="" coords="235,5,415,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="431,22,550,31,545,33,431,28"/>
+<area shape="rect" id="Node000004" href="$classclasses_1_1pregunta_1_1_pregunta_numerica.html" title="Representació d&#39;una pregunta numèrica." alt="" coords="237,64,413,107"/>
+<area shape="poly" id="edge8_Node000001_Node000004" title=" " alt="" coords="429,85,938,94,935,99,429,90"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="428,67,549,50,544,52,429,72"/>
+<area shape="rect" id="Node000005" href="$classclasses_1_1pregunta_1_1_pregunta.html" title="Representació abstracta d&#39;una pregunta qualsevol." alt="" coords="5,72,182,99"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="197,83,239,84,234,86,198,88"/>
+<area shape="rect" id="Node000006" href="$classclasses_1_1resposta_usuari_1_1_resposta_usuari.html" title="Representació d&#39;un conjunt de respostes d&#39;una Persona d&#39;una enquesta." alt="" coords="528,147,747,189"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="762,175,837,174,912,163,945,152,978,139,1029,113,1034,112,980,143,947,157,913,168,837,179,762,181"/>
+<area shape="rect" id="Node000007" href="$classclasses_1_1persona_1_1_persona.html" title=" " alt="" coords="241,147,409,173"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="425,160,531,165,525,166,425,165"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="231,197,419,240"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="434,198,525,186,530,185,435,204"/>
+</map>

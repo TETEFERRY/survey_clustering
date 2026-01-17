@@ -1,0 +1,18 @@
+var searchData=
+[
+  ['registrarusuari_0',['registrarUsuari',['../classcontroladors_1_1_controlador_domini.html#a059049409c811f0d5c1cf861a0415fe8',1,'controladors.ControladorDomini.registrarUsuari()'],['../classcontroladors_1_1_controlador_presentacio.html#ab30fdc8061b6cdc2881f8621c24bf5b7',1,'controladors.ControladorPresentacio.registrarUsuari()']]],
+  ['reiniciar_1',['reiniciar',['../classcontroladors_1_1_cluster_analyzer_ctrl.html#a9fb2f6b63e928d716d7f20d1d23a21ec',1,'controladors::ClusterAnalyzerCtrl']]],
+  ['resetloadingstate_2',['resetLoadingState',['../classinterficie_1_1_analisis_view.html#aba986fe5acd67dd79ab7018c0f5dd477',1,'interficie::AnalisisView']]],
+  ['respondreenquesta_3',['respondreEnquesta',['../classinterficie_1_1_gestio_respostes_view.html#abb1d01aaa5a987c245d8d69257c23ab5',1,'interficie::GestioRespostesView']]],
+  ['respondrepreguntaarray_4',['respondrePreguntaArray',['../classcontroladors_1_1_controlador_domini.html#a698a6d094dff2a283cc1550d1bf72fde',1,'controladors.ControladorDomini.respondrePreguntaArray()'],['../classcontroladors_1_1_controlador_presentacio.html#afaac58151cdbb63a8cd4b7bd75e6f81a',1,'controladors.ControladorPresentacio.respondrePreguntaArray()']]],
+  ['respondrepreguntanormal_5',['respondrePreguntaNormal',['../classcontroladors_1_1_controlador_domini.html#a32e519c9fdf1ebe79917abba5b7f6a0d',1,'controladors.ControladorDomini.respondrePreguntaNormal()'],['../classcontroladors_1_1_controlador_presentacio.html#a0e64925ac4c99affd3f4b5d1fe489a06',1,'controladors.ControladorPresentacio.respondrePreguntaNormal()']]],
+  ['respondreview_6',['RespondreView',['../classinterficie_1_1_respondre_view.html#ad6c9cdec286e9e1627391a2adf4bb1d0',1,'interficie::RespondreView']]],
+  ['resposta_7',['Resposta',['../classclasses_1_1resposta_1_1_resposta.html#a5a467cb0010ab40092d1f3d192165d61',1,'classes::resposta::Resposta']]],
+  ['respostalliure_8',['RespostaLliure',['../classclasses_1_1resposta_1_1_resposta_lliure.html#ae94817b159bcdda751201498c0ff8535',1,'classes::resposta::RespostaLliure']]],
+  ['respostamultiplechoice_9',['RespostaMultipleChoice',['../classclasses_1_1resposta_1_1_resposta_multiple_choice.html#a90e1af6344ed5389a3d4698b8ce9e874',1,'classes::resposta::RespostaMultipleChoice']]],
+  ['respostanumerica_10',['RespostaNumerica',['../classclasses_1_1resposta_1_1_resposta_numerica.html#a0c24cc6ed815282cd745d8b648456578',1,'classes::resposta::RespostaNumerica']]],
+  ['respostaqualitativanoordenada_11',['RespostaQualitativaNoOrdenada',['../classclasses_1_1resposta_1_1_resposta_qualitativa_no_ordenada.html#a1bc6bd7b91d095d3c4d89ad36c1a9903',1,'classes::resposta::RespostaQualitativaNoOrdenada']]],
+  ['respostaqualitativaordenada_12',['RespostaQualitativaOrdenada',['../classclasses_1_1resposta_1_1_resposta_qualitativa_ordenada.html#af9366e6e7c3fea969200c6c746cabe53',1,'classes::resposta::RespostaQualitativaOrdenada']]],
+  ['respostausuari_13',['RespostaUsuari',['../classclasses_1_1resposta_usuari_1_1_resposta_usuari.html#a428bb3bef883aeebbcfb3d1d4b2bf1b9',1,'classes.respostaUsuari.RespostaUsuari.RespostaUsuari(Persona usuari)'],['../classclasses_1_1resposta_usuari_1_1_resposta_usuari.html#a0edeabed23d22e71fff8e1d42ac15cf2',1,'classes.respostaUsuari.RespostaUsuari.RespostaUsuari(Persona usuari, ArrayList&lt; Resposta &gt; respostes)']]],
+  ['respostespossiblesimportables_14',['respostesPossiblesImportables',['../classclasses_1_1persistencia_1_1_persistencia.html#a860fc235b33f54c87cd3f2845b3f84c2',1,'classes.persistencia.Persistencia.respostesPossiblesImportables()'],['../classcontroladors_1_1_controlador_persistencia.html#a241c5c5d20722b7e76780e09f2762fd8',1,'controladors.ControladorPersistencia.respostesPossiblesImportables()']]]
+];

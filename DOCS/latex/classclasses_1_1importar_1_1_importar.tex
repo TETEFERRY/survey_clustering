@@ -1,0 +1,183 @@
+\doxysection{Referència de la Classe classes.\+importar.\+Importar}
+\hypertarget{classclasses_1_1importar_1_1_importar}{}\label{classclasses_1_1importar_1_1_importar}\index{classes.importar.Importar@{classes.importar.Importar}}
+
+
+\doxylink{classclasses_1_1importar_1_1_importar}{Importar} (Singleton)  
+
+
+
+
+Diagrama de col·laboració per a classes.\+importar.\+Importar\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classclasses_1_1importar_1_1_importar__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Mètodes públics}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classclasses_1_1enquesta_1_1_enquesta}{Enquesta}} \mbox{\hyperlink{classclasses_1_1importar_1_1_importar_a339d576ea49e46a72ab9f564ced2af15}{importar\+Enquesta}} (String id, \mbox{\hyperlink{classclasses_1_1persona_1_1_persona}{Persona}} creador)
+\begin{DoxyCompactList}\small\item\em Pasa la informació de String a una nova Enquesta. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classclasses_1_1enquesta_1_1_enquesta}{Enquesta}} \mbox{\hyperlink{classclasses_1_1importar_1_1_importar_abcde9e93256accb6d5cb413b4c8dc71b}{load\+Enquesta}} (String id, \mbox{\hyperlink{classclasses_1_1persona_1_1_persona}{Persona}} creador)
+\begin{DoxyCompactList}\small\item\em Pasa la informació de String a una nova Enquesta. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classclasses_1_1importar_1_1_importar_a492af2d76ad5d1bf819b6d988fa6249e}{import\+Respostes}} (\mbox{\hyperlink{classclasses_1_1enquesta_1_1_enquesta}{Enquesta}} e, Hash\+Map$<$ String, \mbox{\hyperlink{classclasses_1_1persona_1_1_persona}{Persona}} $>$ usuarios)
+\begin{DoxyCompactList}\small\item\em afegeix a l\textquotesingle{}enquesta les respostes. \end{DoxyCompactList}\item 
+Hash\+Map$<$ String, \mbox{\hyperlink{classclasses_1_1persona_1_1_persona}{Persona}} $>$ \mbox{\hyperlink{classclasses_1_1importar_1_1_importar_a7102439ea0f58d1a9f1ec5600f68ce6c}{import\+Users}} ()
+\begin{DoxyCompactList}\small\item\em Crea el mapa de usuaris registrats amb els usuaris guardats. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Mètodes Públics Estàtics}
+\begin{DoxyCompactItemize}
+\item 
+static \mbox{\hyperlink{classclasses_1_1importar_1_1_importar}{Importar}} \mbox{\hyperlink{classclasses_1_1importar_1_1_importar_ae872760eb91ef4ebc0c90792b62cba44}{get\+Instance}} ()
+\begin{DoxyCompactList}\small\item\em Obté l\textquotesingle{}única instància de la classe importar. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Mètodes Privats}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classclasses_1_1importar_1_1_importar_ae00769870edd1c76defa44b3dbf635da}{Importar}} ()
+\begin{DoxyCompactList}\small\item\em Constructora privada per evitar instanciació externa. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Atributs Privats Estàtics}
+\begin{DoxyCompactItemize}
+\item 
+static \mbox{\hyperlink{classcontroladors_1_1_controlador_persistencia}{Controlador\+Persistencia}} \mbox{\hyperlink{classclasses_1_1importar_1_1_importar_a3ceff3c94e0eca970c618c19ab43757c}{controladorP}}
+\item 
+static \mbox{\hyperlink{classclasses_1_1importar_1_1_importar}{Importar}} \mbox{\hyperlink{classclasses_1_1importar_1_1_importar_ad0d888bbffce72e3b6240a6584343ae0}{instance}} = null
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Descripció Detallada}
+\doxylink{classclasses_1_1importar_1_1_importar}{Importar} (Singleton) 
+
+\begin{DoxyVerb}   Els métodes transformen de String a objecte. Obté els Strings cridant al controlador de Persistencia.
+\end{DoxyVerb}
+ \begin{DoxyAuthor}{Autor}
+Mario Cid 
+\end{DoxyAuthor}
+
+
+\doxysubsection{Documentació del Constructor i el Destructor}
+\Hypertarget{classclasses_1_1importar_1_1_importar_ae00769870edd1c76defa44b3dbf635da}\index{classes.importar.Importar@{classes.importar.Importar}!Importar@{Importar}}
+\index{Importar@{Importar}!classes.importar.Importar@{classes.importar.Importar}}
+\doxysubsubsection{\texorpdfstring{Importar()}{Importar()}}
+{\footnotesize\ttfamily \label{classclasses_1_1importar_1_1_importar_ae00769870edd1c76defa44b3dbf635da} 
+classes.\+importar.\+Importar.\+Importar (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Constructora privada per evitar instanciació externa. 
+
+
+
+\doxysubsection{Documentació de les Funcions Membre}
+\Hypertarget{classclasses_1_1importar_1_1_importar_ae872760eb91ef4ebc0c90792b62cba44}\index{classes.importar.Importar@{classes.importar.Importar}!getInstance@{getInstance}}
+\index{getInstance@{getInstance}!classes.importar.Importar@{classes.importar.Importar}}
+\doxysubsubsection{\texorpdfstring{getInstance()}{getInstance()}}
+{\footnotesize\ttfamily \label{classclasses_1_1importar_1_1_importar_ae872760eb91ef4ebc0c90792b62cba44} 
+static \mbox{\hyperlink{classclasses_1_1importar_1_1_importar}{Importar}} classes.\+importar.\+Importar.\+get\+Instance (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Obté l\textquotesingle{}única instància de la classe importar. 
+
+\begin{DoxyReturn}{Retorna}
+La instància de la classe importar 
+\end{DoxyReturn}
+\Hypertarget{classclasses_1_1importar_1_1_importar_a339d576ea49e46a72ab9f564ced2af15}\index{classes.importar.Importar@{classes.importar.Importar}!importarEnquesta@{importarEnquesta}}
+\index{importarEnquesta@{importarEnquesta}!classes.importar.Importar@{classes.importar.Importar}}
+\doxysubsubsection{\texorpdfstring{importarEnquesta()}{importarEnquesta()}}
+{\footnotesize\ttfamily \label{classclasses_1_1importar_1_1_importar_a339d576ea49e46a72ab9f564ced2af15} 
+\mbox{\hyperlink{classclasses_1_1enquesta_1_1_enquesta}{Enquesta}} classes.\+importar.\+Importar.\+importar\+Enquesta (\begin{DoxyParamCaption}\item[{String}]{id}{, }\item[{\mbox{\hyperlink{classclasses_1_1persona_1_1_persona}{Persona}}}]{creador}{}\end{DoxyParamCaption})}
+
+
+
+Pasa la informació de String a una nova Enquesta. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em id} & Nom de l\textquotesingle{}enquesta. \\
+\hline
+{\em creador} & Persona que importa l\textquotesingle{}enquesta. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Enquesta importada del archiu id.\+csv.  
+\end{DoxyReturn}
+\Hypertarget{classclasses_1_1importar_1_1_importar_a492af2d76ad5d1bf819b6d988fa6249e}\index{classes.importar.Importar@{classes.importar.Importar}!importRespostes@{importRespostes}}
+\index{importRespostes@{importRespostes}!classes.importar.Importar@{classes.importar.Importar}}
+\doxysubsubsection{\texorpdfstring{importRespostes()}{importRespostes()}}
+{\footnotesize\ttfamily \label{classclasses_1_1importar_1_1_importar_a492af2d76ad5d1bf819b6d988fa6249e} 
+void classes.\+importar.\+Importar.\+import\+Respostes (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classclasses_1_1enquesta_1_1_enquesta}{Enquesta}}}]{e}{, }\item[{Hash\+Map$<$ String, \mbox{\hyperlink{classclasses_1_1persona_1_1_persona}{Persona}} $>$}]{usuarios}{}\end{DoxyParamCaption})}
+
+
+
+afegeix a l\textquotesingle{}enquesta les respostes. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em e} & Enquesta a la que es vol importar respostes. \\
+\hline
+{\em usuarios} & Mapa de usuaris registrats \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+L\textquotesingle{}enquesta té nom y preguntes 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+L\textquotesingle{}enquesta té afegides les respostes guardades. 
+\end{DoxyPostcond}
+\Hypertarget{classclasses_1_1importar_1_1_importar_a7102439ea0f58d1a9f1ec5600f68ce6c}\index{classes.importar.Importar@{classes.importar.Importar}!importUsers@{importUsers}}
+\index{importUsers@{importUsers}!classes.importar.Importar@{classes.importar.Importar}}
+\doxysubsubsection{\texorpdfstring{importUsers()}{importUsers()}}
+{\footnotesize\ttfamily \label{classclasses_1_1importar_1_1_importar_a7102439ea0f58d1a9f1ec5600f68ce6c} 
+Hash\+Map$<$ String, \mbox{\hyperlink{classclasses_1_1persona_1_1_persona}{Persona}} $>$ classes.\+importar.\+Importar.\+import\+Users (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Crea el mapa de usuaris registrats amb els usuaris guardats. 
+
+\begin{DoxyPostcond}{Postcondició}
+El mapa té tots els usuaris registrats anteriorment. 
+\end{DoxyPostcond}
+\Hypertarget{classclasses_1_1importar_1_1_importar_abcde9e93256accb6d5cb413b4c8dc71b}\index{classes.importar.Importar@{classes.importar.Importar}!loadEnquesta@{loadEnquesta}}
+\index{loadEnquesta@{loadEnquesta}!classes.importar.Importar@{classes.importar.Importar}}
+\doxysubsubsection{\texorpdfstring{loadEnquesta()}{loadEnquesta()}}
+{\footnotesize\ttfamily \label{classclasses_1_1importar_1_1_importar_abcde9e93256accb6d5cb413b4c8dc71b} 
+\mbox{\hyperlink{classclasses_1_1enquesta_1_1_enquesta}{Enquesta}} classes.\+importar.\+Importar.\+load\+Enquesta (\begin{DoxyParamCaption}\item[{String}]{id}{, }\item[{\mbox{\hyperlink{classclasses_1_1persona_1_1_persona}{Persona}}}]{creador}{}\end{DoxyParamCaption})}
+
+
+
+Pasa la informació de String a una nova Enquesta. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em id} & Nom de l\textquotesingle{}enquesta. \\
+\hline
+{\em creador} & Persona que importa l\textquotesingle{}enquesta. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+Existeix una enquesta guardada en la carpeta de usuari del creador amb el nom id. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+Es crea una enquesta amb la informació de l\textquotesingle{}enquesta guardada 
+\end{DoxyPostcond}
+
+
+\doxysubsection{Documentació de les Dades Membre}
+\Hypertarget{classclasses_1_1importar_1_1_importar_a3ceff3c94e0eca970c618c19ab43757c}\index{classes.importar.Importar@{classes.importar.Importar}!controladorP@{controladorP}}
+\index{controladorP@{controladorP}!classes.importar.Importar@{classes.importar.Importar}}
+\doxysubsubsection{\texorpdfstring{controladorP}{controladorP}}
+{\footnotesize\ttfamily \label{classclasses_1_1importar_1_1_importar_a3ceff3c94e0eca970c618c19ab43757c} 
+\mbox{\hyperlink{classcontroladors_1_1_controlador_persistencia}{Controlador\+Persistencia}} classes.\+importar.\+Importar.\+controladorP\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [private]}}
+
+Instància única de controlador de persistencia \Hypertarget{classclasses_1_1importar_1_1_importar_ad0d888bbffce72e3b6240a6584343ae0}\index{classes.importar.Importar@{classes.importar.Importar}!instance@{instance}}
+\index{instance@{instance}!classes.importar.Importar@{classes.importar.Importar}}
+\doxysubsubsection{\texorpdfstring{instance}{instance}}
+{\footnotesize\ttfamily \label{classclasses_1_1importar_1_1_importar_ad0d888bbffce72e3b6240a6584343ae0} 
+\mbox{\hyperlink{classclasses_1_1importar_1_1_importar}{Importar}} classes.\+importar.\+Importar.\+instance = null\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [private]}}
+
+Instància única per al singleton 
+
+La documentació d\textquotesingle{}aquesta classe es va generar a partir del següent fitxer\+:\begin{DoxyCompactItemize}
+\item 
+C\+:/\+Users/mario/\+Documents/uni/prop/subgrup-\/prop33.\+2/\+FONTS/main/classes/importar/\mbox{\hyperlink{_importar_8java}{Importar.\+java}}\end{DoxyCompactItemize}

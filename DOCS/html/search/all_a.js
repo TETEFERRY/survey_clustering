@@ -1,0 +1,19 @@
+var searchData=
+[
+  ['levenshteindistance_0',['levenshteinDistance',['../classclasses_1_1resposta_1_1_resposta_lliure.html#afc17ee924d9d30adb31b257cbe309e24',1,'classes::resposta::RespostaLliure']]],
+  ['llargada_1',['LLARGADA',['../classclasses_1_1contrassenya_1_1_contrasenya.html#af25b593ba8b5fbdbdb450b0ed40b6924',1,'classes::contrassenya::Contrasenya']]],
+  ['llegirforaderang_2',['llegirForaDeRang',['../classtest_1_1resposta_usuari_1_1_resposta_usuari_test.html#ae0f44dfbdc97f4717bf5ace5e6b292fd',1,'test::respostaUsuari::RespostaUsuariTest']]],
+  ['llista_5fpreguntes_3',['llista_preguntes',['../classinterficie_1_1_creacio_view.html#a691ae5e07ef8c70bb1f64d4287ecbe00',1,'interficie::CreacioView']]],
+  ['loadenquesta_4',['loadEnquesta',['../classclasses_1_1importar_1_1_importar.html#abcde9e93256accb6d5cb413b4c8dc71b',1,'classes.importar.Importar.loadEnquesta()'],['../classclasses_1_1persistencia_1_1_persistencia.html#a437ec6973c9247480254157c5e85578a',1,'classes.persistencia.Persistencia.loadEnquesta()'],['../classcontroladors_1_1_controlador_persistencia.html#ae4206317364644cce6a500f2c28ec68e',1,'controladors.ControladorPersistencia.loadEnquesta()']]],
+  ['loadingbox_5',['loadingBox',['../classinterficie_1_1_analisis_view.html#a6784c611feb995e800d0a4bb16ea6815',1,'interficie::AnalisisView']]],
+  ['loadingindicator_6',['loadingIndicator',['../classinterficie_1_1_analisis_view.html#a57d52dbe5a0ac59a4934cbf2be88c389',1,'interficie::AnalisisView']]],
+  ['loadinglabel_7',['loadingLabel',['../classinterficie_1_1_analisis_view.html#a346e65e2ad02083e7fa21772e1d0f0a9',1,'interficie::AnalisisView']]],
+  ['loginbutton_8',['loginButton',['../classinterficie_1_1_login_view.html#afd517b291c5344f116ff3bc53f7d7bf0',1,'interficie::LoginView']]],
+  ['loginusuari_9',['logInUsuari',['../classcontroladors_1_1_controlador_domini.html#a88cf6bd7274b9cb60ec4ea4bfe4cc9ce',1,'controladors::ControladorDomini']]],
+  ['loginusuari_10',['loginUsuari',['../classcontroladors_1_1_controlador_presentacio.html#a4b88558350bdfc1739957b2fde0fd816',1,'controladors::ControladorPresentacio']]],
+  ['loginview_11',['LoginView',['../classinterficie_1_1_login_view.html',1,'interficie.LoginView'],['../classinterficie_1_1_login_view.html#ad38f24245438495a5ab70f0ed1118c45',1,'interficie.LoginView.LoginView()']]],
+  ['loginview_2ejava_12',['LoginView.java',['../_login_view_8java.html',1,'']]],
+  ['logout_13',['logout',['../classinterficie_1_1_session_manager.html#adb3d3c907f39e3a8aebf878be0344721',1,'interficie::SessionManager']]],
+  ['logoutusuari_14',['logOutUsuari',['../classcontroladors_1_1_controlador_domini.html#ac5911d9a06da3cce6b32490cf1d85568',1,'controladors.ControladorDomini.logOutUsuari()'],['../classcontroladors_1_1_controlador_presentacio.html#afd503cf4ce69c1bcaf0ae2f13c2d9e61',1,'controladors.ControladorPresentacio.logOutUsuari()']]],
+  ['lowerbuttons_15',['lowerButtons',['../classinterficie_1_1_creacio_view.html#aa71000cdf9660e49f431592c5a289c15',1,'interficie.CreacioView.lowerButtons()'],['../classinterficie_1_1_respondre_view.html#a8e1d0bac85d81482d7d5816279041c93',1,'interficie.RespondreView.lowerButtons()']]]
+];

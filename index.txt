@@ -1,0 +1,51 @@
+================================================================================
+DIRECTORI ARREL - CLUSTERING D'ENQUESTES (GRUP 33.2)
+================================================================================
+
+ESTRUCTURA DEL PROJECTE:
+
+ DOCS/
+   - Documentació del projecte
+   - Doxyfile: Configuració per generar documentació amb Doxygen
+   - html/: Documentació generada en format HTML (després d'executar Doxygen)
+
+ EXE/
+   - Executables i dades del projecte
+   - DATA/: Fitxers CSV amb enquestes i respostes (jocs de prova)
+ FONTS/
+   - Codi font Java del programa
+   - Estructura de paquets: domini, persistencia, interficie
+
+ .mvn/wrapper/
+   - Fitxers del Maven Wrapper (per compilar sense tenir Maven instal·lat)
+
+ FITXERS PRINCIPALS:
+
+   • pom.xml
+     Configuració de Maven amb dependències i plugins del projecte
+
+   • mvnw (Linux/macOS) i mvnw.cmd (Windows)
+     Scripts del Maven Wrapper per compilar i executar sense Maven instal·lat
+
+   • INSTRUCCIONS_COMPILACIO.txt
+      LLEGIU AQUEST FITXER PRIMER 
+     Instruccions completes de com compilar i executar el projecte
+
+   • equip.txt
+     Informació dels membres de l'equip
+
+   • index.txt
+     Aquest fitxer - Índex del projecte
+
+================================================================================
+INICI RÀPID:
+================================================================================
+
+Per compilar i executar el projecte, consulteu el fitxer:
+    INSTRUCCIONS_COMPILACIO.txt
+
+Resum ràpid:
+   Windows:  mvnw.cmd clean compile javafx:run
+   Linux:    ./mvnw clean compile javafx:run
+
+================================================================================

@@ -1,0 +1,42 @@
+================================================================================
+DIRECTORI RESPOSTA
+================================================================================
+
+Aquest directori conte les classes que representen els diferents tipus de
+respostes a les preguntes d'una enquesta.
+
+FITXERS:
+
+  Resposta.java
+    Classe base abstracta per a totes les respostes.
+    
+    Funcionalitat comuna:
+    - Emmagatzemar el valor de la resposta
+    - Validar la resposta segons el tipus de pregunta
+
+  RespostaNumerica.java
+    Resposta numerica a una PreguntaNumerica.
+    Emmagatzema un valor numeric (double).
+
+  RespostaLliure.java
+    Resposta de text lliure a una PreguntaLliure.
+    Emmagatzema un string sense restriccions.
+
+  RespostaMultipleChoice.java
+    Resposta a una PreguntaMultipleChoice.
+    Emmagatzema una llista d'opcions seleccionades.
+
+  RespostaQualitativaOrdenada.java
+    Resposta a una PreguntaQualitativaOrdenada.
+    Emmagatzema una opcio amb valor numeric associat.
+
+  RespostaQualitativaNoOrdenada.java
+    Resposta a una PreguntaQualitativaNoOrdenada.
+    Emmagatzema una opcio sense valor numeric.
+
+NOTES:
+  - Cada tipus de resposta correspon a un tipus de pregunta
+  - Les respostes es validen segons el tipus de pregunta
+  - Les respostes es normalitzen per l'analisi de clustering
+
+================================================================================

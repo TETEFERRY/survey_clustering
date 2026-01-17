@@ -1,0 +1,25 @@
+var searchData=
+[
+  ['p_0',['p',['../classclasses_1_1persistencia_1_1_persistencia.html#ad6d8173fd00bb72dd87c14943c6258e3',1,'classes::persistencia::Persistencia']]],
+  ['passwordfield_1',['passwordField',['../classinterficie_1_1_login_view.html#a01912552d4389efd2404e5f3986bcdc6',1,'interficie.LoginView.passwordField'],['../classinterficie_1_1_sign_up_view.html#ae8750ecdcc1004c59da8c011d95d856b',1,'interficie.SignUpView.passwordField']]],
+  ['passwordfieldvisible_2',['passwordFieldVisible',['../classinterficie_1_1_login_view.html#ac1ee3c9e96df12ce9431c96138433634',1,'interficie.LoginView.passwordFieldVisible'],['../classinterficie_1_1_sign_up_view.html#a970cf046910721c45c96d1f4cf213807',1,'interficie.SignUpView.passwordFieldVisible']]],
+  ['passwordvisible_3',['passwordVisible',['../classinterficie_1_1_login_view.html#aaf0ee5a02b023209b6204ba479ba563d',1,'interficie.LoginView.passwordVisible'],['../classinterficie_1_1_sign_up_view.html#a4574fe3952444c36dd45088695189c8c',1,'interficie.SignUpView.passwordVisible']]],
+  ['persistencia_4',['persistencia',['../classcontroladors_1_1_controlador_persistencia.html#a2c1869b81442b42305c9d04563b4b9d4',1,'controladors::ControladorPersistencia']]],
+  ['personamock_5',['personaMock',['../classtest_1_1enquesta_1_1_enquesta_test.html#a4d14362b6783179d78a0160baf97a4f5',1,'test.enquesta.EnquestaTest.personaMock'],['../classtest_1_1resposta_usuari_1_1_resposta_usuari_test.html#a567c62737b5a7edc95ea657c715779d3',1,'test.respostaUsuari.RespostaUsuariTest.personaMock']]],
+  ['personamock1_6',['personaMock1',['../classtest_1_1enquesta_1_1_enquesta_test.html#ab5e6d9efa03a04837d0a26db117e38d2',1,'test::enquesta::EnquestaTest']]],
+  ['personamock2_7',['personaMock2',['../classtest_1_1enquesta_1_1_enquesta_test.html#a3ea6007a5d49ede439b2df72bc6ecf86',1,'test::enquesta::EnquestaTest']]],
+  ['personamock3_8',['personaMock3',['../classtest_1_1enquesta_1_1_enquesta_test.html#a11ed83bd96d219b06738cf146238f621',1,'test::enquesta::EnquestaTest']]],
+  ['pn_9',['pn',['../classclasses_1_1resposta_1_1_resposta_numerica.html#a6e08cca58d49551857312720049c2f08',1,'classes::resposta::RespostaNumerica']]],
+  ['preg_5fopcionals_10',['preg_opcionals',['../classinterficie_1_1_creacio_view.html#a5bda7da3c5ebf8314284035164feae86',1,'interficie::CreacioView']]],
+  ['preguntalliure_11',['preguntaLliure',['../classtest_1_1pregunta_1_1_pregunta_lliure_test.html#a63c366f0f537e80895dd1d614c085de3',1,'test::pregunta::PreguntaLliureTest']]],
+  ['preguntamc_12',['preguntaMC',['../classtest_1_1pregunta_1_1_pregunta_multiple_choice_test.html#a00c6c24f302a6c9d339720e7c4fcdb4d',1,'test::pregunta::PreguntaMultipleChoiceTest']]],
+  ['preguntamock1_13',['preguntaMock1',['../classtest_1_1enquesta_1_1_enquesta_test.html#a78ba6c28b3a45e03dac1bd22b61219fa',1,'test::enquesta::EnquestaTest']]],
+  ['preguntamock2_14',['preguntaMock2',['../classtest_1_1enquesta_1_1_enquesta_test.html#ad809ade0296f54b807aaa6d901abe2b4',1,'test::enquesta::EnquestaTest']]],
+  ['preguntamock3_15',['preguntaMock3',['../classtest_1_1enquesta_1_1_enquesta_test.html#ab6b4366197e40ba962385ae02becef9f',1,'test::enquesta::EnquestaTest']]],
+  ['preguntanumerica_16',['preguntaNumerica',['../classtest_1_1pregunta_1_1_pregunta_numerica_test.html#a986e325dc1effcf951f72c1ae50c8e6c',1,'test::pregunta::PreguntaNumericaTest']]],
+  ['preguntaqno_17',['preguntaQNO',['../classtest_1_1pregunta_1_1_pregunta_qualitativa_no_ordenada_test.html#a8013a6582e64d8917e34f361c6658369',1,'test::pregunta::PreguntaQualitativaNoOrdenadaTest']]],
+  ['preguntaqo_18',['preguntaQO',['../classtest_1_1pregunta_1_1_pregunta_qualitativa_ordenada_test.html#a28a9765a2ffc15eb8c18cbde23fdfca5',1,'test::pregunta::PreguntaQualitativaOrdenadaTest']]],
+  ['preguntes_19',['preguntes',['../classclasses_1_1cluster_1_1_cluster.html#a56497c0d414b795485412d0cd5c2cf0a',1,'classes.cluster.Cluster.preguntes'],['../classcontroladors_1_1_cluster_analyzer_ctrl.html#a2e353c1800ff8ab1cf5cc78b65f29e93',1,'controladors.ClusterAnalyzerCtrl.preguntes'],['../classinterficie_1_1_creacio_view.html#a175f37036028fab731a8db70cd748b1a',1,'interficie.CreacioView.preguntes']]],
+  ['preview_5flimit_20',['PREVIEW_LIMIT',['../classinterficie_1_1_gestionar_usuaris_view.html#a1df44a34628b88a0050cb3e1648fa9cf',1,'interficie::GestionarUsuarisView']]],
+  ['punts_21',['punts',['../classclasses_1_1cluster_1_1_cluster.html#adbc70566635f1d51ca2734f08757ee83',1,'classes::cluster::Cluster']]]
+];

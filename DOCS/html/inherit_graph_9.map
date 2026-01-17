@@ -1,0 +1,5 @@
+<map id="Jerarquia Gràfica de la Classe" name="Jerarquia Gràfica de la Classe">
+<area shape="rect" id="Node000000" href="$classclasses_1_1persona_1_1_persona.html" title=" " alt="" coords="5,5,174,32"/>
+<area shape="rect" id="Node000001" href="$classclasses_1_1persona_1_1_admin.html" title="Classe que representa un administrador. De moment classe buida sense atributs ni metodes...." alt="" coords="222,5,379,32"/>
+<area shape="poly" id="edge10_Node000000_Node000001" title=" " alt="" coords="189,16,224,19,219,19,189,21"/>
+</map>

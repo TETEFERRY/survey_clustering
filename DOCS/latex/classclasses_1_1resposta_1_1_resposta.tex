@@ -1,0 +1,149 @@
+\doxysection{Referència de la Classe classes.\+resposta.\+Resposta}
+\hypertarget{classclasses_1_1resposta_1_1_resposta}{}\label{classclasses_1_1resposta_1_1_resposta}\index{classes.resposta.Resposta@{classes.resposta.Resposta}}
+
+
+Classe abstracta que representa una resposta genèrica.  
+
+
+
+
+Diagrama d\textquotesingle{}Herència per a classes.\+resposta.\+Resposta\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classclasses_1_1resposta_1_1_resposta__inherit__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Mètodes públics}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classclasses_1_1resposta_1_1_resposta_a5a467cb0010ab40092d1f3d192165d61}{Resposta}} ()
+\item 
+abstract void \mbox{\hyperlink{classclasses_1_1resposta_1_1_resposta_a1a2b1624154083d9470d8a8a3b7bf46e}{set\+Resposta}} (Object resposta)
+\begin{DoxyCompactList}\small\item\em Cambia el valor de la resposta. \end{DoxyCompactList}\item 
+abstract Object \mbox{\hyperlink{classclasses_1_1resposta_1_1_resposta_a3d2abe8aeae7c062270029843d4e8d8f}{get\+Resposta}} ()
+\begin{DoxyCompactList}\small\item\em Retorna el contingut de la resposta. \end{DoxyCompactList}\item 
+abstract double \mbox{\hyperlink{classclasses_1_1resposta_1_1_resposta_a2d94218dd07464674153140c15109d49}{distancia}} (\mbox{\hyperlink{classclasses_1_1resposta_1_1_resposta}{Resposta}} r)
+\begin{DoxyCompactList}\small\item\em Calcula la distància entre la resposta i un altre del mateix tipus. \end{DoxyCompactList}\item 
+abstract \mbox{\hyperlink{classclasses_1_1resposta_1_1_resposta}{Resposta}} \mbox{\hyperlink{classclasses_1_1resposta_1_1_resposta_a693d6809eac21cbd2b680b0e12832796}{copia}} ()
+\begin{DoxyCompactList}\small\item\em Retorna una resposta amb el mateix valor. \end{DoxyCompactList}\item 
+abstract boolean \mbox{\hyperlink{classclasses_1_1resposta_1_1_resposta_a55ae6a64c4d3a02f76d0fd075fbbc577}{equals}} (\mbox{\hyperlink{classclasses_1_1resposta_1_1_resposta}{Resposta}} r)
+\begin{DoxyCompactList}\small\item\em Comproba si 2 respostes són iguals. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Descripció Detallada}
+Classe abstracta que representa una resposta genèrica. 
+
+Totes les respostes específiques (numèriques, lliures, qualitatives, etc.) hereten d’aquesta classe i han d’implementar els seus mètodes abstractes. 
+
+\doxysubsection{Documentació del Constructor i el Destructor}
+\Hypertarget{classclasses_1_1resposta_1_1_resposta_a5a467cb0010ab40092d1f3d192165d61}\index{classes.resposta.Resposta@{classes.resposta.Resposta}!Resposta@{Resposta}}
+\index{Resposta@{Resposta}!classes.resposta.Resposta@{classes.resposta.Resposta}}
+\doxysubsubsection{\texorpdfstring{Resposta()}{Resposta()}}
+{\footnotesize\ttfamily \label{classclasses_1_1resposta_1_1_resposta_a5a467cb0010ab40092d1f3d192165d61} 
+classes.\+resposta.\+Resposta.\+Resposta (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+\doxysubsection{Documentació de les Funcions Membre}
+\Hypertarget{classclasses_1_1resposta_1_1_resposta_a693d6809eac21cbd2b680b0e12832796}\index{classes.resposta.Resposta@{classes.resposta.Resposta}!copia@{copia}}
+\index{copia@{copia}!classes.resposta.Resposta@{classes.resposta.Resposta}}
+\doxysubsubsection{\texorpdfstring{copia()}{copia()}}
+{\footnotesize\ttfamily \label{classclasses_1_1resposta_1_1_resposta_a693d6809eac21cbd2b680b0e12832796} 
+abstract \mbox{\hyperlink{classclasses_1_1resposta_1_1_resposta}{Resposta}} classes.\+resposta.\+Resposta.\+copia (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [abstract]}}
+
+
+
+Retorna una resposta amb el mateix valor. 
+
+\begin{DoxyReturn}{Retorna}
+\doxylink{classclasses_1_1resposta_1_1_resposta}{Resposta} amb el mateix valor. 
+\end{DoxyReturn}
+
+
+Reimplementat a \mbox{\hyperlink{classclasses_1_1resposta_1_1_resposta_lliure_a5f5b1800c8ce5a22983234f6f8f94016}{classes.\+resposta.\+Resposta\+Lliure}}, \mbox{\hyperlink{classclasses_1_1resposta_1_1_resposta_multiple_choice_a9baef425151516cb576241e884cfb8af}{classes.\+resposta.\+Resposta\+Multiple\+Choice}}, \mbox{\hyperlink{classclasses_1_1resposta_1_1_resposta_numerica_a318c0c78fbcd39a96bd3d4ef3a0df76e}{classes.\+resposta.\+Resposta\+Numerica}}, \mbox{\hyperlink{classclasses_1_1resposta_1_1_resposta_qualitativa_no_ordenada_a732cc5480f45abd80afb1879eb3557fe}{classes.\+resposta.\+Resposta\+Qualitativa\+No\+Ordenada}} i \mbox{\hyperlink{classclasses_1_1resposta_1_1_resposta_qualitativa_ordenada_ab16edbe3beb5c2a0b27eacb88eb7d2e8}{classes.\+resposta.\+Resposta\+Qualitativa\+Ordenada}}.
+
+\Hypertarget{classclasses_1_1resposta_1_1_resposta_a2d94218dd07464674153140c15109d49}\index{classes.resposta.Resposta@{classes.resposta.Resposta}!distancia@{distancia}}
+\index{distancia@{distancia}!classes.resposta.Resposta@{classes.resposta.Resposta}}
+\doxysubsubsection{\texorpdfstring{distancia()}{distancia()}}
+{\footnotesize\ttfamily \label{classclasses_1_1resposta_1_1_resposta_a2d94218dd07464674153140c15109d49} 
+abstract double classes.\+resposta.\+Resposta.\+distancia (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classclasses_1_1resposta_1_1_resposta}{Resposta}}}]{r}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [abstract]}}
+
+
+
+Calcula la distància entre la resposta i un altre del mateix tipus. 
+
+\begin{DoxyReturn}{Retorna}
+Distància entre les 2 respostes. 
+\end{DoxyReturn}
+
+
+Reimplementat a \mbox{\hyperlink{classclasses_1_1resposta_1_1_resposta_lliure_a337de90def96880458e215a7baa3c98a}{classes.\+resposta.\+Resposta\+Lliure}}, \mbox{\hyperlink{classclasses_1_1resposta_1_1_resposta_multiple_choice_a30b4c388ec0af75af50f47cb4e5b6118}{classes.\+resposta.\+Resposta\+Multiple\+Choice}}, \mbox{\hyperlink{classclasses_1_1resposta_1_1_resposta_numerica_a3b94f98ea5ddf6cce1d7804c6593dfa8}{classes.\+resposta.\+Resposta\+Numerica}}, \mbox{\hyperlink{classclasses_1_1resposta_1_1_resposta_qualitativa_no_ordenada_ae32f6056ca82b50cc44a21fdb03585b2}{classes.\+resposta.\+Resposta\+Qualitativa\+No\+Ordenada}} i \mbox{\hyperlink{classclasses_1_1resposta_1_1_resposta_qualitativa_ordenada_aa3c665f4c8fde9eaa20620e2a91569e2}{classes.\+resposta.\+Resposta\+Qualitativa\+Ordenada}}.
+
+\Hypertarget{classclasses_1_1resposta_1_1_resposta_a55ae6a64c4d3a02f76d0fd075fbbc577}\index{classes.resposta.Resposta@{classes.resposta.Resposta}!equals@{equals}}
+\index{equals@{equals}!classes.resposta.Resposta@{classes.resposta.Resposta}}
+\doxysubsubsection{\texorpdfstring{equals()}{equals()}}
+{\footnotesize\ttfamily \label{classclasses_1_1resposta_1_1_resposta_a55ae6a64c4d3a02f76d0fd075fbbc577} 
+abstract boolean classes.\+resposta.\+Resposta.\+equals (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classclasses_1_1resposta_1_1_resposta}{Resposta}}}]{r}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [abstract]}}
+
+
+
+Comproba si 2 respostes són iguals. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em r} & \doxylink{classclasses_1_1resposta_1_1_resposta}{Resposta} del mateix tipus \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+True si tenen el mateix valor, false si no. 
+\end{DoxyReturn}
+
+
+Reimplementat a \mbox{\hyperlink{classclasses_1_1resposta_1_1_resposta_lliure_af766dc12fe5381d64bb92f5e4dec96ec}{classes.\+resposta.\+Resposta\+Lliure}}, \mbox{\hyperlink{classclasses_1_1resposta_1_1_resposta_multiple_choice_a5fe17a42c256d7bda22abc46e953728d}{classes.\+resposta.\+Resposta\+Multiple\+Choice}}, \mbox{\hyperlink{classclasses_1_1resposta_1_1_resposta_numerica_a2f8bafa17433ed3f4ab84e38d39a734d}{classes.\+resposta.\+Resposta\+Numerica}}, \mbox{\hyperlink{classclasses_1_1resposta_1_1_resposta_qualitativa_no_ordenada_a72e77490999f13a9d8a6b4a9db16d546}{classes.\+resposta.\+Resposta\+Qualitativa\+No\+Ordenada}} i \mbox{\hyperlink{classclasses_1_1resposta_1_1_resposta_qualitativa_ordenada_ae6557e1f8a0768f63dda0a58a2967edc}{classes.\+resposta.\+Resposta\+Qualitativa\+Ordenada}}.
+
+\Hypertarget{classclasses_1_1resposta_1_1_resposta_a3d2abe8aeae7c062270029843d4e8d8f}\index{classes.resposta.Resposta@{classes.resposta.Resposta}!getResposta@{getResposta}}
+\index{getResposta@{getResposta}!classes.resposta.Resposta@{classes.resposta.Resposta}}
+\doxysubsubsection{\texorpdfstring{getResposta()}{getResposta()}}
+{\footnotesize\ttfamily \label{classclasses_1_1resposta_1_1_resposta_a3d2abe8aeae7c062270029843d4e8d8f} 
+abstract Object classes.\+resposta.\+Resposta.\+get\+Resposta (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [abstract]}}
+
+
+
+Retorna el contingut de la resposta. 
+
+\begin{DoxyReturn}{Retorna}
+Objecte que representa la resposta concreta. 
+\end{DoxyReturn}
+
+
+Reimplementat a \mbox{\hyperlink{classclasses_1_1resposta_1_1_resposta_lliure_ac04f9ffa931e6735e5f88335a0a4046f}{classes.\+resposta.\+Resposta\+Lliure}}, \mbox{\hyperlink{classclasses_1_1resposta_1_1_resposta_multiple_choice_a5b17414c5c23c84e142fe0298e75e4bd}{classes.\+resposta.\+Resposta\+Multiple\+Choice}}, \mbox{\hyperlink{classclasses_1_1resposta_1_1_resposta_numerica_aaf62999ac402b839d7518f09fc29dc1d}{classes.\+resposta.\+Resposta\+Numerica}}, \mbox{\hyperlink{classclasses_1_1resposta_1_1_resposta_qualitativa_no_ordenada_a8676dd47f6a032a142c14b8b5edea804}{classes.\+resposta.\+Resposta\+Qualitativa\+No\+Ordenada}} i \mbox{\hyperlink{classclasses_1_1resposta_1_1_resposta_qualitativa_ordenada_a8f4bb3f07e31b3ed020091ef18ab0496}{classes.\+resposta.\+Resposta\+Qualitativa\+Ordenada}}.
+
+\Hypertarget{classclasses_1_1resposta_1_1_resposta_a1a2b1624154083d9470d8a8a3b7bf46e}\index{classes.resposta.Resposta@{classes.resposta.Resposta}!setResposta@{setResposta}}
+\index{setResposta@{setResposta}!classes.resposta.Resposta@{classes.resposta.Resposta}}
+\doxysubsubsection{\texorpdfstring{setResposta()}{setResposta()}}
+{\footnotesize\ttfamily \label{classclasses_1_1resposta_1_1_resposta_a1a2b1624154083d9470d8a8a3b7bf46e} 
+abstract void classes.\+resposta.\+Resposta.\+set\+Resposta (\begin{DoxyParamCaption}\item[{Object}]{resposta}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [abstract]}}
+
+
+
+Cambia el valor de la resposta. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em resposta} & valor que tindrá la resposta \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPostcond}{Postcondició}
+El valor de la resposta cambia. 
+\end{DoxyPostcond}
+
+
+Reimplementat a \mbox{\hyperlink{classclasses_1_1resposta_1_1_resposta_lliure_a580ae633c9bbd9dc004980c60100ff51}{classes.\+resposta.\+Resposta\+Lliure}}, \mbox{\hyperlink{classclasses_1_1resposta_1_1_resposta_multiple_choice_a20037e09de42b688e5d4846f10fa4a5b}{classes.\+resposta.\+Resposta\+Multiple\+Choice}}, \mbox{\hyperlink{classclasses_1_1resposta_1_1_resposta_numerica_ad00f2bd9aee91267cd2ec62c78720058}{classes.\+resposta.\+Resposta\+Numerica}}, \mbox{\hyperlink{classclasses_1_1resposta_1_1_resposta_qualitativa_no_ordenada_a4d97c498c6cf4bd7bf9ae4cb64140880}{classes.\+resposta.\+Resposta\+Qualitativa\+No\+Ordenada}} i \mbox{\hyperlink{classclasses_1_1resposta_1_1_resposta_qualitativa_ordenada_ae7b2a88e6a1499834a4e2dd89889e99f}{classes.\+resposta.\+Resposta\+Qualitativa\+Ordenada}}.
+
+
+
+La documentació d\textquotesingle{}aquesta classe es va generar a partir del següent fitxer\+:\begin{DoxyCompactItemize}
+\item 
+C\+:/\+Users/mario/\+Documents/uni/prop/subgrup-\/prop33.\+2/\+FONTS/main/classes/resposta/\mbox{\hyperlink{_resposta_8java}{Resposta.\+java}}\end{DoxyCompactItemize}

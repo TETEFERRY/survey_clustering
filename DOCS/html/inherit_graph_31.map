@@ -1,0 +1,9 @@
+<map id="Jerarquia Gràfica de la Classe" name="Jerarquia Gràfica de la Classe">
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,56,59,83"/>
+<area shape="rect" id="Node000001" href="$classinterficie_1_1_login_view.html" title="Vista de login de l&#39;aplicació" alt="" coords="118,5,252,32"/>
+<area shape="poly" id="edge21_Node000000_Node000001" title=" " alt="" coords="72,53,106,41,143,31,139,34,108,47,75,58"/>
+<area shape="rect" id="Node000002" href="$classinterficie_1_1_sign_up_view.html" title="Vista de registre de l&#39;aplicació" alt="" coords="112,56,258,83"/>
+<area shape="poly" id="edge22_Node000000_Node000002" title=" " alt="" coords="74,67,114,68,110,71,75,72"/>
+<area shape="rect" id="Node000003" href="$classinterficie_1_1_welcome_view.html" title="Vista de benvinguda de l&#39;aplicació" alt="" coords="107,107,264,133"/>
+<area shape="poly" id="edge23_Node000000_Node000003" title=" " alt="" coords="74,81,108,92,144,106,138,106,106,97,73,86"/>
+</map>

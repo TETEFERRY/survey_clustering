@@ -1,0 +1,554 @@
+\doxysection{Referència de la Classe controladors.\+Cluster\+Analyzer\+Ctrl}
+\hypertarget{classcontroladors_1_1_cluster_analyzer_ctrl}{}\label{classcontroladors_1_1_cluster_analyzer_ctrl}\index{controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}}
+
+
+Controlador principal per a l\textquotesingle{}anàlisi de clustering d\textquotesingle{}enquestes (Singleton).  
+
+
+
+
+Diagrama de col·laboració per a controladors.\+Cluster\+Analyzer\+Ctrl\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classcontroladors_1_1_cluster_analyzer_ctrl__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Mètodes públics}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classcontroladors_1_1_cluster_analyzer_ctrl_a282dfc4ca617f878216f1ce8d2d6260b}{set\+Enquesta}} (\mbox{\hyperlink{classclasses_1_1enquesta_1_1_enquesta}{Enquesta}} \mbox{\hyperlink{classcontroladors_1_1_cluster_analyzer_ctrl_af5c9b3f144f3a2c9ba7b62c95482e074}{enquesta}})
+\item 
+void \mbox{\hyperlink{classcontroladors_1_1_cluster_analyzer_ctrl_aed71fc158e1ce79168de7db48381b6fc}{ejecutar\+Clustering}} (\mbox{\hyperlink{interfacealgoritme_1_1_algoritmo}{Algoritmo}} algoritmo, int k)
+\item 
+List$<$ \mbox{\hyperlink{classclasses_1_1cluster_1_1_cluster}{Cluster}} $>$ \mbox{\hyperlink{classcontroladors_1_1_cluster_analyzer_ctrl_ab3e13dc59399ef19fe49f12066ef9d11}{get\+Resultat\+Clustering}} ()
+\item 
+\mbox{\hyperlink{classclasses_1_1enquesta_1_1_enquesta}{Enquesta}} \mbox{\hyperlink{classcontroladors_1_1_cluster_analyzer_ctrl_afa092bad215b50e336497e0ac619ae77}{get\+Enquesta}} ()
+\item 
+Array\+List$<$ \mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} $>$ \mbox{\hyperlink{classcontroladors_1_1_cluster_analyzer_ctrl_a05abc5795a772211b2b5a08e1fefa93d}{get\+Dataset}} ()
+\item 
+int \mbox{\hyperlink{classcontroladors_1_1_cluster_analyzer_ctrl_a9ec36f741197498ad8bb4132702f48bb}{calcular\+KOptimo}} ()
+\item 
+String \mbox{\hyperlink{classcontroladors_1_1_cluster_analyzer_ctrl_a97b9b777b669506e3fd97ee5a83b24cb}{consultar\+Perfils\+Agrupats}} ()
+\item 
+double \mbox{\hyperlink{classcontroladors_1_1_cluster_analyzer_ctrl_abfd310c363e3d4df8205f415a459b736}{obtenir\+Silhouette\+Index}} ()
+\item 
+String \mbox{\hyperlink{classcontroladors_1_1_cluster_analyzer_ctrl_a41e4e5c7b74aa1713442a9bc5ccfc0dc}{interpretar\+Silhouette}} (double silhouette)
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Mètodes Públics Estàtics}
+\begin{DoxyCompactItemize}
+\item 
+static \mbox{\hyperlink{classcontroladors_1_1_cluster_analyzer_ctrl}{Cluster\+Analyzer\+Ctrl}} \mbox{\hyperlink{classcontroladors_1_1_cluster_analyzer_ctrl_ae49360e8c3c0a7c593c0c28533a44ac0}{get\+Instancia}} ()
+\item 
+static void \mbox{\hyperlink{classcontroladors_1_1_cluster_analyzer_ctrl_a9fb2f6b63e928d716d7f20d1d23a21ec}{reiniciar}} ()
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Mètodes Privats}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classcontroladors_1_1_cluster_analyzer_ctrl_aa59e7cfcb9417a0506ade9074872e4eb}{Cluster\+Analyzer\+Ctrl}} ()
+\item 
+void \mbox{\hyperlink{classcontroladors_1_1_cluster_analyzer_ctrl_a3811ca03aa5a449e92ad97063a70e7ea}{inicialitzar\+Dataset}} ()
+\item 
+double \mbox{\hyperlink{classcontroladors_1_1_cluster_analyzer_ctrl_ad0a1387f8b381feb417be1f42d43eefd}{calcular\+WCSS}} (List$<$ \mbox{\hyperlink{classclasses_1_1cluster_1_1_cluster}{Cluster}} $>$ clusters)
+\item 
+int \mbox{\hyperlink{classcontroladors_1_1_cluster_analyzer_ctrl_aff29ddf1b37de95084b3f7acee9e502f}{trobar\+Colze\+Curvatura}} (Array\+List$<$ Double $>$ wcss\+Values, int k\+Min)
+\item 
+int \mbox{\hyperlink{classcontroladors_1_1_cluster_analyzer_ctrl_ae7dacc77859519e954cadece219bf563}{trobar\+Maxim\+Silhouette}} (Array\+List$<$ Double $>$ silhouette\+Values, int k\+Min)
+\item 
+int \mbox{\hyperlink{classcontroladors_1_1_cluster_analyzer_ctrl_ab46223dfdd6edcbaec102442cf64480d}{trobar\+Colze}} (Array\+List$<$ Double $>$ wcss\+Values, int k\+Min)
+\item 
+double \mbox{\hyperlink{classcontroladors_1_1_cluster_analyzer_ctrl_a672bff5373b0e2c34707e020519463f6}{calcular\+Silhouette\+Global}} ()
+\item 
+Double \mbox{\hyperlink{classcontroladors_1_1_cluster_analyzer_ctrl_ab6c6195c4b1827c4a665869c5dc33182}{calcular\+Silhouette\+Punt}} (\mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} punt)
+\item 
+Double \mbox{\hyperlink{classcontroladors_1_1_cluster_analyzer_ctrl_a00cf66f4824b9036efc43d4cec73cf2f}{calcular\+Cohesio}} (\mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} punt)
+\item 
+Double \mbox{\hyperlink{classcontroladors_1_1_cluster_analyzer_ctrl_a29058f5bb9046f1f0146a18cb3b0bb0f}{calcular\+Separacio}} (\mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} punt)
+\item 
+\mbox{\hyperlink{classclasses_1_1cluster_1_1_cluster}{Cluster}} \mbox{\hyperlink{classcontroladors_1_1_cluster_analyzer_ctrl_a12a9e376f2edecbf1837e859c8452220}{trobar\+Cluster\+De\+Punt}} (\mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} punt)
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Atributs Privats}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classclasses_1_1enquesta_1_1_enquesta}{Enquesta}} \mbox{\hyperlink{classcontroladors_1_1_cluster_analyzer_ctrl_af5c9b3f144f3a2c9ba7b62c95482e074}{enquesta}}
+\item 
+Array\+List$<$ \mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} $>$ \mbox{\hyperlink{classcontroladors_1_1_cluster_analyzer_ctrl_a001aa93a5826738192d67cb9ac697bcf}{dataset}}
+\item 
+Array\+List$<$ \mbox{\hyperlink{classclasses_1_1pregunta_1_1_pregunta}{Pregunta}} $>$ \mbox{\hyperlink{classcontroladors_1_1_cluster_analyzer_ctrl_a2e353c1800ff8ab1cf5cc78b65f29e93}{preguntes}}
+\item 
+List$<$ \mbox{\hyperlink{classclasses_1_1cluster_1_1_cluster}{Cluster}} $>$ \mbox{\hyperlink{classcontroladors_1_1_cluster_analyzer_ctrl_a6e055f086aae31d1b038d7ee47f780d2}{resultat\+Clustering}}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Atributs Privats Estàtics}
+\begin{DoxyCompactItemize}
+\item 
+static \mbox{\hyperlink{classcontroladors_1_1_cluster_analyzer_ctrl}{Cluster\+Analyzer\+Ctrl}} \mbox{\hyperlink{classcontroladors_1_1_cluster_analyzer_ctrl_a9c6fc2ef71d342785ab42f557680a3f8}{instancia}} = null
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Descripció Detallada}
+Controlador principal per a l\textquotesingle{}anàlisi de clustering d\textquotesingle{}enquestes (Singleton). 
+
+Gestiona el conjunt de respostes, executa els algoritmes de clustering i proporciona accés als resultats. \begin{DoxyAuthor}{Autor}
+Ferran C 
+\end{DoxyAuthor}
+
+
+\doxysubsection{Documentació del Constructor i el Destructor}
+\Hypertarget{classcontroladors_1_1_cluster_analyzer_ctrl_aa59e7cfcb9417a0506ade9074872e4eb}\index{controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}!ClusterAnalyzerCtrl@{ClusterAnalyzerCtrl}}
+\index{ClusterAnalyzerCtrl@{ClusterAnalyzerCtrl}!controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}}
+\doxysubsubsection{\texorpdfstring{ClusterAnalyzerCtrl()}{ClusterAnalyzerCtrl()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_cluster_analyzer_ctrl_aa59e7cfcb9417a0506ade9074872e4eb} 
+controladors.\+Cluster\+Analyzer\+Ctrl.\+Cluster\+Analyzer\+Ctrl (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+Constructor privat per evitar instanciació externa.
+
+\begin{DoxyPrecond}{Precondició}
+Cert. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+Es crea una instància amb dataset i resultat\+Clustering inicialitzats com a llistes buides. 
+\end{DoxyPostcond}
+
+
+\doxysubsection{Documentació de les Funcions Membre}
+\Hypertarget{classcontroladors_1_1_cluster_analyzer_ctrl_a00cf66f4824b9036efc43d4cec73cf2f}\index{controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}!calcularCohesio@{calcularCohesio}}
+\index{calcularCohesio@{calcularCohesio}!controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}}
+\doxysubsubsection{\texorpdfstring{calcularCohesio()}{calcularCohesio()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_cluster_analyzer_ctrl_a00cf66f4824b9036efc43d4cec73cf2f} 
+Double controladors.\+Cluster\+Analyzer\+Ctrl.\+calcular\+Cohesio (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}}}]{punt}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+Calcula cohesió\+: distància mitjana als altres punts DEL MATEIX cluster.
+
+\begin{DoxyReturn}{Retorna}
+Cohesió o null si el punt no està a cap cluster. 
+\end{DoxyReturn}
+\Hypertarget{classcontroladors_1_1_cluster_analyzer_ctrl_a9ec36f741197498ad8bb4132702f48bb}\index{controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}!calcularKOptimo@{calcularKOptimo}}
+\index{calcularKOptimo@{calcularKOptimo}!controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}}
+\doxysubsubsection{\texorpdfstring{calcularKOptimo()}{calcularKOptimo()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_cluster_analyzer_ctrl_a9ec36f741197498ad8bb4132702f48bb} 
+int controladors.\+Cluster\+Analyzer\+Ctrl.\+calcular\+KOptimo (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+Calcula el valor òptim de K utilitzant el Mètode del Colze (Elbow Method).
+
+Aquest mètode analitza el dataset actual i determina automàticament el nombre òptim de clústers basant-\/se en la variància intra-\/cluster (WCSS).
+
+Algoritme\+:
+\begin{DoxyEnumerate}
+\item Executa K-\/means per a valors de K entre 2 i min(10, dataset.\+size()-\/1)
+\item Calcula la inèrcia (WCSS) per a cada valor de K
+\item Troba el "{}colze"{} utilitzant la distància perpendicular màxima a la línia que connecta el primer i últim punt de la corba
+\end{DoxyEnumerate}
+
+\begin{DoxyPrecond}{Precondició}
+El dataset ha d\textquotesingle{}estar inicialitzat amb almenys 2 respostes. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+Retorna un valor de K òptim entre 2 i min(10, dataset.\+size()-\/1).
+\end{DoxyPostcond}
+\begin{DoxyReturn}{Retorna}
+Valor òptim de K calculat amb el Mètode del Colze.
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Excepcions}
+{\em Illegal\+State\+Exception} & si el dataset està buit o té menys de 2 elements. \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{classcontroladors_1_1_cluster_analyzer_ctrl_a29058f5bb9046f1f0146a18cb3b0bb0f}\index{controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}!calcularSeparacio@{calcularSeparacio}}
+\index{calcularSeparacio@{calcularSeparacio}!controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}}
+\doxysubsubsection{\texorpdfstring{calcularSeparacio()}{calcularSeparacio()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_cluster_analyzer_ctrl_a29058f5bb9046f1f0146a18cb3b0bb0f} 
+Double controladors.\+Cluster\+Analyzer\+Ctrl.\+calcular\+Separacio (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}}}]{punt}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+Calcula separació\+: distància mitjana AL CLUSTER MÉS PROPER diferent.
+
+\begin{DoxyReturn}{Retorna}
+Separació o null si només hi ha 1 cluster. 
+\end{DoxyReturn}
+\Hypertarget{classcontroladors_1_1_cluster_analyzer_ctrl_a672bff5373b0e2c34707e020519463f6}\index{controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}!calcularSilhouetteGlobal@{calcularSilhouetteGlobal}}
+\index{calcularSilhouetteGlobal@{calcularSilhouetteGlobal}!controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}}
+\doxysubsubsection{\texorpdfstring{calcularSilhouetteGlobal()}{calcularSilhouetteGlobal()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_cluster_analyzer_ctrl_a672bff5373b0e2c34707e020519463f6} 
+double controladors.\+Cluster\+Analyzer\+Ctrl.\+calcular\+Silhouette\+Global (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classcontroladors_1_1_cluster_analyzer_ctrl_ab6c6195c4b1827c4a665869c5dc33182}\index{controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}!calcularSilhouettePunt@{calcularSilhouettePunt}}
+\index{calcularSilhouettePunt@{calcularSilhouettePunt}!controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}}
+\doxysubsubsection{\texorpdfstring{calcularSilhouettePunt()}{calcularSilhouettePunt()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_cluster_analyzer_ctrl_ab6c6195c4b1827c4a665869c5dc33182} 
+Double controladors.\+Cluster\+Analyzer\+Ctrl.\+calcular\+Silhouette\+Punt (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}}}]{punt}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+Calcula Silhouette per a un punt individual.
+
+\begin{DoxyReturn}{Retorna}
+Silhouette del punt o null si no pertany a cap cluster. 
+\end{DoxyReturn}
+\Hypertarget{classcontroladors_1_1_cluster_analyzer_ctrl_ad0a1387f8b381feb417be1f42d43eefd}\index{controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}!calcularWCSS@{calcularWCSS}}
+\index{calcularWCSS@{calcularWCSS}!controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}}
+\doxysubsubsection{\texorpdfstring{calcularWCSS()}{calcularWCSS()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_cluster_analyzer_ctrl_ad0a1387f8b381feb417be1f42d43eefd} 
+double controladors.\+Cluster\+Analyzer\+Ctrl.\+calcular\+WCSS (\begin{DoxyParamCaption}\item[{List$<$ \mbox{\hyperlink{classclasses_1_1cluster_1_1_cluster}{Cluster}} $>$}]{clusters}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+Calcula el WCSS (Within-\/\+Cluster Sum of Squares) per a un conjunt de clústers.
+
+El WCSS és la suma de les distàncies al quadrat de cada punt al centroide del seu clúster. Valors més baixos indiquen millor compacitat dels clústers.
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em clusters} & Llista de clústers a avaluar.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+clusters no és null. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+Retorna un valor \texorpdfstring{$>$}{>}= 0 que representa la inèrcia total.
+\end{DoxyPostcond}
+\begin{DoxyReturn}{Retorna}
+WCSS total del clustering. 
+\end{DoxyReturn}
+\Hypertarget{classcontroladors_1_1_cluster_analyzer_ctrl_a97b9b777b669506e3fd97ee5a83b24cb}\index{controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}!consultarPerfilsAgrupats@{consultarPerfilsAgrupats}}
+\index{consultarPerfilsAgrupats@{consultarPerfilsAgrupats}!controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}}
+\doxysubsubsection{\texorpdfstring{consultarPerfilsAgrupats()}{consultarPerfilsAgrupats()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_cluster_analyzer_ctrl_a97b9b777b669506e3fd97ee5a83b24cb} 
+String controladors.\+Cluster\+Analyzer\+Ctrl.\+consultar\+Perfils\+Agrupats (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+Genera un resum textual dels clústers obtinguts, incloent\+:
+\begin{DoxyItemize}
+\item Número de clústers
+\item Membres de cada clúster (fins a 10 identificadors)
+\item Mostra del centroide de cada clúster
+\end{DoxyItemize}
+
+\begin{DoxyPrecond}{Precondició}
+resultat\+Clustering no és null (pot estar buit). 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+Retorna una cadena sempre (text de resum o missatge d\textquotesingle{}avís).
+\end{DoxyPostcond}
+\begin{DoxyReturn}{Retorna}
+cadena amb la informació dels perfils agrupats. 
+\end{DoxyReturn}
+\Hypertarget{classcontroladors_1_1_cluster_analyzer_ctrl_aed71fc158e1ce79168de7db48381b6fc}\index{controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}!ejecutarClustering@{ejecutarClustering}}
+\index{ejecutarClustering@{ejecutarClustering}!controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}}
+\doxysubsubsection{\texorpdfstring{ejecutarClustering()}{ejecutarClustering()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_cluster_analyzer_ctrl_aed71fc158e1ce79168de7db48381b6fc} 
+void controladors.\+Cluster\+Analyzer\+Ctrl.\+ejecutar\+Clustering (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{interfacealgoritme_1_1_algoritmo}{Algoritmo}}}]{algoritmo}{, }\item[{int}]{k}{}\end{DoxyParamCaption})}
+
+Executa l\textquotesingle{}algorisme de clustering proporcionat sobre el dataset intern.
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em algoritmo} & instància de l\textquotesingle{}algorisme que s\textquotesingle{}ha d\textquotesingle{}executar. \\
+\hline
+{\em k} & nombre de clústers desitjats.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+algoritmo no és null. dataset està inicialitzat. k \texorpdfstring{$>$}{>} 0 si kmanual, k == -\/1 si colze. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+resultat\+Clustering conté els clústers generats per l\textquotesingle{}algorisme.
+\end{DoxyPostcond}
+
+\begin{DoxyExceptions}{Excepcions}
+{\em Null\+Pointer\+Exception} & si l\textquotesingle{}algoritme és null. \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{classcontroladors_1_1_cluster_analyzer_ctrl_a05abc5795a772211b2b5a08e1fefa93d}\index{controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}!getDataset@{getDataset}}
+\index{getDataset@{getDataset}!controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}}
+\doxysubsubsection{\texorpdfstring{getDataset()}{getDataset()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_cluster_analyzer_ctrl_a05abc5795a772211b2b5a08e1fefa93d} 
+Array\+List$<$ \mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} $>$ controladors.\+Cluster\+Analyzer\+Ctrl.\+get\+Dataset (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+Retorna el dataset intern amb totes les respostes d\textquotesingle{}usuari.
+
+\begin{DoxyPrecond}{Precondició}
+Cert. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+Cap.
+\end{DoxyPostcond}
+\begin{DoxyReturn}{Retorna}
+llista de respostes carregades. 
+\end{DoxyReturn}
+\Hypertarget{classcontroladors_1_1_cluster_analyzer_ctrl_afa092bad215b50e336497e0ac619ae77}\index{controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}!getEnquesta@{getEnquesta}}
+\index{getEnquesta@{getEnquesta}!controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}}
+\doxysubsubsection{\texorpdfstring{getEnquesta()}{getEnquesta()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_cluster_analyzer_ctrl_afa092bad215b50e336497e0ac619ae77} 
+\mbox{\hyperlink{classclasses_1_1enquesta_1_1_enquesta}{Enquesta}} controladors.\+Cluster\+Analyzer\+Ctrl.\+get\+Enquesta (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+Retorna l\textquotesingle{}enquesta actual associada al controlador.
+
+\begin{DoxyPrecond}{Precondició}
+Cert. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+Cap.
+\end{DoxyPostcond}
+\begin{DoxyReturn}{Retorna}
+enquesta utilitzada. 
+\end{DoxyReturn}
+\Hypertarget{classcontroladors_1_1_cluster_analyzer_ctrl_ae49360e8c3c0a7c593c0c28533a44ac0}\index{controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}!getInstancia@{getInstancia}}
+\index{getInstancia@{getInstancia}!controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}}
+\doxysubsubsection{\texorpdfstring{getInstancia()}{getInstancia()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_cluster_analyzer_ctrl_ae49360e8c3c0a7c593c0c28533a44ac0} 
+static \mbox{\hyperlink{classcontroladors_1_1_cluster_analyzer_ctrl}{Cluster\+Analyzer\+Ctrl}} controladors.\+Cluster\+Analyzer\+Ctrl.\+get\+Instancia (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Retorna la instància única del controlador (patró Singleton).
+
+\begin{DoxyPrecond}{Precondició}
+Cert. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+Si no existia instància, se\textquotesingle{}n crea una. En cas contrari, retorna la ja existent.
+\end{DoxyPostcond}
+\begin{DoxyReturn}{Retorna}
+instància única de \doxylink{classcontroladors_1_1_cluster_analyzer_ctrl}{Cluster\+Analyzer\+Ctrl}. 
+\end{DoxyReturn}
+\Hypertarget{classcontroladors_1_1_cluster_analyzer_ctrl_ab3e13dc59399ef19fe49f12066ef9d11}\index{controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}!getResultatClustering@{getResultatClustering}}
+\index{getResultatClustering@{getResultatClustering}!controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}}
+\doxysubsubsection{\texorpdfstring{getResultatClustering()}{getResultatClustering()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_cluster_analyzer_ctrl_ab3e13dc59399ef19fe49f12066ef9d11} 
+List$<$ \mbox{\hyperlink{classclasses_1_1cluster_1_1_cluster}{Cluster}} $>$ controladors.\+Cluster\+Analyzer\+Ctrl.\+get\+Resultat\+Clustering (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+Accedeix al resultat del clustering.
+
+\begin{DoxyPrecond}{Precondició}
+Cert. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+Cap.
+\end{DoxyPostcond}
+\begin{DoxyReturn}{Retorna}
+llista de clústers generats. 
+\end{DoxyReturn}
+\Hypertarget{classcontroladors_1_1_cluster_analyzer_ctrl_a3811ca03aa5a449e92ad97063a70e7ea}\index{controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}!inicialitzarDataset@{inicialitzarDataset}}
+\index{inicialitzarDataset@{inicialitzarDataset}!controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}}
+\doxysubsubsection{\texorpdfstring{inicialitzarDataset()}{inicialitzarDataset()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_cluster_analyzer_ctrl_a3811ca03aa5a449e92ad97063a70e7ea} 
+void controladors.\+Cluster\+Analyzer\+Ctrl.\+inicialitzar\+Dataset (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+Inicialitza el dataset intern amb totes les respostes registrades a l’enquesta.
+
+\begin{DoxyPrecond}{Precondició}
+enquesta no és null i conté un mapa de respostes vàlid. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+dataset conté totes les Resposta\+Usuari de l’enquesta. 
+\end{DoxyPostcond}
+\Hypertarget{classcontroladors_1_1_cluster_analyzer_ctrl_a41e4e5c7b74aa1713442a9bc5ccfc0dc}\index{controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}!interpretarSilhouette@{interpretarSilhouette}}
+\index{interpretarSilhouette@{interpretarSilhouette}!controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}}
+\doxysubsubsection{\texorpdfstring{interpretarSilhouette()}{interpretarSilhouette()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_cluster_analyzer_ctrl_a41e4e5c7b74aa1713442a9bc5ccfc0dc} 
+String controladors.\+Cluster\+Analyzer\+Ctrl.\+interpretar\+Silhouette (\begin{DoxyParamCaption}\item[{double}]{silhouette}{}\end{DoxyParamCaption})}
+
+Retorna la interpretació textual del Silhouette Index.
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em silhouette} & Valor del Silhouette Index.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+silhouette és un valor vàlid (entre -\/1 i 1). 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+Cap.
+\end{DoxyPostcond}
+\begin{DoxyReturn}{Retorna}
+Text descriptiu de la qualitat del clustering. 
+\end{DoxyReturn}
+\Hypertarget{classcontroladors_1_1_cluster_analyzer_ctrl_abfd310c363e3d4df8205f415a459b736}\index{controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}!obtenirSilhouetteIndex@{obtenirSilhouetteIndex}}
+\index{obtenirSilhouetteIndex@{obtenirSilhouetteIndex}!controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}}
+\doxysubsubsection{\texorpdfstring{obtenirSilhouetteIndex()}{obtenirSilhouetteIndex()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_cluster_analyzer_ctrl_abfd310c363e3d4df8205f415a459b736} 
+double controladors.\+Cluster\+Analyzer\+Ctrl.\+obtenir\+Silhouette\+Index (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+Retorna el Silhouette Index global del clustering actual.
+
+\begin{DoxyPrecond}{Precondició}
+resultat\+Clustering no és null. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+Cap.
+\end{DoxyPostcond}
+\begin{DoxyReturn}{Retorna}
+Valor del Silhouette Index (entre -\/1 i 1). 
+\end{DoxyReturn}
+\Hypertarget{classcontroladors_1_1_cluster_analyzer_ctrl_a9fb2f6b63e928d716d7f20d1d23a21ec}\index{controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}!reiniciar@{reiniciar}}
+\index{reiniciar@{reiniciar}!controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}}
+\doxysubsubsection{\texorpdfstring{reiniciar()}{reiniciar()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_cluster_analyzer_ctrl_a9fb2f6b63e928d716d7f20d1d23a21ec} 
+static void controladors.\+Cluster\+Analyzer\+Ctrl.\+reiniciar (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Reinicia l\textquotesingle{}estat del Singleton, eliminant l\textquotesingle{}instància actual.
+
+\begin{DoxyPrecond}{Precondició}
+Cert. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+La propera crida a \doxylink{classcontroladors_1_1_cluster_analyzer_ctrl_ae49360e8c3c0a7c593c0c28533a44ac0}{get\+Instancia()} crearà una nova instància. 
+\end{DoxyPostcond}
+\Hypertarget{classcontroladors_1_1_cluster_analyzer_ctrl_a282dfc4ca617f878216f1ce8d2d6260b}\index{controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}!setEnquesta@{setEnquesta}}
+\index{setEnquesta@{setEnquesta}!controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}}
+\doxysubsubsection{\texorpdfstring{setEnquesta()}{setEnquesta()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_cluster_analyzer_ctrl_a282dfc4ca617f878216f1ce8d2d6260b} 
+void controladors.\+Cluster\+Analyzer\+Ctrl.\+set\+Enquesta (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classclasses_1_1enquesta_1_1_enquesta}{Enquesta}}}]{enquesta}{}\end{DoxyParamCaption})}
+
+Assigna una enquesta al controlador i inicialitza el dataset amb les respostes associades.
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em enquesta} & l\textquotesingle{}enquesta que es vol analitzar.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+enquesta no és null. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+El dataset queda carregat amb totes les respostes de l\textquotesingle{}enquesta. 
+\end{DoxyPostcond}
+\Hypertarget{classcontroladors_1_1_cluster_analyzer_ctrl_a12a9e376f2edecbf1837e859c8452220}\index{controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}!trobarClusterDePunt@{trobarClusterDePunt}}
+\index{trobarClusterDePunt@{trobarClusterDePunt}!controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}}
+\doxysubsubsection{\texorpdfstring{trobarClusterDePunt()}{trobarClusterDePunt()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_cluster_analyzer_ctrl_a12a9e376f2edecbf1837e859c8452220} 
+\mbox{\hyperlink{classclasses_1_1cluster_1_1_cluster}{Cluster}} controladors.\+Cluster\+Analyzer\+Ctrl.\+trobar\+Cluster\+De\+Punt (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}}}]{punt}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+Troba a quin cluster pertany un punt.
+
+\begin{DoxyReturn}{Retorna}
+Cluster que conté el punt o null si no el troba. 
+\end{DoxyReturn}
+\Hypertarget{classcontroladors_1_1_cluster_analyzer_ctrl_ab46223dfdd6edcbaec102442cf64480d}\index{controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}!trobarColze@{trobarColze}}
+\index{trobarColze@{trobarColze}!controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}}
+\doxysubsubsection{\texorpdfstring{trobarColze()}{trobarColze()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_cluster_analyzer_ctrl_ab46223dfdd6edcbaec102442cf64480d} 
+int controladors.\+Cluster\+Analyzer\+Ctrl.\+trobar\+Colze (\begin{DoxyParamCaption}\item[{Array\+List$<$ Double $>$}]{wcss\+Values}{, }\item[{int}]{k\+Min}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+Troba el punt de "{}colze"{} en la corba WCSS vs K utilitzant la segona derivada discreta.
+
+Aquest mètode calcula la segona derivada (acceleració del canvi) de la corba WCSS. El punt amb la màxima segona derivada indica on la millora es ralentitza més bruscament, que és el "{}colze"{} òptim.
+
+Aquest mètode és més robust que la distància perpendicular perquè\+:
+\begin{DoxyEnumerate}
+\item No depèn de la geometria de la línia
+\item Detecta canvis locals en la taxa de millora
+\item És menys sensible a outliers
+\end{DoxyEnumerate}
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em wcss\+Values} & Llista de valors WCSS per a cada K. \\
+\hline
+{\em k\+Min} & Valor mínim de K utilitzat.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+wcss\+Values té almenys 3 elements. k\+Min \texorpdfstring{$>$}{>}= 2. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+Retorna un índex vàlid dins del rang \mbox{[}k\+Min, k\+Min + wcss\+Values.\+size()-\/1\mbox{]}.
+\end{DoxyPostcond}
+\begin{DoxyReturn}{Retorna}
+Valor òptim de K (el punt del colze). 
+\end{DoxyReturn}
+\Hypertarget{classcontroladors_1_1_cluster_analyzer_ctrl_aff29ddf1b37de95084b3f7acee9e502f}\index{controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}!trobarColzeCurvatura@{trobarColzeCurvatura}}
+\index{trobarColzeCurvatura@{trobarColzeCurvatura}!controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}}
+\doxysubsubsection{\texorpdfstring{trobarColzeCurvatura()}{trobarColzeCurvatura()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_cluster_analyzer_ctrl_aff29ddf1b37de95084b3f7acee9e502f} 
+int controladors.\+Cluster\+Analyzer\+Ctrl.\+trobar\+Colze\+Curvatura (\begin{DoxyParamCaption}\item[{Array\+List$<$ Double $>$}]{wcss\+Values}{, }\item[{int}]{k\+Min}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+Troba el punt de "{}colze"{} utilitzant el mètode de màxima curvatura (distància perpendicular).
+
+Aquest mètode és més robust que la segona derivada perquè\+:
+\begin{DoxyItemize}
+\item Considera la geometria global de la corba
+\item Menys sensible al ruido en punts individuals
+\item Funciona bé amb corbes suaus
+\end{DoxyItemize}
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em wcss\+Values} & Llista de valors WCSS normalitzats. \\
+\hline
+{\em k\+Min} & Valor mínim de K utilitzat.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+wcss\+Values té almenys 3 elements. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+Retorna el K amb màxima curvatura.
+\end{DoxyPostcond}
+\begin{DoxyReturn}{Retorna}
+Valor òptim de K segons curvatura. 
+\end{DoxyReturn}
+\Hypertarget{classcontroladors_1_1_cluster_analyzer_ctrl_ae7dacc77859519e954cadece219bf563}\index{controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}!trobarMaximSilhouette@{trobarMaximSilhouette}}
+\index{trobarMaximSilhouette@{trobarMaximSilhouette}!controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}}
+\doxysubsubsection{\texorpdfstring{trobarMaximSilhouette()}{trobarMaximSilhouette()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_cluster_analyzer_ctrl_ae7dacc77859519e954cadece219bf563} 
+int controladors.\+Cluster\+Analyzer\+Ctrl.\+trobar\+Maxim\+Silhouette (\begin{DoxyParamCaption}\item[{Array\+List$<$ Double $>$}]{silhouette\+Values}{, }\item[{int}]{k\+Min}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+Troba el valor de K que maximitza el Silhouette Index.
+
+El Silhouette Index mesura la qualitat del clustering\+:
+\begin{DoxyItemize}
+\item Valors propers a 1\+: clusters ben definits
+\item Valors propers a 0\+: clusters solapats
+\item Valors negatius\+: punts mal assignats
+\end{DoxyItemize}
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em silhouette\+Values} & Llista de valors Silhouette per a cada K. \\
+\hline
+{\em k\+Min} & Valor mínim de K utilitzat.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+silhouette\+Values té almenys 1 element. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+Retorna el K amb màxim Silhouette.
+\end{DoxyPostcond}
+\begin{DoxyReturn}{Retorna}
+Valor de K amb millor Silhouette Index. 
+\end{DoxyReturn}
+
+
+\doxysubsection{Documentació de les Dades Membre}
+\Hypertarget{classcontroladors_1_1_cluster_analyzer_ctrl_a001aa93a5826738192d67cb9ac697bcf}\index{controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}!dataset@{dataset}}
+\index{dataset@{dataset}!controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}}
+\doxysubsubsection{\texorpdfstring{dataset}{dataset}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_cluster_analyzer_ctrl_a001aa93a5826738192d67cb9ac697bcf} 
+Array\+List$<$\mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}}$>$ controladors.\+Cluster\+Analyzer\+Ctrl.\+dataset\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classcontroladors_1_1_cluster_analyzer_ctrl_af5c9b3f144f3a2c9ba7b62c95482e074}\index{controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}!enquesta@{enquesta}}
+\index{enquesta@{enquesta}!controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}}
+\doxysubsubsection{\texorpdfstring{enquesta}{enquesta}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_cluster_analyzer_ctrl_af5c9b3f144f3a2c9ba7b62c95482e074} 
+\mbox{\hyperlink{classclasses_1_1enquesta_1_1_enquesta}{Enquesta}} controladors.\+Cluster\+Analyzer\+Ctrl.\+enquesta\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classcontroladors_1_1_cluster_analyzer_ctrl_a9c6fc2ef71d342785ab42f557680a3f8}\index{controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}!instancia@{instancia}}
+\index{instancia@{instancia}!controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}}
+\doxysubsubsection{\texorpdfstring{instancia}{instancia}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_cluster_analyzer_ctrl_a9c6fc2ef71d342785ab42f557680a3f8} 
+\mbox{\hyperlink{classcontroladors_1_1_cluster_analyzer_ctrl}{Cluster\+Analyzer\+Ctrl}} controladors.\+Cluster\+Analyzer\+Ctrl.\+instancia = null\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [private]}}
+
+\Hypertarget{classcontroladors_1_1_cluster_analyzer_ctrl_a2e353c1800ff8ab1cf5cc78b65f29e93}\index{controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}!preguntes@{preguntes}}
+\index{preguntes@{preguntes}!controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}}
+\doxysubsubsection{\texorpdfstring{preguntes}{preguntes}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_cluster_analyzer_ctrl_a2e353c1800ff8ab1cf5cc78b65f29e93} 
+Array\+List$<$\mbox{\hyperlink{classclasses_1_1pregunta_1_1_pregunta}{Pregunta}}$>$ controladors.\+Cluster\+Analyzer\+Ctrl.\+preguntes\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classcontroladors_1_1_cluster_analyzer_ctrl_a6e055f086aae31d1b038d7ee47f780d2}\index{controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}!resultatClustering@{resultatClustering}}
+\index{resultatClustering@{resultatClustering}!controladors.ClusterAnalyzerCtrl@{controladors.ClusterAnalyzerCtrl}}
+\doxysubsubsection{\texorpdfstring{resultatClustering}{resultatClustering}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_cluster_analyzer_ctrl_a6e055f086aae31d1b038d7ee47f780d2} 
+List$<$\mbox{\hyperlink{classclasses_1_1cluster_1_1_cluster}{Cluster}}$>$ controladors.\+Cluster\+Analyzer\+Ctrl.\+resultat\+Clustering\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+La documentació d\textquotesingle{}aquesta classe es va generar a partir del següent fitxer\+:\begin{DoxyCompactItemize}
+\item 
+C\+:/\+Users/mario/\+Documents/uni/prop/subgrup-\/prop33.\+2/\+FONTS/main/controladors/\mbox{\hyperlink{_cluster_analyzer_ctrl_8java}{Cluster\+Analyzer\+Ctrl.\+java}}\end{DoxyCompactItemize}

@@ -1,0 +1,380 @@
+\doxysection{Referència de la Classe controladors.\+Controlador\+Persistencia}
+\hypertarget{classcontroladors_1_1_controlador_persistencia}{}\label{classcontroladors_1_1_controlador_persistencia}\index{controladors.ControladorPersistencia@{controladors.ControladorPersistencia}}
+
+
+\doxylink{classcontroladors_1_1_controlador_persistencia}{Controlador\+Persistencia} (Singleton)  
+
+
+
+
+Diagrama de col·laboració per a controladors.\+Controlador\+Persistencia\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classcontroladors_1_1_controlador_persistencia__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Mètodes públics}
+\begin{DoxyCompactItemize}
+\item 
+String \mbox{\hyperlink{classcontroladors_1_1_controlador_persistencia_ac463296d2b6e55920874fcdf5ee305d1}{importar\+Enquesta}} (String id)
+\begin{DoxyCompactList}\small\item\em retorna en forma de string l\textquotesingle{}enquesta guardada en exportades. \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classcontroladors_1_1_controlador_persistencia_a512d8363ff6bea53ec01d40555b5e3fb}{importar\+Respostes}} (String id)
+\begin{DoxyCompactList}\small\item\em retorna en forma de string les respostes a l\textquotesingle{}enquesta guardades en exportades. \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classcontroladors_1_1_controlador_persistencia_a12be52b6ad8abf3492f880fb1a6eaf29}{importar\+Users}} ()
+\begin{DoxyCompactList}\small\item\em retorna una string amb els usuaris registrats. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classcontroladors_1_1_controlador_persistencia_a9f6630811560afd00587873aa64e6889}{exportar\+Enquesta}} (String id, String enquesta)
+\begin{DoxyCompactList}\small\item\em guarda l\textquotesingle{}enquesta en forma de string. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classcontroladors_1_1_controlador_persistencia_aa12bbcb23ddef32e0c06684777cd131c}{exportar\+Respostes}} (String id, String resposta)
+\begin{DoxyCompactList}\small\item\em guarda les respostes en forma de string. \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classcontroladors_1_1_controlador_persistencia_ae4206317364644cce6a500f2c28ec68e}{load\+Enquesta}} (String id, String user)
+\begin{DoxyCompactList}\small\item\em retorna una String amb el contingut de l\textquotesingle{}enquesta guardada id a la carpeta del usuari user. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classcontroladors_1_1_controlador_persistencia_a9a3e7aecefe95752e18b749e5e73f637}{guardar\+Usuaris}} (String file)
+\begin{DoxyCompactList}\small\item\em guarda la string rebuda per parametre al arxiu de usuaris registrats. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classcontroladors_1_1_controlador_persistencia_abf1f43755559777d2b8fdf3d02198144}{guardar\+Como\+Enquesta}} (String user, String id, String enquesta)
+\begin{DoxyCompactList}\small\item\em guarda en String el contingut de l\textquotesingle{}enquesta id a la carpeta del usuari user. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classcontroladors_1_1_controlador_persistencia_a9a221d9d99f82ddac0e08cb8e2788864}{guardar\+Como\+Respostes}} (String id, String respostes)
+\begin{DoxyCompactList}\small\item\em guarda en String el contingut de les respostes a l\textquotesingle{}enquesta id. \end{DoxyCompactList}\item 
+String\mbox{[}$\,$\mbox{]} \mbox{\hyperlink{classcontroladors_1_1_controlador_persistencia_a94ecd91adf669017b691550dc9110f3a}{enquestes\+Possibles\+Importables}} ()
+\begin{DoxyCompactList}\small\item\em retorna una String amb totes les enquestes dins de la carpeta exportades. \end{DoxyCompactList}\item 
+String\mbox{[}$\,$\mbox{]} \mbox{\hyperlink{classcontroladors_1_1_controlador_persistencia_a241c5c5d20722b7e76780e09f2762fd8}{respostes\+Possibles\+Importables}} ()
+\begin{DoxyCompactList}\small\item\em retorna una String amb totes les respostes dins de la carpeta exportades. \end{DoxyCompactList}\item 
+String\mbox{[}$\,$\mbox{]} \mbox{\hyperlink{classcontroladors_1_1_controlador_persistencia_ad9b84614656939a46cb326938c5b6bf2}{enquestes\+Usuari}} (String user)
+\begin{DoxyCompactList}\small\item\em retorna una String amb les enquestes dins la carpeta de usuari. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classcontroladors_1_1_controlador_persistencia_a1afadd54eef01679c984f381dbafb32d}{borrar\+Enquesta}} (String id, String user)
+\begin{DoxyCompactList}\small\item\em borra l\textquotesingle{}enquesta de un usuari. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classcontroladors_1_1_controlador_persistencia_ab77aa598dd1c0e62f2ae5475c16fa0c6}{borrar\+Usuari}} (String id)
+\begin{DoxyCompactList}\small\item\em borra la carpeta i les enquestes del usuari, també borra totes les respotes que hagi fet a cualsevol enquesta. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classcontroladors_1_1_controlador_persistencia_a071c312f4e71d0d95e5ed3c16080c08e}{crea\+Carpeta\+Usuari}} (String id)
+\begin{DoxyCompactList}\small\item\em crea una nova carpeta d\textquotesingle{}usuari. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Mètodes Públics Estàtics}
+\begin{DoxyCompactItemize}
+\item 
+static \mbox{\hyperlink{classcontroladors_1_1_controlador_persistencia}{Controlador\+Persistencia}} \mbox{\hyperlink{classcontroladors_1_1_controlador_persistencia_a386c2c757560cfadfeb752f9701734df}{get\+Instance}} ()
+\begin{DoxyCompactList}\small\item\em Obté l\textquotesingle{}única instància de la classe \doxylink{classcontroladors_1_1_controlador_persistencia}{Controlador\+Persistencia}. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Mètodes Privats}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classcontroladors_1_1_controlador_persistencia_a4d99030c17467bf57c0f745545dad082}{Controlador\+Persistencia}} ()
+\begin{DoxyCompactList}\small\item\em Constructora privada per evitar instanciació externa. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Atributs Privats Estàtics}
+\begin{DoxyCompactItemize}
+\item 
+static \mbox{\hyperlink{classcontroladors_1_1_controlador_persistencia}{Controlador\+Persistencia}} \mbox{\hyperlink{classcontroladors_1_1_controlador_persistencia_a767b925352290502457c66b4324e2380}{controlador}} = null
+\item 
+static \mbox{\hyperlink{classclasses_1_1persistencia_1_1_persistencia}{Persistencia}} \mbox{\hyperlink{classcontroladors_1_1_controlador_persistencia_a2c1869b81442b42305c9d04563b4b9d4}{persistencia}} = \mbox{\hyperlink{classclasses_1_1persistencia_1_1_persistencia_afa9e985190da74071ed84fec182e2811}{Persistencia.\+get\+Instance}}()
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Descripció Detallada}
+\doxylink{classcontroladors_1_1_controlador_persistencia}{Controlador\+Persistencia} (Singleton) 
+
+\begin{DoxyVerb}   Controla l'us dels metodes de persistencia.
+\end{DoxyVerb}
+ \begin{DoxyAuthor}{Autor}
+Mario Cid 
+\end{DoxyAuthor}
+
+
+\doxysubsection{Documentació del Constructor i el Destructor}
+\Hypertarget{classcontroladors_1_1_controlador_persistencia_a4d99030c17467bf57c0f745545dad082}\index{controladors.ControladorPersistencia@{controladors.ControladorPersistencia}!ControladorPersistencia@{ControladorPersistencia}}
+\index{ControladorPersistencia@{ControladorPersistencia}!controladors.ControladorPersistencia@{controladors.ControladorPersistencia}}
+\doxysubsubsection{\texorpdfstring{ControladorPersistencia()}{ControladorPersistencia()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_persistencia_a4d99030c17467bf57c0f745545dad082} 
+controladors.\+Controlador\+Persistencia.\+Controlador\+Persistencia (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Constructora privada per evitar instanciació externa. 
+
+
+
+\doxysubsection{Documentació de les Funcions Membre}
+\Hypertarget{classcontroladors_1_1_controlador_persistencia_a1afadd54eef01679c984f381dbafb32d}\index{controladors.ControladorPersistencia@{controladors.ControladorPersistencia}!borrarEnquesta@{borrarEnquesta}}
+\index{borrarEnquesta@{borrarEnquesta}!controladors.ControladorPersistencia@{controladors.ControladorPersistencia}}
+\doxysubsubsection{\texorpdfstring{borrarEnquesta()}{borrarEnquesta()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_persistencia_a1afadd54eef01679c984f381dbafb32d} 
+void controladors.\+Controlador\+Persistencia.\+borrar\+Enquesta (\begin{DoxyParamCaption}\item[{String}]{id}{, }\item[{String}]{user}{}\end{DoxyParamCaption})}
+
+
+
+borra l\textquotesingle{}enquesta de un usuari. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em id} & Nom de l\textquotesingle{}enquesta a borrar. \\
+\hline
+{\em user} & usuari que té la enquesta. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPostcond}{Postcondició}
+ja no existeix l\textquotesingle{}arxiu de l\textquotesingle{}enquesta. 
+\end{DoxyPostcond}
+\Hypertarget{classcontroladors_1_1_controlador_persistencia_ab77aa598dd1c0e62f2ae5475c16fa0c6}\index{controladors.ControladorPersistencia@{controladors.ControladorPersistencia}!borrarUsuari@{borrarUsuari}}
+\index{borrarUsuari@{borrarUsuari}!controladors.ControladorPersistencia@{controladors.ControladorPersistencia}}
+\doxysubsubsection{\texorpdfstring{borrarUsuari()}{borrarUsuari()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_persistencia_ab77aa598dd1c0e62f2ae5475c16fa0c6} 
+void controladors.\+Controlador\+Persistencia.\+borrar\+Usuari (\begin{DoxyParamCaption}\item[{String}]{id}{}\end{DoxyParamCaption})}
+
+
+
+borra la carpeta i les enquestes del usuari, també borra totes les respotes que hagi fet a cualsevol enquesta. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em id} & Nom del usuari a borrar. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPostcond}{Postcondició}
+ja no existeix existencia de l\textquotesingle{}usuari en els arxius. 
+\end{DoxyPostcond}
+\Hypertarget{classcontroladors_1_1_controlador_persistencia_a071c312f4e71d0d95e5ed3c16080c08e}\index{controladors.ControladorPersistencia@{controladors.ControladorPersistencia}!creaCarpetaUsuari@{creaCarpetaUsuari}}
+\index{creaCarpetaUsuari@{creaCarpetaUsuari}!controladors.ControladorPersistencia@{controladors.ControladorPersistencia}}
+\doxysubsubsection{\texorpdfstring{creaCarpetaUsuari()}{creaCarpetaUsuari()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_persistencia_a071c312f4e71d0d95e5ed3c16080c08e} 
+void controladors.\+Controlador\+Persistencia.\+crea\+Carpeta\+Usuari (\begin{DoxyParamCaption}\item[{String}]{id}{}\end{DoxyParamCaption})}
+
+
+
+crea una nova carpeta d\textquotesingle{}usuari. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em id} & Nom de la carpeta d\textquotesingle{}usuari a crear. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPostcond}{Postcondició}
+existeix una carpeta d\textquotesingle{}usuari de nom id. 
+\end{DoxyPostcond}
+\Hypertarget{classcontroladors_1_1_controlador_persistencia_a94ecd91adf669017b691550dc9110f3a}\index{controladors.ControladorPersistencia@{controladors.ControladorPersistencia}!enquestesPossiblesImportables@{enquestesPossiblesImportables}}
+\index{enquestesPossiblesImportables@{enquestesPossiblesImportables}!controladors.ControladorPersistencia@{controladors.ControladorPersistencia}}
+\doxysubsubsection{\texorpdfstring{enquestesPossiblesImportables()}{enquestesPossiblesImportables()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_persistencia_a94ecd91adf669017b691550dc9110f3a} 
+String\mbox{[}$\,$\mbox{]} controladors.\+Controlador\+Persistencia.\+enquestes\+Possibles\+Importables (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+retorna una String amb totes les enquestes dins de la carpeta exportades. 
+
+\Hypertarget{classcontroladors_1_1_controlador_persistencia_ad9b84614656939a46cb326938c5b6bf2}\index{controladors.ControladorPersistencia@{controladors.ControladorPersistencia}!enquestesUsuari@{enquestesUsuari}}
+\index{enquestesUsuari@{enquestesUsuari}!controladors.ControladorPersistencia@{controladors.ControladorPersistencia}}
+\doxysubsubsection{\texorpdfstring{enquestesUsuari()}{enquestesUsuari()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_persistencia_ad9b84614656939a46cb326938c5b6bf2} 
+String\mbox{[}$\,$\mbox{]} controladors.\+Controlador\+Persistencia.\+enquestes\+Usuari (\begin{DoxyParamCaption}\item[{String}]{user}{}\end{DoxyParamCaption})}
+
+
+
+retorna una String amb les enquestes dins la carpeta de usuari. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em user} & Usuari a consultar enquestes \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classcontroladors_1_1_controlador_persistencia_a9f6630811560afd00587873aa64e6889}\index{controladors.ControladorPersistencia@{controladors.ControladorPersistencia}!exportarEnquesta@{exportarEnquesta}}
+\index{exportarEnquesta@{exportarEnquesta}!controladors.ControladorPersistencia@{controladors.ControladorPersistencia}}
+\doxysubsubsection{\texorpdfstring{exportarEnquesta()}{exportarEnquesta()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_persistencia_a9f6630811560afd00587873aa64e6889} 
+void controladors.\+Controlador\+Persistencia.\+exportar\+Enquesta (\begin{DoxyParamCaption}\item[{String}]{id}{, }\item[{String}]{enquesta}{}\end{DoxyParamCaption})}
+
+
+
+guarda l\textquotesingle{}enquesta en forma de string. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em id} & Nom de l\textquotesingle{}enquesta a exportar. \\
+\hline
+{\em enquesta} & Contingut a exportar. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPostcond}{Postcondició}
+L\textquotesingle{}arxiu de nom id.\+csv en exportades té la enquesta en forma de String. 
+\end{DoxyPostcond}
+\Hypertarget{classcontroladors_1_1_controlador_persistencia_aa12bbcb23ddef32e0c06684777cd131c}\index{controladors.ControladorPersistencia@{controladors.ControladorPersistencia}!exportarRespostes@{exportarRespostes}}
+\index{exportarRespostes@{exportarRespostes}!controladors.ControladorPersistencia@{controladors.ControladorPersistencia}}
+\doxysubsubsection{\texorpdfstring{exportarRespostes()}{exportarRespostes()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_persistencia_aa12bbcb23ddef32e0c06684777cd131c} 
+void controladors.\+Controlador\+Persistencia.\+exportar\+Respostes (\begin{DoxyParamCaption}\item[{String}]{id}{, }\item[{String}]{resposta}{}\end{DoxyParamCaption})}
+
+
+
+guarda les respostes en forma de string. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em id} & Nom de les respostes a exportar. \\
+\hline
+{\em enquesta} & Contingut a exportar. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPostcond}{Postcondició}
+L\textquotesingle{}arxiu de nom id\+\_\+respostes.\+csv en exportades té les respostes en forma de String. 
+\end{DoxyPostcond}
+\Hypertarget{classcontroladors_1_1_controlador_persistencia_a386c2c757560cfadfeb752f9701734df}\index{controladors.ControladorPersistencia@{controladors.ControladorPersistencia}!getInstance@{getInstance}}
+\index{getInstance@{getInstance}!controladors.ControladorPersistencia@{controladors.ControladorPersistencia}}
+\doxysubsubsection{\texorpdfstring{getInstance()}{getInstance()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_persistencia_a386c2c757560cfadfeb752f9701734df} 
+static \mbox{\hyperlink{classcontroladors_1_1_controlador_persistencia}{Controlador\+Persistencia}} controladors.\+Controlador\+Persistencia.\+get\+Instance (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Obté l\textquotesingle{}única instància de la classe \doxylink{classcontroladors_1_1_controlador_persistencia}{Controlador\+Persistencia}. 
+
+\begin{DoxyReturn}{Retorna}
+La instància de la classe \doxylink{classcontroladors_1_1_controlador_persistencia}{Controlador\+Persistencia} 
+\end{DoxyReturn}
+\Hypertarget{classcontroladors_1_1_controlador_persistencia_abf1f43755559777d2b8fdf3d02198144}\index{controladors.ControladorPersistencia@{controladors.ControladorPersistencia}!guardarComoEnquesta@{guardarComoEnquesta}}
+\index{guardarComoEnquesta@{guardarComoEnquesta}!controladors.ControladorPersistencia@{controladors.ControladorPersistencia}}
+\doxysubsubsection{\texorpdfstring{guardarComoEnquesta()}{guardarComoEnquesta()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_persistencia_abf1f43755559777d2b8fdf3d02198144} 
+void controladors.\+Controlador\+Persistencia.\+guardar\+Como\+Enquesta (\begin{DoxyParamCaption}\item[{String}]{user}{, }\item[{String}]{id}{, }\item[{String}]{enquesta}{}\end{DoxyParamCaption})}
+
+
+
+guarda en String el contingut de l\textquotesingle{}enquesta id a la carpeta del usuari user. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em file} & Nom de l\textquotesingle{}enquesta a guardar. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classcontroladors_1_1_controlador_persistencia_a9a221d9d99f82ddac0e08cb8e2788864}\index{controladors.ControladorPersistencia@{controladors.ControladorPersistencia}!guardarComoRespostes@{guardarComoRespostes}}
+\index{guardarComoRespostes@{guardarComoRespostes}!controladors.ControladorPersistencia@{controladors.ControladorPersistencia}}
+\doxysubsubsection{\texorpdfstring{guardarComoRespostes()}{guardarComoRespostes()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_persistencia_a9a221d9d99f82ddac0e08cb8e2788864} 
+void controladors.\+Controlador\+Persistencia.\+guardar\+Como\+Respostes (\begin{DoxyParamCaption}\item[{String}]{id}{, }\item[{String}]{respostes}{}\end{DoxyParamCaption})}
+
+
+
+guarda en String el contingut de les respostes a l\textquotesingle{}enquesta id. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em file} & Nom de les respostes a guardar. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classcontroladors_1_1_controlador_persistencia_a9a3e7aecefe95752e18b749e5e73f637}\index{controladors.ControladorPersistencia@{controladors.ControladorPersistencia}!guardarUsuaris@{guardarUsuaris}}
+\index{guardarUsuaris@{guardarUsuaris}!controladors.ControladorPersistencia@{controladors.ControladorPersistencia}}
+\doxysubsubsection{\texorpdfstring{guardarUsuaris()}{guardarUsuaris()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_persistencia_a9a3e7aecefe95752e18b749e5e73f637} 
+void controladors.\+Controlador\+Persistencia.\+guardar\+Usuaris (\begin{DoxyParamCaption}\item[{String}]{file}{}\end{DoxyParamCaption})}
+
+
+
+guarda la string rebuda per parametre al arxiu de usuaris registrats. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em file} & Llista de usuaris a guardar. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classcontroladors_1_1_controlador_persistencia_ac463296d2b6e55920874fcdf5ee305d1}\index{controladors.ControladorPersistencia@{controladors.ControladorPersistencia}!importarEnquesta@{importarEnquesta}}
+\index{importarEnquesta@{importarEnquesta}!controladors.ControladorPersistencia@{controladors.ControladorPersistencia}}
+\doxysubsubsection{\texorpdfstring{importarEnquesta()}{importarEnquesta()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_persistencia_ac463296d2b6e55920874fcdf5ee305d1} 
+String controladors.\+Controlador\+Persistencia.\+importar\+Enquesta (\begin{DoxyParamCaption}\item[{String}]{id}{}\end{DoxyParamCaption})}
+
+
+
+retorna en forma de string l\textquotesingle{}enquesta guardada en exportades. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em id} & Nom de l\textquotesingle{}enquesta a importar. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+Existeix enquesta amb nom id 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+String conté el mateix que el arxiu. 
+\end{DoxyPostcond}
+\Hypertarget{classcontroladors_1_1_controlador_persistencia_a512d8363ff6bea53ec01d40555b5e3fb}\index{controladors.ControladorPersistencia@{controladors.ControladorPersistencia}!importarRespostes@{importarRespostes}}
+\index{importarRespostes@{importarRespostes}!controladors.ControladorPersistencia@{controladors.ControladorPersistencia}}
+\doxysubsubsection{\texorpdfstring{importarRespostes()}{importarRespostes()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_persistencia_a512d8363ff6bea53ec01d40555b5e3fb} 
+String controladors.\+Controlador\+Persistencia.\+importar\+Respostes (\begin{DoxyParamCaption}\item[{String}]{id}{}\end{DoxyParamCaption})}
+
+
+
+retorna en forma de string les respostes a l\textquotesingle{}enquesta guardades en exportades. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em id} & Nom de l\textquotesingle{}enquesta a importar les respostes. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+Existeix enquesta amb nom id 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+String conté el mateix que el arxiu. 
+\end{DoxyPostcond}
+\Hypertarget{classcontroladors_1_1_controlador_persistencia_a12be52b6ad8abf3492f880fb1a6eaf29}\index{controladors.ControladorPersistencia@{controladors.ControladorPersistencia}!importarUsers@{importarUsers}}
+\index{importarUsers@{importarUsers}!controladors.ControladorPersistencia@{controladors.ControladorPersistencia}}
+\doxysubsubsection{\texorpdfstring{importarUsers()}{importarUsers()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_persistencia_a12be52b6ad8abf3492f880fb1a6eaf29} 
+String controladors.\+Controlador\+Persistencia.\+importar\+Users (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+retorna una string amb els usuaris registrats. 
+
+\begin{DoxyPrecond}{Precondició}
+Existeix arxius de usuaris 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+la String retornada conté el mateix que el arxiu. 
+\end{DoxyPostcond}
+\Hypertarget{classcontroladors_1_1_controlador_persistencia_ae4206317364644cce6a500f2c28ec68e}\index{controladors.ControladorPersistencia@{controladors.ControladorPersistencia}!loadEnquesta@{loadEnquesta}}
+\index{loadEnquesta@{loadEnquesta}!controladors.ControladorPersistencia@{controladors.ControladorPersistencia}}
+\doxysubsubsection{\texorpdfstring{loadEnquesta()}{loadEnquesta()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_persistencia_ae4206317364644cce6a500f2c28ec68e} 
+String controladors.\+Controlador\+Persistencia.\+load\+Enquesta (\begin{DoxyParamCaption}\item[{String}]{id}{, }\item[{String}]{user}{}\end{DoxyParamCaption})}
+
+
+
+retorna una String amb el contingut de l\textquotesingle{}enquesta guardada id a la carpeta del usuari user. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em id} & Nom de l\textquotesingle{}enquesta a llegir. \\
+\hline
+{\em user} & usuari que té la enquesta. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPostcond}{Postcondició}
+La Sting retornada té el contingut del arxiu. 
+\end{DoxyPostcond}
+\Hypertarget{classcontroladors_1_1_controlador_persistencia_a241c5c5d20722b7e76780e09f2762fd8}\index{controladors.ControladorPersistencia@{controladors.ControladorPersistencia}!respostesPossiblesImportables@{respostesPossiblesImportables}}
+\index{respostesPossiblesImportables@{respostesPossiblesImportables}!controladors.ControladorPersistencia@{controladors.ControladorPersistencia}}
+\doxysubsubsection{\texorpdfstring{respostesPossiblesImportables()}{respostesPossiblesImportables()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_persistencia_a241c5c5d20722b7e76780e09f2762fd8} 
+String\mbox{[}$\,$\mbox{]} controladors.\+Controlador\+Persistencia.\+respostes\+Possibles\+Importables (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+retorna una String amb totes les respostes dins de la carpeta exportades. 
+
+
+
+\doxysubsection{Documentació de les Dades Membre}
+\Hypertarget{classcontroladors_1_1_controlador_persistencia_a767b925352290502457c66b4324e2380}\index{controladors.ControladorPersistencia@{controladors.ControladorPersistencia}!controlador@{controlador}}
+\index{controlador@{controlador}!controladors.ControladorPersistencia@{controladors.ControladorPersistencia}}
+\doxysubsubsection{\texorpdfstring{controlador}{controlador}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_persistencia_a767b925352290502457c66b4324e2380} 
+\mbox{\hyperlink{classcontroladors_1_1_controlador_persistencia}{Controlador\+Persistencia}} controladors.\+Controlador\+Persistencia.\+controlador = null\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [private]}}
+
+Instància única per al singleton \Hypertarget{classcontroladors_1_1_controlador_persistencia_a2c1869b81442b42305c9d04563b4b9d4}\index{controladors.ControladorPersistencia@{controladors.ControladorPersistencia}!persistencia@{persistencia}}
+\index{persistencia@{persistencia}!controladors.ControladorPersistencia@{controladors.ControladorPersistencia}}
+\doxysubsubsection{\texorpdfstring{persistencia}{persistencia}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_persistencia_a2c1869b81442b42305c9d04563b4b9d4} 
+\mbox{\hyperlink{classclasses_1_1persistencia_1_1_persistencia}{Persistencia}} controladors.\+Controlador\+Persistencia.\+persistencia = \mbox{\hyperlink{classclasses_1_1persistencia_1_1_persistencia_afa9e985190da74071ed84fec182e2811}{Persistencia.\+get\+Instance}}()\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [private]}}
+
+Instància única de Persistencia 
+
+La documentació d\textquotesingle{}aquesta classe es va generar a partir del següent fitxer\+:\begin{DoxyCompactItemize}
+\item 
+C\+:/\+Users/mario/\+Documents/uni/prop/subgrup-\/prop33.\+2/\+FONTS/main/controladors/\mbox{\hyperlink{_controlador_persistencia_8java}{Controlador\+Persistencia.\+java}}\end{DoxyCompactItemize}

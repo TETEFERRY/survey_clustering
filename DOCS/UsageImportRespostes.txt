@@ -1,0 +1,14 @@
+El format del csv ha de ser el seguent:
+El nom del archiu ha de ser nomEnquesta_respostes.csv
+Cada linea del archiu ha de seguir el seguent format. Id usuari (un natural cualsevol);RespostaPreg1;RespostaPreg2;RespostaPreg3...
+depenent del tipus de la pregunta la respota ha de ser:
+- Numerica-> un numero (si es decimal amb punt no coma)
+- Lliure-> el que sigui
+- MultipleChoice->La tria de les diferents opcions de la pregunta separades per ','
+- QualitativaNoOrdenada->L'opció triada.
+- QualitativaOrdenada->L'opció triada.
+Si la pregunta es opcional, la resposta es buida, es a dir resposta1;;resposta3
+
+Exemple:
+1;3;Barcelona;PutaFib,Mates;tercero;
+2;22;Sota un pont;Caste;primero;azul

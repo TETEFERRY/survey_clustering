@@ -1,0 +1,204 @@
+\doxysection{Referència de la Classe algoritme.\+KMeans\+Plus\+Plus}
+\hypertarget{classalgoritme_1_1_k_means_plus_plus}{}\label{classalgoritme_1_1_k_means_plus_plus}\index{algoritme.KMeansPlusPlus@{algoritme.KMeansPlusPlus}}
+
+
+Implementació de K-\/means++ millorat amb multi-\/start i gestió intel·ligent.  
+
+
+
+
+Diagrama d\textquotesingle{}Herència per a algoritme.\+KMeans\+Plus\+Plus\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=214pt]{classalgoritme_1_1_k_means_plus_plus__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Diagrama de col·laboració per a algoritme.\+KMeans\+Plus\+Plus\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=250pt]{classalgoritme_1_1_k_means_plus_plus__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Mètodes públics}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classalgoritme_1_1_k_means_plus_plus_a052d8b8eeaa1adae5100568b4dcff023}{KMeans\+Plus\+Plus}} ()
+\item 
+\mbox{\hyperlink{classalgoritme_1_1_k_means_plus_plus_a5562f38b5abd303ffd64241cb78d6b35}{KMeans\+Plus\+Plus}} (long seed)
+\item 
+List$<$ \mbox{\hyperlink{classclasses_1_1cluster_1_1_cluster}{Cluster}} $>$ \mbox{\hyperlink{classalgoritme_1_1_k_means_plus_plus_acef69100714e35be53c9268109f64878}{ejecutar}} (Array\+List$<$ \mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} $>$ dataset, int k, Array\+List$<$ \mbox{\hyperlink{classclasses_1_1pregunta_1_1_pregunta}{Pregunta}} $>$ preguntes)
+\begin{DoxyCompactList}\small\item\em Executa l\textquotesingle{}algorisme de clustering sobre el dataset. \end{DoxyCompactList}\item 
+List$<$ \mbox{\hyperlink{classclasses_1_1cluster_1_1_cluster}{Cluster}} $>$ \mbox{\hyperlink{classalgoritme_1_1_k_means_plus_plus_a53eb10dbce2ef6319b0a7c455591b664}{ejecutar\+Millor}} (Array\+List$<$ \mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} $>$ dataset, int k, Array\+List$<$ \mbox{\hyperlink{classclasses_1_1pregunta_1_1_pregunta}{Pregunta}} $>$ preguntes, int num\+Intents)
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Mètodes Privats}
+\begin{DoxyCompactItemize}
+\item 
+List$<$ \mbox{\hyperlink{classclasses_1_1cluster_1_1_cluster}{Cluster}} $>$ \mbox{\hyperlink{classalgoritme_1_1_k_means_plus_plus_afd485f313ffa085b6b6f317645813337}{executar\+Una\+Vegada}} (Array\+List$<$ \mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} $>$ dataset, int k, Array\+List$<$ \mbox{\hyperlink{classclasses_1_1pregunta_1_1_pregunta}{Pregunta}} $>$ preguntes)
+\item 
+Array\+List$<$ \mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} $>$ \mbox{\hyperlink{classalgoritme_1_1_k_means_plus_plus_a741a2d7ad9d9a3f77a0fff87b17a42f5}{inicialitzar\+Centroides\+Plus\+Plus}} (Array\+List$<$ \mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} $>$ dataset, int k)
+\item 
+List$<$ \mbox{\hyperlink{classclasses_1_1cluster_1_1_cluster}{Cluster}} $>$ \mbox{\hyperlink{classalgoritme_1_1_k_means_plus_plus_ad329f5180147549129c783eb6fafec0e}{inicialitzar\+Clusters}} (Array\+List$<$ \mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} $>$ centroides, Array\+List$<$ \mbox{\hyperlink{classclasses_1_1pregunta_1_1_pregunta}{Pregunta}} $>$ preguntes)
+\item 
+double \mbox{\hyperlink{classalgoritme_1_1_k_means_plus_plus_a4806e74080a2e3817f5a2a05f0bc58b3}{calcular\+Distancia\+Minima\+Centroides}} (\mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} resposta, Array\+List$<$ \mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} $>$ centroides)
+\item 
+int \mbox{\hyperlink{classalgoritme_1_1_k_means_plus_plus_a44dbab909001d6c767d3f2b987569151}{seleccionar\+Punt\+Probabilistic}} (double\mbox{[}$\,$\mbox{]} dist\+Quadrat, double suma\+Dist)
+\item 
+int \mbox{\hyperlink{classalgoritme_1_1_k_means_plus_plus_ac5b67a14823cb7a427d85fbe55ce7eb7}{trobar\+Cluster\+Mes\+Proper}} (\mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} resposta, Array\+List$<$ \mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} $>$ centroides)
+\item 
+double \mbox{\hyperlink{classalgoritme_1_1_k_means_plus_plus_ace06aa69c7f602cd77c8159c00a93427}{calcular\+Inercia}} (List$<$ \mbox{\hyperlink{classclasses_1_1cluster_1_1_cluster}{Cluster}} $>$ clusters)
+\item 
+\mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} \mbox{\hyperlink{classalgoritme_1_1_k_means_plus_plus_a5cea1b37db87222ae506ccb806832730}{trobar\+Punt\+Mes\+Llunya\+Del\+Cluster\+Mes\+Gran}} (List$<$ \mbox{\hyperlink{classclasses_1_1cluster_1_1_cluster}{Cluster}} $>$ clusters)
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Atributs Privats}
+\begin{DoxyCompactItemize}
+\item 
+final Random \mbox{\hyperlink{classalgoritme_1_1_k_means_plus_plus_a07cdc7025b68d972aacefdd3b80a1de1}{random}}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Atributs Privats Estàtics}
+\begin{DoxyCompactItemize}
+\item 
+static final int \mbox{\hyperlink{classalgoritme_1_1_k_means_plus_plus_a3c14f470617dc36444297f6b42eaa15b}{MAX\+\_\+\+ITERACIONS}} = 100
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Descripció Detallada}
+Implementació de K-\/means++ millorat amb multi-\/start i gestió intel·ligent. 
+
+\begin{DoxyAuthor}{Autor}
+Ferran C 
+\end{DoxyAuthor}
+
+
+\doxysubsection{Documentació del Constructor i el Destructor}
+\Hypertarget{classalgoritme_1_1_k_means_plus_plus_a052d8b8eeaa1adae5100568b4dcff023}\index{algoritme.KMeansPlusPlus@{algoritme.KMeansPlusPlus}!KMeansPlusPlus@{KMeansPlusPlus}}
+\index{KMeansPlusPlus@{KMeansPlusPlus}!algoritme.KMeansPlusPlus@{algoritme.KMeansPlusPlus}}
+\doxysubsubsection{\texorpdfstring{KMeansPlusPlus()}{KMeansPlusPlus()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{classalgoritme_1_1_k_means_plus_plus_a052d8b8eeaa1adae5100568b4dcff023} 
+algoritme.\+KMeans\+Plus\+Plus.\+KMeans\+Plus\+Plus (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+\Hypertarget{classalgoritme_1_1_k_means_plus_plus_a5562f38b5abd303ffd64241cb78d6b35}\index{algoritme.KMeansPlusPlus@{algoritme.KMeansPlusPlus}!KMeansPlusPlus@{KMeansPlusPlus}}
+\index{KMeansPlusPlus@{KMeansPlusPlus}!algoritme.KMeansPlusPlus@{algoritme.KMeansPlusPlus}}
+\doxysubsubsection{\texorpdfstring{KMeansPlusPlus()}{KMeansPlusPlus()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{classalgoritme_1_1_k_means_plus_plus_a5562f38b5abd303ffd64241cb78d6b35} 
+algoritme.\+KMeans\+Plus\+Plus.\+KMeans\+Plus\+Plus (\begin{DoxyParamCaption}\item[{long}]{seed}{}\end{DoxyParamCaption})}
+
+
+
+\doxysubsection{Documentació de les Funcions Membre}
+\Hypertarget{classalgoritme_1_1_k_means_plus_plus_a4806e74080a2e3817f5a2a05f0bc58b3}\index{algoritme.KMeansPlusPlus@{algoritme.KMeansPlusPlus}!calcularDistanciaMinimaCentroides@{calcularDistanciaMinimaCentroides}}
+\index{calcularDistanciaMinimaCentroides@{calcularDistanciaMinimaCentroides}!algoritme.KMeansPlusPlus@{algoritme.KMeansPlusPlus}}
+\doxysubsubsection{\texorpdfstring{calcularDistanciaMinimaCentroides()}{calcularDistanciaMinimaCentroides()}}
+{\footnotesize\ttfamily \label{classalgoritme_1_1_k_means_plus_plus_a4806e74080a2e3817f5a2a05f0bc58b3} 
+double algoritme.\+KMeans\+Plus\+Plus.\+calcular\+Distancia\+Minima\+Centroides (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}}}]{resposta}{, }\item[{Array\+List$<$ \mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} $>$}]{centroides}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classalgoritme_1_1_k_means_plus_plus_ace06aa69c7f602cd77c8159c00a93427}\index{algoritme.KMeansPlusPlus@{algoritme.KMeansPlusPlus}!calcularInercia@{calcularInercia}}
+\index{calcularInercia@{calcularInercia}!algoritme.KMeansPlusPlus@{algoritme.KMeansPlusPlus}}
+\doxysubsubsection{\texorpdfstring{calcularInercia()}{calcularInercia()}}
+{\footnotesize\ttfamily \label{classalgoritme_1_1_k_means_plus_plus_ace06aa69c7f602cd77c8159c00a93427} 
+double algoritme.\+KMeans\+Plus\+Plus.\+calcular\+Inercia (\begin{DoxyParamCaption}\item[{List$<$ \mbox{\hyperlink{classclasses_1_1cluster_1_1_cluster}{Cluster}} $>$}]{clusters}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classalgoritme_1_1_k_means_plus_plus_acef69100714e35be53c9268109f64878}\index{algoritme.KMeansPlusPlus@{algoritme.KMeansPlusPlus}!ejecutar@{ejecutar}}
+\index{ejecutar@{ejecutar}!algoritme.KMeansPlusPlus@{algoritme.KMeansPlusPlus}}
+\doxysubsubsection{\texorpdfstring{ejecutar()}{ejecutar()}}
+{\footnotesize\ttfamily \label{classalgoritme_1_1_k_means_plus_plus_acef69100714e35be53c9268109f64878} 
+List$<$ \mbox{\hyperlink{classclasses_1_1cluster_1_1_cluster}{Cluster}} $>$ algoritme.\+KMeans\+Plus\+Plus.\+ejecutar (\begin{DoxyParamCaption}\item[{Array\+List$<$ \mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} $>$}]{dataset}{, }\item[{int}]{k}{, }\item[{Array\+List$<$ \mbox{\hyperlink{classclasses_1_1pregunta_1_1_pregunta}{Pregunta}} $>$}]{preguntes}{}\end{DoxyParamCaption})}
+
+
+
+Executa l\textquotesingle{}algorisme de clustering sobre el dataset. 
+
+Aquest mètode rep un conjunt de punts (respostes vectoritzades), el nombre de clústers desitjat i els tipus de preguntes per calcular distàncies heterogènies. Retorna els clústers resultants amb els punts assignats a cadascun.
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em dataset} & Representació vectorial de les respostes. Cada Array\+List$<$\+Object$>$ és un punt amb N components corresponents a les N preguntes de l\textquotesingle{}enquesta. \\
+\hline
+{\em k} & Nombre de clústers desitjat (k \texorpdfstring{$>$}{>} 0).\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+dataset no buit, k \texorpdfstring{$>$}{>} 0, k \texorpdfstring{$<$}{<}= dataset.\+size(), vt\+\_\+preg.\+size() == dataset.\+get(0).size() 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+Retorna exactament k clústers (o menys si algun queda buit durant l\textquotesingle{}execució). Cada punt del dataset està assignat a exactament un clúster.
+\end{DoxyPostcond}
+\begin{DoxyReturn}{Retorna}
+Llista de clústers resultants. Cada Cluster conté\+:
+\begin{DoxyItemize}
+\item Un centroide (Array\+List$<$\+Double$>$)
+\item Les respostes assignades (però aquest mètode treballa amb vectors, no amb Resposta)
+\item Per tant, el controlador haurà de mapear els punts a Resposta després. 
+\end{DoxyItemize}
+\end{DoxyReturn}
+
+
+Implementa \mbox{\hyperlink{interfacealgoritme_1_1_algoritmo_a128954f9b6df498e6acca91df11dd9d5}{algoritme.\+Algoritmo}}.
+
+\Hypertarget{classalgoritme_1_1_k_means_plus_plus_a53eb10dbce2ef6319b0a7c455591b664}\index{algoritme.KMeansPlusPlus@{algoritme.KMeansPlusPlus}!ejecutarMillor@{ejecutarMillor}}
+\index{ejecutarMillor@{ejecutarMillor}!algoritme.KMeansPlusPlus@{algoritme.KMeansPlusPlus}}
+\doxysubsubsection{\texorpdfstring{ejecutarMillor()}{ejecutarMillor()}}
+{\footnotesize\ttfamily \label{classalgoritme_1_1_k_means_plus_plus_a53eb10dbce2ef6319b0a7c455591b664} 
+List$<$ \mbox{\hyperlink{classclasses_1_1cluster_1_1_cluster}{Cluster}} $>$ algoritme.\+KMeans\+Plus\+Plus.\+ejecutar\+Millor (\begin{DoxyParamCaption}\item[{Array\+List$<$ \mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} $>$}]{dataset}{, }\item[{int}]{k}{, }\item[{Array\+List$<$ \mbox{\hyperlink{classclasses_1_1pregunta_1_1_pregunta}{Pregunta}} $>$}]{preguntes}{, }\item[{int}]{num\+Intents}{}\end{DoxyParamCaption})}
+
+Executa K-\/\+Means++ múltiples vegades i retorna la millor solució (per inèrcia). \Hypertarget{classalgoritme_1_1_k_means_plus_plus_afd485f313ffa085b6b6f317645813337}\index{algoritme.KMeansPlusPlus@{algoritme.KMeansPlusPlus}!executarUnaVegada@{executarUnaVegada}}
+\index{executarUnaVegada@{executarUnaVegada}!algoritme.KMeansPlusPlus@{algoritme.KMeansPlusPlus}}
+\doxysubsubsection{\texorpdfstring{executarUnaVegada()}{executarUnaVegada()}}
+{\footnotesize\ttfamily \label{classalgoritme_1_1_k_means_plus_plus_afd485f313ffa085b6b6f317645813337} 
+List$<$ \mbox{\hyperlink{classclasses_1_1cluster_1_1_cluster}{Cluster}} $>$ algoritme.\+KMeans\+Plus\+Plus.\+executar\+Una\+Vegada (\begin{DoxyParamCaption}\item[{Array\+List$<$ \mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} $>$}]{dataset}{, }\item[{int}]{k}{, }\item[{Array\+List$<$ \mbox{\hyperlink{classclasses_1_1pregunta_1_1_pregunta}{Pregunta}} $>$}]{preguntes}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+Executa una única vegada K-\/\+Means++ (lògica original millorada). \Hypertarget{classalgoritme_1_1_k_means_plus_plus_a741a2d7ad9d9a3f77a0fff87b17a42f5}\index{algoritme.KMeansPlusPlus@{algoritme.KMeansPlusPlus}!inicialitzarCentroidesPlusPlus@{inicialitzarCentroidesPlusPlus}}
+\index{inicialitzarCentroidesPlusPlus@{inicialitzarCentroidesPlusPlus}!algoritme.KMeansPlusPlus@{algoritme.KMeansPlusPlus}}
+\doxysubsubsection{\texorpdfstring{inicialitzarCentroidesPlusPlus()}{inicialitzarCentroidesPlusPlus()}}
+{\footnotesize\ttfamily \label{classalgoritme_1_1_k_means_plus_plus_a741a2d7ad9d9a3f77a0fff87b17a42f5} 
+Array\+List$<$ \mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} $>$ algoritme.\+KMeans\+Plus\+Plus.\+inicialitzar\+Centroides\+Plus\+Plus (\begin{DoxyParamCaption}\item[{Array\+List$<$ \mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} $>$}]{dataset}{, }\item[{int}]{k}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classalgoritme_1_1_k_means_plus_plus_ad329f5180147549129c783eb6fafec0e}\index{algoritme.KMeansPlusPlus@{algoritme.KMeansPlusPlus}!inicialitzarClusters@{inicialitzarClusters}}
+\index{inicialitzarClusters@{inicialitzarClusters}!algoritme.KMeansPlusPlus@{algoritme.KMeansPlusPlus}}
+\doxysubsubsection{\texorpdfstring{inicialitzarClusters()}{inicialitzarClusters()}}
+{\footnotesize\ttfamily \label{classalgoritme_1_1_k_means_plus_plus_ad329f5180147549129c783eb6fafec0e} 
+List$<$ \mbox{\hyperlink{classclasses_1_1cluster_1_1_cluster}{Cluster}} $>$ algoritme.\+KMeans\+Plus\+Plus.\+inicialitzar\+Clusters (\begin{DoxyParamCaption}\item[{Array\+List$<$ \mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} $>$}]{centroides}{, }\item[{Array\+List$<$ \mbox{\hyperlink{classclasses_1_1pregunta_1_1_pregunta}{Pregunta}} $>$}]{preguntes}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classalgoritme_1_1_k_means_plus_plus_a44dbab909001d6c767d3f2b987569151}\index{algoritme.KMeansPlusPlus@{algoritme.KMeansPlusPlus}!seleccionarPuntProbabilistic@{seleccionarPuntProbabilistic}}
+\index{seleccionarPuntProbabilistic@{seleccionarPuntProbabilistic}!algoritme.KMeansPlusPlus@{algoritme.KMeansPlusPlus}}
+\doxysubsubsection{\texorpdfstring{seleccionarPuntProbabilistic()}{seleccionarPuntProbabilistic()}}
+{\footnotesize\ttfamily \label{classalgoritme_1_1_k_means_plus_plus_a44dbab909001d6c767d3f2b987569151} 
+int algoritme.\+KMeans\+Plus\+Plus.\+seleccionar\+Punt\+Probabilistic (\begin{DoxyParamCaption}\item[{double\mbox{[}$\,$\mbox{]}}]{dist\+Quadrat}{, }\item[{double}]{suma\+Dist}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classalgoritme_1_1_k_means_plus_plus_ac5b67a14823cb7a427d85fbe55ce7eb7}\index{algoritme.KMeansPlusPlus@{algoritme.KMeansPlusPlus}!trobarClusterMesProper@{trobarClusterMesProper}}
+\index{trobarClusterMesProper@{trobarClusterMesProper}!algoritme.KMeansPlusPlus@{algoritme.KMeansPlusPlus}}
+\doxysubsubsection{\texorpdfstring{trobarClusterMesProper()}{trobarClusterMesProper()}}
+{\footnotesize\ttfamily \label{classalgoritme_1_1_k_means_plus_plus_ac5b67a14823cb7a427d85fbe55ce7eb7} 
+int algoritme.\+KMeans\+Plus\+Plus.\+trobar\+Cluster\+Mes\+Proper (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}}}]{resposta}{, }\item[{Array\+List$<$ \mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} $>$}]{centroides}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classalgoritme_1_1_k_means_plus_plus_a5cea1b37db87222ae506ccb806832730}\index{algoritme.KMeansPlusPlus@{algoritme.KMeansPlusPlus}!trobarPuntMesLlunyaDelClusterMesGran@{trobarPuntMesLlunyaDelClusterMesGran}}
+\index{trobarPuntMesLlunyaDelClusterMesGran@{trobarPuntMesLlunyaDelClusterMesGran}!algoritme.KMeansPlusPlus@{algoritme.KMeansPlusPlus}}
+\doxysubsubsection{\texorpdfstring{trobarPuntMesLlunyaDelClusterMesGran()}{trobarPuntMesLlunyaDelClusterMesGran()}}
+{\footnotesize\ttfamily \label{classalgoritme_1_1_k_means_plus_plus_a5cea1b37db87222ae506ccb806832730} 
+\mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} algoritme.\+KMeans\+Plus\+Plus.\+trobar\+Punt\+Mes\+Llunya\+Del\+Cluster\+Mes\+Gran (\begin{DoxyParamCaption}\item[{List$<$ \mbox{\hyperlink{classclasses_1_1cluster_1_1_cluster}{Cluster}} $>$}]{clusters}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+\doxysubsection{Documentació de les Dades Membre}
+\Hypertarget{classalgoritme_1_1_k_means_plus_plus_a3c14f470617dc36444297f6b42eaa15b}\index{algoritme.KMeansPlusPlus@{algoritme.KMeansPlusPlus}!MAX\_ITERACIONS@{MAX\_ITERACIONS}}
+\index{MAX\_ITERACIONS@{MAX\_ITERACIONS}!algoritme.KMeansPlusPlus@{algoritme.KMeansPlusPlus}}
+\doxysubsubsection{\texorpdfstring{MAX\_ITERACIONS}{MAX\_ITERACIONS}}
+{\footnotesize\ttfamily \label{classalgoritme_1_1_k_means_plus_plus_a3c14f470617dc36444297f6b42eaa15b} 
+final int algoritme.\+KMeans\+Plus\+Plus.\+MAX\+\_\+\+ITERACIONS = 100\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [private]}}
+
+\Hypertarget{classalgoritme_1_1_k_means_plus_plus_a07cdc7025b68d972aacefdd3b80a1de1}\index{algoritme.KMeansPlusPlus@{algoritme.KMeansPlusPlus}!random@{random}}
+\index{random@{random}!algoritme.KMeansPlusPlus@{algoritme.KMeansPlusPlus}}
+\doxysubsubsection{\texorpdfstring{random}{random}}
+{\footnotesize\ttfamily \label{classalgoritme_1_1_k_means_plus_plus_a07cdc7025b68d972aacefdd3b80a1de1} 
+final Random algoritme.\+KMeans\+Plus\+Plus.\+random\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+La documentació d\textquotesingle{}aquesta classe es va generar a partir del següent fitxer\+:\begin{DoxyCompactItemize}
+\item 
+C\+:/\+Users/mario/\+Documents/uni/prop/subgrup-\/prop33.\+2/\+FONTS/main/algoritme/\mbox{\hyperlink{_k_means_plus_plus_8java}{KMeans\+Plus\+Plus.\+java}}\end{DoxyCompactItemize}

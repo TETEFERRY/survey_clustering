@@ -1,0 +1,131 @@
+\doxysection{Referència de la Classe classes.\+importar.\+Importar}
+\hypertarget{classclasses_1_1importar_1_1Importar}{}\label{classclasses_1_1importar_1_1Importar}\index{classes.importar.Importar@{classes.importar.Importar}}
+
+
+Importar (Singleton)  
+
+
+
+
+Diagrama de col·laboració per a classes.\+importar.\+Importar\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=285pt]{classclasses_1_1importar_1_1Importar__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Mètodes públics}
+\begin{DoxyCompactItemize}
+\item 
+Enquesta \mbox{\hyperlink{classclasses_1_1importar_1_1Importar_ad86a43cbf9bfb1b202502f493447c7ee}{importar\+Enquesta}} (String id)
+\begin{DoxyCompactList}\small\item\em Crea una nova enquesta sense preguntes ni respostes. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classclasses_1_1importar_1_1Importar_a2db059ae1ab044eb93257651abe425fb}{import\+Respostes}} (Enquesta e)
+\begin{DoxyCompactList}\small\item\em Crea una nova enquesta sense preguntes ni respostes. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Mètodes Públics Estàtics}
+\begin{DoxyCompactItemize}
+\item 
+static \mbox{\hyperlink{classclasses_1_1importar_1_1Importar}{Importar}} \mbox{\hyperlink{classclasses_1_1importar_1_1Importar_ae872760eb91ef4ebc0c90792b62cba44}{get\+Instance}} ()
+\begin{DoxyCompactList}\small\item\em Obté l\textquotesingle{}única instància de la classe importar. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Mètodes Privats}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classclasses_1_1importar_1_1Importar_ae00769870edd1c76defa44b3dbf635da}{Importar}} ()
+\begin{DoxyCompactList}\small\item\em Constructora privada per evitar instanciació externa. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Atributs Privats Estàtics}
+\begin{DoxyCompactItemize}
+\item 
+static \mbox{\hyperlink{classclasses_1_1importar_1_1Importar}{Importar}} \mbox{\hyperlink{classclasses_1_1importar_1_1Importar_ad0d888bbffce72e3b6240a6584343ae0}{instance}} = null
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Descripció Detallada}
+Importar (Singleton) 
+
+te les diferents funcions que importen des de csv.
+
+\begin{DoxyAuthor}{Autor}
+Mario Cid 
+\end{DoxyAuthor}
+
+
+\doxysubsection{Documentació del Constructor i el Destructor}
+\Hypertarget{classclasses_1_1importar_1_1Importar_ae00769870edd1c76defa44b3dbf635da}\label{classclasses_1_1importar_1_1Importar_ae00769870edd1c76defa44b3dbf635da} 
+\index{classes.importar.Importar@{classes.importar.Importar}!Importar@{Importar}}
+\index{Importar@{Importar}!classes.importar.Importar@{classes.importar.Importar}}
+\doxysubsubsection{\texorpdfstring{Importar()}{Importar()}}
+{\footnotesize\ttfamily classes.\+importar.\+Importar.\+Importar (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Constructora privada per evitar instanciació externa. 
+
+
+
+\doxysubsection{Documentació de les Funcions Membre}
+\Hypertarget{classclasses_1_1importar_1_1Importar_ae872760eb91ef4ebc0c90792b62cba44}\label{classclasses_1_1importar_1_1Importar_ae872760eb91ef4ebc0c90792b62cba44} 
+\index{classes.importar.Importar@{classes.importar.Importar}!getInstance@{getInstance}}
+\index{getInstance@{getInstance}!classes.importar.Importar@{classes.importar.Importar}}
+\doxysubsubsection{\texorpdfstring{getInstance()}{getInstance()}}
+{\footnotesize\ttfamily static \mbox{\hyperlink{classclasses_1_1importar_1_1Importar}{Importar}} classes.\+importar.\+Importar.\+get\+Instance (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Obté l\textquotesingle{}única instància de la classe importar. 
+
+\begin{DoxyReturn}{Retorna}
+La instància de la classe importar 
+\end{DoxyReturn}
+\Hypertarget{classclasses_1_1importar_1_1Importar_ad86a43cbf9bfb1b202502f493447c7ee}\label{classclasses_1_1importar_1_1Importar_ad86a43cbf9bfb1b202502f493447c7ee} 
+\index{classes.importar.Importar@{classes.importar.Importar}!importarEnquesta@{importarEnquesta}}
+\index{importarEnquesta@{importarEnquesta}!classes.importar.Importar@{classes.importar.Importar}}
+\doxysubsubsection{\texorpdfstring{importarEnquesta()}{importarEnquesta()}}
+{\footnotesize\ttfamily Enquesta classes.\+importar.\+Importar.\+importar\+Enquesta (\begin{DoxyParamCaption}\item[{String}]{id }\end{DoxyParamCaption})}
+
+
+
+Crea una nova enquesta sense preguntes ni respostes. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em id} & Nom de l\textquotesingle{}enquesta. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Enquesta importada del archiu id.\+csv. 
+\end{DoxyReturn}
+\Hypertarget{classclasses_1_1importar_1_1Importar_a2db059ae1ab044eb93257651abe425fb}\label{classclasses_1_1importar_1_1Importar_a2db059ae1ab044eb93257651abe425fb} 
+\index{classes.importar.Importar@{classes.importar.Importar}!importRespostes@{importRespostes}}
+\index{importRespostes@{importRespostes}!classes.importar.Importar@{classes.importar.Importar}}
+\doxysubsubsection{\texorpdfstring{importRespostes()}{importRespostes()}}
+{\footnotesize\ttfamily void classes.\+importar.\+Importar.\+import\+Respostes (\begin{DoxyParamCaption}\item[{Enquesta}]{e }\end{DoxyParamCaption})}
+
+
+
+Crea una nova enquesta sense preguntes ni respostes. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em e} & Enquesta a la que es vol importar respostes. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+L\textquotesingle{}enquesta té nom y preguntes 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+L\textquotesingle{}enquesta té afegides les respostes del document amb nom\+Enquesta\+\_\+respostes.\+csv. 
+\end{DoxyPostcond}
+
+
+\doxysubsection{Documentació de les Dades Membre}
+\Hypertarget{classclasses_1_1importar_1_1Importar_ad0d888bbffce72e3b6240a6584343ae0}\label{classclasses_1_1importar_1_1Importar_ad0d888bbffce72e3b6240a6584343ae0} 
+\index{classes.importar.Importar@{classes.importar.Importar}!instance@{instance}}
+\index{instance@{instance}!classes.importar.Importar@{classes.importar.Importar}}
+\doxysubsubsection{\texorpdfstring{instance}{instance}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classclasses_1_1importar_1_1Importar}{Importar}} classes.\+importar.\+Importar.\+instance = null\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [private]}}
+
+Instància única per al singleton 
+
+La documentació d\textquotesingle{}aquesta classe es va generar a partir del següent fitxer\+:\begin{DoxyCompactItemize}
+\item 
+main/classes/importar/\mbox{\hyperlink{Importar_8java}{Importar.\+java}}\end{DoxyCompactItemize}

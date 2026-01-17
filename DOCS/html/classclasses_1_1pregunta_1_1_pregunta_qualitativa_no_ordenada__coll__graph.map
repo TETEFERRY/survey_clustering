@@ -1,0 +1,7 @@
+<map id="classes.pregunta.PreguntaQualitativaNoOrdenada" name="classes.pregunta.PreguntaQualitativaNoOrdenada">
+<area shape="rect" id="Node000001" title="Representació d&#39;una pregunta qualitativa NO ordenada." alt="" coords="93,96,270,139"/>
+<area shape="rect" id="Node000002" href="$classclasses_1_1pregunta_1_1_pregunta.html" title="Representació abstracta d&#39;una pregunta qualsevol." alt="" coords="5,5,182,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="116,41,165,95,160,96,114,46"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="205,5,336,32"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="251,43,202,98,199,93,246,45"/>
+</map>

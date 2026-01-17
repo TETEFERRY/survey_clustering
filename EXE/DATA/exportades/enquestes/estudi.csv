@@ -1,0 +1,12 @@
+QualitativaNoOrdenada;Prefereixes estudiar sol o en grup?;obligatoria;Sol;Grup
+QualitativaOrdenada;Quantes hores estudies al dia?;obligatoria;0-2h;2-4h;4-6h;6+h
+QualitativaNoOrdenada;Prefereixes matí o nit per estudiar?;obligatoria;Matí;Tarda;Nit
+QualitativaNoOrdenada;Utilitzes música mentre estudies?;opcional;Sí;No
+Numerica;Quantes assignatures portes aquest semestre?;opcional
+QualitativaNoOrdenada;Prefereixes exàmens o treballs?;obligatoria;Exàmens;Treballs
+QualitativaNoOrdenada;Fas servir apunts digitals o paper?;obligatoria;Digital;Paper
+QualitativaOrdenada;Quantes pauses fas per hora d'estudi?;opcional;0;1;2;3+
+QualitativaNoOrdenada;T'agrada fer resum dels temes?;obligatoria;Sí;No
+Numerica;Quants dies abans comences a estudiar per un examen?;opcional
+QualitativaNoOrdenada;Prefereixes classes teòriques o pràctiques?;obligatoria;Teòriques;Pràctiques
+QualitativaNoOrdenada;Utilitzes tècniques de memorització?;opcional;Sí;No

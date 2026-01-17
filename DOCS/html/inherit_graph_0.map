@@ -1,0 +1,7 @@
+<map id="Jerarquia Gràfica de la Classe" name="Jerarquia Gràfica de la Classe">
+<area shape="rect" id="Node000000" href="$interfacealgoritme_1_1_algoritmo.html" title="Contracte per a algoritmes de clustering." alt="" coords="5,31,139,57"/>
+<area shape="rect" id="Node000001" href="$classalgoritme_1_1_k_means.html" title="Implementació de K&#45;means amb multi&#45;start per a objectes de tipus RespostaUsuari." alt="" coords="213,5,339,32"/>
+<area shape="poly" id="edge1_Node000000_Node000001" title=" " alt="" coords="154,31,215,26,210,27,155,36"/>
+<area shape="rect" id="Node000002" href="$classalgoritme_1_1_k_means_plus_plus.html" title="Implementació de K&#45;means++ millorat amb multi&#45;start i gestió intel·ligent." alt="" coords="187,56,365,83"/>
+<area shape="poly" id="edge2_Node000000_Node000002" title=" " alt="" coords="154,52,189,58,184,58,154,57"/>
+</map>

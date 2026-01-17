@@ -1,0 +1,7 @@
+<map id="algoritme.KMeansPlusPlus" name="algoritme.KMeansPlusPlus">
+<area shape="rect" id="Node000001" title="Implementació de K&#45;means++ millorat amb multi&#45;start i gestió intel·ligent." alt="" coords="46,96,224,123"/>
+<area shape="rect" id="Node000002" href="$interfacealgoritme_1_1_algoritmo.html" title="Contracte per a algoritmes de clustering." alt="" coords="5,5,139,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="91,42,128,95,123,96,88,47"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="162,5,232,32"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="182,44,145,97,142,93,177,46"/>
+</map>

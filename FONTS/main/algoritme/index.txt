@@ -1,0 +1,31 @@
+================================================================================
+DIRECTORI ALGORITME
+================================================================================
+
+Aquest directori conte les implementacions dels algoritmes de clustering.
+
+FITXERS:
+
+  KMeans.java
+    Implementacio de l'algoritme K-Means classic.
+    
+    Funcionalitat:
+    - Agrupa dades en K clusters
+    - Utilitza centroides aleatoris inicials
+    - Itera fins a convergencia o maxim d'iteracions
+
+  KMeansPlusPlus.java
+    Implementacio de l'algoritme K-Means++ (millora de K-Means).
+    
+    Funcionalitat:
+    - Inicialitzacio intel·ligent dels centroides
+    - Millor distribucio inicial que K-Means classic
+    - Convergencia mes rapida i resultats mes estables
+
+
+NOTES:
+  - Els algoritmes treballen amb dades normalitzades
+  - Suporten diferents tipus de preguntes (numeriques, qualitatives, etc.)
+  - Utilitzen distancia euclidiana per calcular similituds
+
+================================================================================

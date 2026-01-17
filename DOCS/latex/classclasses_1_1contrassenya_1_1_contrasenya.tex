@@ -1,0 +1,123 @@
+\doxysection{Referència de la Classe classes.\+contrassenya.\+Contrasenya}
+\hypertarget{classclasses_1_1contrassenya_1_1_contrasenya}{}\label{classclasses_1_1contrassenya_1_1_contrasenya}\index{classes.contrassenya.Contrasenya@{classes.contrassenya.Contrasenya}}
+
+
+Controlador del hashing de contrasenyes.  
+
+
+
+
+Diagrama de col·laboració per a classes.\+contrassenya.\+Contrasenya\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=250pt]{classclasses_1_1contrassenya_1_1_contrasenya__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Mètodes Públics Estàtics}
+\begin{DoxyCompactItemize}
+\item 
+static byte\mbox{[}$\,$\mbox{]} \mbox{\hyperlink{classclasses_1_1contrassenya_1_1_contrasenya_a6d72b9ccdbb3fe406ac35545d1e2c8d8}{salt}} ()
+\begin{DoxyCompactList}\small\item\em Genera la sal per a l\textquotesingle{}algoritme de hashing (un array de 16 bytes aleatòris). \end{DoxyCompactList}\item 
+static byte\mbox{[}$\,$\mbox{]} \mbox{\hyperlink{classclasses_1_1contrassenya_1_1_contrasenya_accf1fbbc98bf2d4a033f287c8d50b1b6}{hash}} (String contrasenya, byte\mbox{[}$\,$\mbox{]} sal)
+\begin{DoxyCompactList}\small\item\em Genera el hash d\textquotesingle{}una contrasenya segons una sal. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Mètodes Privats}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classclasses_1_1contrassenya_1_1_contrasenya_ad190f74fc03672f9f5ac4fdf90d70de5}{Contrasenya}} ()
+\begin{DoxyCompactList}\small\item\em Constructora privada per evitar instanciació externa. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Atributs Privats Estàtics}
+\begin{DoxyCompactItemize}
+\item 
+static final Random \mbox{\hyperlink{classclasses_1_1contrassenya_1_1_contrasenya_a1ebd01bb05d0eeb6fb122278b8b0e81d}{RANDOM}} = new Secure\+Random()
+\item 
+static final int \mbox{\hyperlink{classclasses_1_1contrassenya_1_1_contrasenya_a8af38b15aa6b6dbdff6dcaa7c00e8647}{ITERACIONS}} = 65536
+\item 
+static final int \mbox{\hyperlink{classclasses_1_1contrassenya_1_1_contrasenya_af25b593ba8b5fbdbdb450b0ed40b6924}{LLARGADA}} = 128
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Descripció Detallada}
+Controlador del hashing de contrasenyes. 
+
+\begin{DoxyVerb}   Ofereix funcions per a fer el hash de les contrasenyes dels usuaris.
+\end{DoxyVerb}
+ \begin{DoxyAuthor}{Autor}
+Pol Parera 
+\end{DoxyAuthor}
+
+
+\doxysubsection{Documentació del Constructor i el Destructor}
+\Hypertarget{classclasses_1_1contrassenya_1_1_contrasenya_ad190f74fc03672f9f5ac4fdf90d70de5}\index{classes.contrassenya.Contrasenya@{classes.contrassenya.Contrasenya}!Contrasenya@{Contrasenya}}
+\index{Contrasenya@{Contrasenya}!classes.contrassenya.Contrasenya@{classes.contrassenya.Contrasenya}}
+\doxysubsubsection{\texorpdfstring{Contrasenya()}{Contrasenya()}}
+{\footnotesize\ttfamily \label{classclasses_1_1contrassenya_1_1_contrasenya_ad190f74fc03672f9f5ac4fdf90d70de5} 
+classes.\+contrassenya.\+Contrasenya.\+Contrasenya (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Constructora privada per evitar instanciació externa. 
+
+
+
+\doxysubsection{Documentació de les Funcions Membre}
+\Hypertarget{classclasses_1_1contrassenya_1_1_contrasenya_accf1fbbc98bf2d4a033f287c8d50b1b6}\index{classes.contrassenya.Contrasenya@{classes.contrassenya.Contrasenya}!hash@{hash}}
+\index{hash@{hash}!classes.contrassenya.Contrasenya@{classes.contrassenya.Contrasenya}}
+\doxysubsubsection{\texorpdfstring{hash()}{hash()}}
+{\footnotesize\ttfamily \label{classclasses_1_1contrassenya_1_1_contrasenya_accf1fbbc98bf2d4a033f287c8d50b1b6} 
+static byte\mbox{[}$\,$\mbox{]} classes.\+contrassenya.\+Contrasenya.\+hash (\begin{DoxyParamCaption}\item[{String}]{contrasenya}{, }\item[{byte\mbox{[}$\,$\mbox{]}}]{sal}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Genera el hash d\textquotesingle{}una contrasenya segons una sal. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em contrasenya} & \doxylink{classclasses_1_1contrassenya_1_1_contrasenya}{Contrasenya} a convertir en un hash. \\
+\hline
+{\em sal} & Bytes extra a afegir a la contrasenya.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+La contrasenya en format hash (un array de 16 bytes). 
+\end{DoxyReturn}
+\Hypertarget{classclasses_1_1contrassenya_1_1_contrasenya_a6d72b9ccdbb3fe406ac35545d1e2c8d8}\index{classes.contrassenya.Contrasenya@{classes.contrassenya.Contrasenya}!salt@{salt}}
+\index{salt@{salt}!classes.contrassenya.Contrasenya@{classes.contrassenya.Contrasenya}}
+\doxysubsubsection{\texorpdfstring{salt()}{salt()}}
+{\footnotesize\ttfamily \label{classclasses_1_1contrassenya_1_1_contrasenya_a6d72b9ccdbb3fe406ac35545d1e2c8d8} 
+static byte\mbox{[}$\,$\mbox{]} classes.\+contrassenya.\+Contrasenya.\+salt (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Genera la sal per a l\textquotesingle{}algoritme de hashing (un array de 16 bytes aleatòris). 
+
+\begin{DoxyReturn}{Retorna}
+Retorna la salt per al hashing. 
+\end{DoxyReturn}
+
+
+\doxysubsection{Documentació de les Dades Membre}
+\Hypertarget{classclasses_1_1contrassenya_1_1_contrasenya_a8af38b15aa6b6dbdff6dcaa7c00e8647}\index{classes.contrassenya.Contrasenya@{classes.contrassenya.Contrasenya}!ITERACIONS@{ITERACIONS}}
+\index{ITERACIONS@{ITERACIONS}!classes.contrassenya.Contrasenya@{classes.contrassenya.Contrasenya}}
+\doxysubsubsection{\texorpdfstring{ITERACIONS}{ITERACIONS}}
+{\footnotesize\ttfamily \label{classclasses_1_1contrassenya_1_1_contrasenya_a8af38b15aa6b6dbdff6dcaa7c00e8647} 
+final int classes.\+contrassenya.\+Contrasenya.\+ITERACIONS = 65536\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [private]}}
+
+Nombre d\textquotesingle{}iteracions per a l\textquotesingle{}algoritme de hashing \Hypertarget{classclasses_1_1contrassenya_1_1_contrasenya_af25b593ba8b5fbdbdb450b0ed40b6924}\index{classes.contrassenya.Contrasenya@{classes.contrassenya.Contrasenya}!LLARGADA@{LLARGADA}}
+\index{LLARGADA@{LLARGADA}!classes.contrassenya.Contrasenya@{classes.contrassenya.Contrasenya}}
+\doxysubsubsection{\texorpdfstring{LLARGADA}{LLARGADA}}
+{\footnotesize\ttfamily \label{classclasses_1_1contrassenya_1_1_contrasenya_af25b593ba8b5fbdbdb450b0ed40b6924} 
+final int classes.\+contrassenya.\+Contrasenya.\+LLARGADA = 128\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [private]}}
+
+Nombre de bits del hash \Hypertarget{classclasses_1_1contrassenya_1_1_contrasenya_a1ebd01bb05d0eeb6fb122278b8b0e81d}\index{classes.contrassenya.Contrasenya@{classes.contrassenya.Contrasenya}!RANDOM@{RANDOM}}
+\index{RANDOM@{RANDOM}!classes.contrassenya.Contrasenya@{classes.contrassenya.Contrasenya}}
+\doxysubsubsection{\texorpdfstring{RANDOM}{RANDOM}}
+{\footnotesize\ttfamily \label{classclasses_1_1contrassenya_1_1_contrasenya_a1ebd01bb05d0eeb6fb122278b8b0e81d} 
+final Random classes.\+contrassenya.\+Contrasenya.\+RANDOM = new Secure\+Random()\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [private]}}
+
+Instància de la classe Secure\+Random per generar la salt 
+
+La documentació d\textquotesingle{}aquesta classe es va generar a partir del següent fitxer\+:\begin{DoxyCompactItemize}
+\item 
+C\+:/\+Users/mario/\+Documents/uni/prop/subgrup-\/prop33.\+2/\+FONTS/main/classes/contrassenya/\mbox{\hyperlink{_contrasenya_8java}{Contrasenya.\+java}}\end{DoxyCompactItemize}

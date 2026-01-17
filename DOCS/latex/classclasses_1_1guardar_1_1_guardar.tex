@@ -1,0 +1,202 @@
+\doxysection{Referència de la Classe classes.\+guardar.\+Guardar}
+\hypertarget{classclasses_1_1guardar_1_1_guardar}{}\label{classclasses_1_1guardar_1_1_guardar}\index{classes.guardar.Guardar@{classes.guardar.Guardar}}
+
+
+Transformador a Strings guardables en el format .csv (Singleton)  
+
+
+
+
+Diagrama de col·laboració per a classes.\+guardar.\+Guardar\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classclasses_1_1guardar_1_1_guardar__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Mètodes públics}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classclasses_1_1guardar_1_1_guardar_aa9d99a3568ad21bd4f161bfc5eea89bf}{exportar\+Enquesta}} (\mbox{\hyperlink{classclasses_1_1enquesta_1_1_enquesta}{Enquesta}} enquesta)
+\begin{DoxyCompactList}\small\item\em Guarda l\textquotesingle{}enquesta a les exportades. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classclasses_1_1guardar_1_1_guardar_a75b6955d3f287e79b919a2faa967a1e5}{guardar\+Enquesta}} (\mbox{\hyperlink{classclasses_1_1enquesta_1_1_enquesta}{Enquesta}} enquesta, \mbox{\hyperlink{classclasses_1_1persona_1_1_persona}{Persona}} usuari)
+\begin{DoxyCompactList}\small\item\em Guarda l\textquotesingle{}enquesta a la carpeta de l\textquotesingle{}usuari. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classclasses_1_1guardar_1_1_guardar_a0973d1a8694e12883ee7e552df6800fa}{guardar\+Respostes}} (\mbox{\hyperlink{classclasses_1_1enquesta_1_1_enquesta}{Enquesta}} enquesta)
+\begin{DoxyCompactList}\small\item\em Transforma les respostes de l\textquotesingle{}enquesta a un format llegible per la clase Importar i les guarda. \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classclasses_1_1guardar_1_1_guardar_a0aa66c5f82422814db4bead3a1a1ba84}{guardar\+Usuaris}} (Hash\+Map$<$ String, \mbox{\hyperlink{classclasses_1_1persona_1_1_persona}{Persona}} $>$ usuaris)
+\begin{DoxyCompactList}\small\item\em Transforma el Hash\+Map d\textquotesingle{}usuaris registrats a un format llegible per la clase Importar i els guarda. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Mètodes Públics Estàtics}
+\begin{DoxyCompactItemize}
+\item 
+static \mbox{\hyperlink{classclasses_1_1guardar_1_1_guardar}{Guardar}} \mbox{\hyperlink{classclasses_1_1guardar_1_1_guardar_a8484d80545fdc341c12cf789b68c38b7}{get\+Instance}} ()
+\begin{DoxyCompactList}\small\item\em Obté l\textquotesingle{}única instància de la classe. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Mètodes Privats}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classclasses_1_1guardar_1_1_guardar_a5ccbb63cb46f2653e68bf3b2138a6fcc}{Guardar}} ()
+\begin{DoxyCompactList}\small\item\em Constructora privada per evitar instanciació externa. \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classclasses_1_1guardar_1_1_guardar_afb7777b94bd1d155fdb8e7c13f3f7e5e}{enquesta\+To\+String}} (\mbox{\hyperlink{classclasses_1_1enquesta_1_1_enquesta}{Enquesta}} enquesta)
+\begin{DoxyCompactList}\small\item\em Transforma una enquesta a un String legíble per la classe Importar. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Atributs Privats}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classcontroladors_1_1_controlador_persistencia}{Controlador\+Persistencia}} \mbox{\hyperlink{classclasses_1_1guardar_1_1_guardar_abaf3cbae36941744b71d090814162df6}{controlador\+Persistencia}}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Atributs Privats Estàtics}
+\begin{DoxyCompactItemize}
+\item 
+static \mbox{\hyperlink{classclasses_1_1guardar_1_1_guardar}{Guardar}} \mbox{\hyperlink{classclasses_1_1guardar_1_1_guardar_a5c4eb3cd54e250f93653dae5df189414}{self}} = null
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Descripció Detallada}
+Transformador a Strings guardables en el format .csv (Singleton) 
+
+\begin{DoxyVerb}   Transforma enquestes, respostes i el HashMap d'usuaris a un String que el
+   Controlador de Persistencia pot guardar.
+\end{DoxyVerb}
+ \begin{DoxyAuthor}{Autor}
+Pol Parera 
+\end{DoxyAuthor}
+
+
+\doxysubsection{Documentació del Constructor i el Destructor}
+\Hypertarget{classclasses_1_1guardar_1_1_guardar_a5ccbb63cb46f2653e68bf3b2138a6fcc}\index{classes.guardar.Guardar@{classes.guardar.Guardar}!Guardar@{Guardar}}
+\index{Guardar@{Guardar}!classes.guardar.Guardar@{classes.guardar.Guardar}}
+\doxysubsubsection{\texorpdfstring{Guardar()}{Guardar()}}
+{\footnotesize\ttfamily \label{classclasses_1_1guardar_1_1_guardar_a5ccbb63cb46f2653e68bf3b2138a6fcc} 
+classes.\+guardar.\+Guardar.\+Guardar (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Constructora privada per evitar instanciació externa. 
+
+
+
+\doxysubsection{Documentació de les Funcions Membre}
+\Hypertarget{classclasses_1_1guardar_1_1_guardar_afb7777b94bd1d155fdb8e7c13f3f7e5e}\index{classes.guardar.Guardar@{classes.guardar.Guardar}!enquestaToString@{enquestaToString}}
+\index{enquestaToString@{enquestaToString}!classes.guardar.Guardar@{classes.guardar.Guardar}}
+\doxysubsubsection{\texorpdfstring{enquestaToString()}{enquestaToString()}}
+{\footnotesize\ttfamily \label{classclasses_1_1guardar_1_1_guardar_afb7777b94bd1d155fdb8e7c13f3f7e5e} 
+String classes.\+guardar.\+Guardar.\+enquesta\+To\+String (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classclasses_1_1enquesta_1_1_enquesta}{Enquesta}}}]{enquesta}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Transforma una enquesta a un String legíble per la classe Importar. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em enquesta} & Enquesta a transformar.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Un String amb l\textquotesingle{}enquesta en el nostre format .csv. 
+\end{DoxyReturn}
+\Hypertarget{classclasses_1_1guardar_1_1_guardar_aa9d99a3568ad21bd4f161bfc5eea89bf}\index{classes.guardar.Guardar@{classes.guardar.Guardar}!exportarEnquesta@{exportarEnquesta}}
+\index{exportarEnquesta@{exportarEnquesta}!classes.guardar.Guardar@{classes.guardar.Guardar}}
+\doxysubsubsection{\texorpdfstring{exportarEnquesta()}{exportarEnquesta()}}
+{\footnotesize\ttfamily \label{classclasses_1_1guardar_1_1_guardar_aa9d99a3568ad21bd4f161bfc5eea89bf} 
+void classes.\+guardar.\+Guardar.\+exportar\+Enquesta (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classclasses_1_1enquesta_1_1_enquesta}{Enquesta}}}]{enquesta}{}\end{DoxyParamCaption})}
+
+
+
+Guarda l\textquotesingle{}enquesta a les exportades. 
+
+Un cop fet tothom podrà respondre i importar l\textquotesingle{}enquesta.
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em enquesta} & Enquesta a guardar.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPostcond}{Postcondició}
+S\textquotesingle{}ha guardat l\textquotesingle{}enquesta a la carpeta \textquotesingle{}exportades\textquotesingle{}. 
+\end{DoxyPostcond}
+\Hypertarget{classclasses_1_1guardar_1_1_guardar_a8484d80545fdc341c12cf789b68c38b7}\index{classes.guardar.Guardar@{classes.guardar.Guardar}!getInstance@{getInstance}}
+\index{getInstance@{getInstance}!classes.guardar.Guardar@{classes.guardar.Guardar}}
+\doxysubsubsection{\texorpdfstring{getInstance()}{getInstance()}}
+{\footnotesize\ttfamily \label{classclasses_1_1guardar_1_1_guardar_a8484d80545fdc341c12cf789b68c38b7} 
+static \mbox{\hyperlink{classclasses_1_1guardar_1_1_guardar}{Guardar}} classes.\+guardar.\+Guardar.\+get\+Instance (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Obté l\textquotesingle{}única instància de la classe. 
+
+\begin{DoxyReturn}{Retorna}
+La instància de \doxylink{classclasses_1_1guardar_1_1_guardar}{Guardar}. 
+\end{DoxyReturn}
+\Hypertarget{classclasses_1_1guardar_1_1_guardar_a75b6955d3f287e79b919a2faa967a1e5}\index{classes.guardar.Guardar@{classes.guardar.Guardar}!guardarEnquesta@{guardarEnquesta}}
+\index{guardarEnquesta@{guardarEnquesta}!classes.guardar.Guardar@{classes.guardar.Guardar}}
+\doxysubsubsection{\texorpdfstring{guardarEnquesta()}{guardarEnquesta()}}
+{\footnotesize\ttfamily \label{classclasses_1_1guardar_1_1_guardar_a75b6955d3f287e79b919a2faa967a1e5} 
+void classes.\+guardar.\+Guardar.\+guardar\+Enquesta (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classclasses_1_1enquesta_1_1_enquesta}{Enquesta}}}]{enquesta}{, }\item[{\mbox{\hyperlink{classclasses_1_1persona_1_1_persona}{Persona}}}]{usuari}{}\end{DoxyParamCaption})}
+
+
+
+Guarda l\textquotesingle{}enquesta a la carpeta de l\textquotesingle{}usuari. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em enquesta} & Enquesta a guardar.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPostcond}{Postcondició}
+S\textquotesingle{}ha guardat l\textquotesingle{}enquesta a la carpeta personal de l\textquotesingle{}usuari. 
+\end{DoxyPostcond}
+\Hypertarget{classclasses_1_1guardar_1_1_guardar_a0973d1a8694e12883ee7e552df6800fa}\index{classes.guardar.Guardar@{classes.guardar.Guardar}!guardarRespostes@{guardarRespostes}}
+\index{guardarRespostes@{guardarRespostes}!classes.guardar.Guardar@{classes.guardar.Guardar}}
+\doxysubsubsection{\texorpdfstring{guardarRespostes()}{guardarRespostes()}}
+{\footnotesize\ttfamily \label{classclasses_1_1guardar_1_1_guardar_a0973d1a8694e12883ee7e552df6800fa} 
+void classes.\+guardar.\+Guardar.\+guardar\+Respostes (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classclasses_1_1enquesta_1_1_enquesta}{Enquesta}}}]{enquesta}{}\end{DoxyParamCaption})}
+
+
+
+Transforma les respostes de l\textquotesingle{}enquesta a un format llegible per la clase Importar i les guarda. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em enquesta} & Enquesta a guardar.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPostcond}{Postcondició}
+S\textquotesingle{}han guardat les respostes de l\textquotesingle{}enquesta a disc. 
+\end{DoxyPostcond}
+\Hypertarget{classclasses_1_1guardar_1_1_guardar_a0aa66c5f82422814db4bead3a1a1ba84}\index{classes.guardar.Guardar@{classes.guardar.Guardar}!guardarUsuaris@{guardarUsuaris}}
+\index{guardarUsuaris@{guardarUsuaris}!classes.guardar.Guardar@{classes.guardar.Guardar}}
+\doxysubsubsection{\texorpdfstring{guardarUsuaris()}{guardarUsuaris()}}
+{\footnotesize\ttfamily \label{classclasses_1_1guardar_1_1_guardar_a0aa66c5f82422814db4bead3a1a1ba84} 
+String classes.\+guardar.\+Guardar.\+guardar\+Usuaris (\begin{DoxyParamCaption}\item[{Hash\+Map$<$ String, \mbox{\hyperlink{classclasses_1_1persona_1_1_persona}{Persona}} $>$}]{usuaris}{}\end{DoxyParamCaption})}
+
+
+
+Transforma el Hash\+Map d\textquotesingle{}usuaris registrats a un format llegible per la clase Importar i els guarda. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em usuaris} & Usuaris a guardar.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPostcond}{Postcondició}
+S\textquotesingle{}han guardat els usuaris registrats a disc. 
+\end{DoxyPostcond}
+
+
+\doxysubsection{Documentació de les Dades Membre}
+\Hypertarget{classclasses_1_1guardar_1_1_guardar_abaf3cbae36941744b71d090814162df6}\index{classes.guardar.Guardar@{classes.guardar.Guardar}!controladorPersistencia@{controladorPersistencia}}
+\index{controladorPersistencia@{controladorPersistencia}!classes.guardar.Guardar@{classes.guardar.Guardar}}
+\doxysubsubsection{\texorpdfstring{controladorPersistencia}{controladorPersistencia}}
+{\footnotesize\ttfamily \label{classclasses_1_1guardar_1_1_guardar_abaf3cbae36941744b71d090814162df6} 
+\mbox{\hyperlink{classcontroladors_1_1_controlador_persistencia}{Controlador\+Persistencia}} classes.\+guardar.\+Guardar.\+controlador\+Persistencia\hspace{0.3cm}{\ttfamily [private]}}
+
+Instància de la classe del controlador de persistència \Hypertarget{classclasses_1_1guardar_1_1_guardar_a5c4eb3cd54e250f93653dae5df189414}\index{classes.guardar.Guardar@{classes.guardar.Guardar}!self@{self}}
+\index{self@{self}!classes.guardar.Guardar@{classes.guardar.Guardar}}
+\doxysubsubsection{\texorpdfstring{self}{self}}
+{\footnotesize\ttfamily \label{classclasses_1_1guardar_1_1_guardar_a5c4eb3cd54e250f93653dae5df189414} 
+\mbox{\hyperlink{classclasses_1_1guardar_1_1_guardar}{Guardar}} classes.\+guardar.\+Guardar.\+self = null\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [private]}}
+
+Instància única per al singleton 
+
+La documentació d\textquotesingle{}aquesta classe es va generar a partir del següent fitxer\+:\begin{DoxyCompactItemize}
+\item 
+C\+:/\+Users/mario/\+Documents/uni/prop/subgrup-\/prop33.\+2/\+FONTS/main/classes/guardar/\mbox{\hyperlink{_guardar_8java}{Guardar.\+java}}\end{DoxyCompactItemize}

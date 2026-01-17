@@ -1,0 +1,63 @@
+================================================================================
+DIRECTORI CLASSES
+================================================================================
+
+Aquest directori conte les classes del domini del projecte, organitzades per
+funcionalitat.
+
+SUBDIRECTORIS:
+
+  cluster/
+    Classes relacionades amb la representacio de clusters:
+    - Cluster.java: Representacio d'un cluster amb centroides i membres
+
+  contrassenya/
+    Gestio de contrasenyes:
+    - Contrassenya.java: Utilitats per xifrar i validar contrasenyes
+
+  enquesta/
+    Gestio d'enquestes:
+    - Enquesta.java: Representacio d'una enquesta amb preguntes
+
+  guardar/
+    Gestio de guardatge de dades:
+    - Guardar.java: Utilitats per guardar dades
+
+  importar/
+    Importacio de dades des de fitxers CSV:
+    - Importar.java: Logica per importar enquestes i respostes
+
+  persistencia/
+    Gestio de persistencia de dades:
+    - Persistencia.java: Lectura/escriptura de fitxers CSV
+
+  persona/
+    Gestio d'usuaris i administradors:
+    - Persona.java: Classe base abstracta
+    - Admin.java: Administradors amb permisos especials
+
+  pregunta/
+    Tipus de preguntes disponibles:
+    - Pregunta.java: Classe base abstracta
+    - PreguntaNumerica.java: Preguntes amb resposta numerica
+    - PreguntaLliure.java: Preguntes de text lliure
+    - PreguntaMultipleChoice.java: Preguntes de seleccio multiple
+    - PreguntaQualitativaOrdenada.java: Preguntes qualitatives ordenades
+    - PreguntaQualitativaNoOrdenada.java: Preguntes qualitatives no ordenades
+
+  resposta/
+    Tipus de respostes a preguntes:
+    - Resposta.java: Classe base abstracta
+    - RespostaNumerica.java
+    - RespostaLliure.java
+    - RespostaMultipleChoice.java
+    - RespostaQualitativaOrdenada.java
+    - RespostaQualitativaNoOrdenada.java
+
+  respostaUsuari/
+    Respostes completes d'usuaris a enquestes:
+    - RespostaUsuari.java: Conjunt de respostes d'un usuari a una enquesta
+
+Consulteu els index.txt de cada subdirectori per mes detalls sobre les classes.
+
+================================================================================

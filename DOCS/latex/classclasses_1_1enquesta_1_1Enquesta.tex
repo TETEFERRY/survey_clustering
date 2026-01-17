@@ -1,0 +1,415 @@
+\doxysection{Referència de la Classe classes.\+enquesta.\+Enquesta}
+\hypertarget{classclasses_1_1enquesta_1_1Enquesta}{}\label{classclasses_1_1enquesta_1_1Enquesta}\index{classes.enquesta.Enquesta@{classes.enquesta.Enquesta}}
+
+
+Representació d\textquotesingle{}una enquesta. Guarda preguntes i respostes.  
+
+
+\doxysubsubsection*{Mètodes públics}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classclasses_1_1enquesta_1_1Enquesta_a572676ee2b50044871f29bdf64df0905}{Enquesta}} (Persona \mbox{\hyperlink{classclasses_1_1enquesta_1_1Enquesta_aa35111154c93428c3a48938931bd8195}{creador}}, String \mbox{\hyperlink{classclasses_1_1enquesta_1_1Enquesta_a758dc7d7830cebc41bd8838c88b9e640}{id}})
+\begin{DoxyCompactList}\small\item\em Constructor principal d\textquotesingle{}Enquesta. Inicialitza Enquesta amb el seu propietari i el seu nom. \end{DoxyCompactList}\item 
+Persona \mbox{\hyperlink{classclasses_1_1enquesta_1_1Enquesta_a0241764e0a3e5b560455f65048812062}{get\+Creador}} ()
+\begin{DoxyCompactList}\small\item\em Obté el propietari / creador de l\textquotesingle{}enquesta. \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classclasses_1_1enquesta_1_1Enquesta_ac4bbd2b861e371b53d5ed60360ef8d6f}{get\+Id}} ()
+\begin{DoxyCompactList}\small\item\em Obté el nom de l\textquotesingle{}enquesta. \end{DoxyCompactList}\item 
+Pregunta \mbox{\hyperlink{classclasses_1_1enquesta_1_1Enquesta_a8124322b5680667e0041d18866dba0d4}{get\+Pregunta}} (int id\+\_\+p)
+\begin{DoxyCompactList}\small\item\em Obté la pregunta que s\textquotesingle{}especifica. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classclasses_1_1enquesta_1_1Enquesta_a6a9eeebbec364d009d1ace35bd77fdc8}{get\+Numero\+Preguntes}} ()
+\begin{DoxyCompactList}\small\item\em Obté el número de preguntes que té l\textquotesingle{}enquesta. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classclasses_1_1enquesta_1_1Enquesta_a3539b35ca7eb696c96f568a468d79c24}{afegir\+\_\+pregunta}} (Pregunta preg)
+\begin{DoxyCompactList}\small\item\em Afegir una pregunta a la enquesta. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classclasses_1_1enquesta_1_1Enquesta_a307222f7e19501761cb58425c29fb1ce}{modificar\+\_\+pregunta}} (int id\+\_\+p, Pregunta preg)
+\begin{DoxyCompactList}\small\item\em Modificar / substituir una pregunta de l\textquotesingle{}enquesta. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classclasses_1_1enquesta_1_1Enquesta_aff0f551bb76ec9fb61b15617721c7f89}{eliminar\+\_\+pregunta}} (int id\+\_\+p)
+\begin{DoxyCompactList}\small\item\em Eliminar una pregunta de l\textquotesingle{}enquesta. \end{DoxyCompactList}\item 
+Resposta\+Usuari \mbox{\hyperlink{classclasses_1_1enquesta_1_1Enquesta_aac666ba33a13918d3ba2849d11445c98}{get\+Resposta\+Usuari}} (Persona usuari)
+\begin{DoxyCompactList}\small\item\em Obté les respostes de la instància Persona de totes les preguntes de l\textquotesingle{}enquesta. \end{DoxyCompactList}\item 
+Hash\+Map$<$ Persona, Resposta\+Usuari $>$ \mbox{\hyperlink{classclasses_1_1enquesta_1_1Enquesta_aec1fc8319aae2572fa40bee3b7d9432d}{get\+Mapa\+Respostes}} ()
+\begin{DoxyCompactList}\small\item\em Obté totes les respostes de totes les persones que han respost l\textquotesingle{}enquesta. \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classclasses_1_1enquesta_1_1Enquesta_a6cc1567009396f28c6f5e9999e74d51f}{get\+Tipus\+Pregunta}} (int i)
+\begin{DoxyCompactList}\small\item\em Obté el tipus d\textquotesingle{}una pregunta de l\textquotesingle{}enquesta. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classclasses_1_1enquesta_1_1Enquesta_a8ec232fda336fb34ccb384a746e1b15c}{get\+Numero\+Respostes}} ()
+\begin{DoxyCompactList}\small\item\em Obté el número de respostes que té l\textquotesingle{}enquesta. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classclasses_1_1enquesta_1_1Enquesta_a014348afb8e495a5ace8bb0b7914efe9}{afegir\+\_\+resposta}} (Resposta\+Usuari resp)
+\begin{DoxyCompactList}\small\item\em Afegir una resposta a l\textquotesingle{}enquesta. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classclasses_1_1enquesta_1_1Enquesta_aafd99b068f458c97d1f43fda16def056}{modificar\+\_\+resposta}} (Resposta\+Usuari resp)
+\begin{DoxyCompactList}\small\item\em Modificar / sustituir una resposta a l\textquotesingle{}enquesta. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classclasses_1_1enquesta_1_1Enquesta_a63d789c3c61256ce26a45e864a1cce3d}{eliminar\+\_\+resposta}} (Persona usuari)
+\begin{DoxyCompactList}\small\item\em Eliminar una resposta de l\textquotesingle{}enquesta. \end{DoxyCompactList}\item 
+Array\+List$<$ Pregunta $>$ \mbox{\hyperlink{classclasses_1_1enquesta_1_1Enquesta_a1c1a8e890d74476379bf40cee17b77a3}{obtenir\+Preguntes}} ()
+\begin{DoxyCompactList}\small\item\em Obté totes les preguntes de l\textquotesingle{}enquesta. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classclasses_1_1enquesta_1_1Enquesta}{Enquesta}} \mbox{\hyperlink{classclasses_1_1enquesta_1_1Enquesta_a51fdf226d62ce26bf381611d91345f0f}{copia\+Profunda}} ()
+\begin{DoxyCompactList}\small\item\em Deep copy de l\textquotesingle{}enquesta sencera. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classclasses_1_1enquesta_1_1Enquesta_a04215e2c4ff8dd52e7c92faa126b4d53}{arreglar\+Nulls}} ()
+\begin{DoxyCompactList}\small\item\em Canvia les respostes null per els valors mitjans per fer l\textquotesingle{}anàlisi. Per a més informació, veure la funció arreglar\+Opcionals\+Nuls() a la classe Pregunta. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Atributs Privats}
+\begin{DoxyCompactItemize}
+\item 
+String \mbox{\hyperlink{classclasses_1_1enquesta_1_1Enquesta_a758dc7d7830cebc41bd8838c88b9e640}{id}}
+\item 
+Persona \mbox{\hyperlink{classclasses_1_1enquesta_1_1Enquesta_aa35111154c93428c3a48938931bd8195}{creador}}
+\item 
+Array\+List$<$ Pregunta $>$ \mbox{\hyperlink{classclasses_1_1enquesta_1_1Enquesta_ae2506ee15c5e7ecdc5fe4294e22bbf51}{v\+\_\+preg}}
+\item 
+Hash\+Map$<$ Persona, Resposta\+Usuari $>$ \mbox{\hyperlink{classclasses_1_1enquesta_1_1Enquesta_a84385485d2dff6ce7bf0e46a45c0c7a7}{m\+\_\+resp}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Descripció Detallada}
+Representació d\textquotesingle{}una enquesta. Guarda preguntes i respostes. 
+
+\begin{DoxyAuthor}{Autor}
+Adrián Rodríguez Muñoz 
+\end{DoxyAuthor}
+
+
+\doxysubsection{Documentació del Constructor i el Destructor}
+\Hypertarget{classclasses_1_1enquesta_1_1Enquesta_a572676ee2b50044871f29bdf64df0905}\label{classclasses_1_1enquesta_1_1Enquesta_a572676ee2b50044871f29bdf64df0905} 
+\index{classes.enquesta.Enquesta@{classes.enquesta.Enquesta}!Enquesta@{Enquesta}}
+\index{Enquesta@{Enquesta}!classes.enquesta.Enquesta@{classes.enquesta.Enquesta}}
+\doxysubsubsection{\texorpdfstring{Enquesta()}{Enquesta()}}
+{\footnotesize\ttfamily classes.\+enquesta.\+Enquesta.\+Enquesta (\begin{DoxyParamCaption}\item[{Persona}]{creador,  }\item[{String}]{id }\end{DoxyParamCaption})}
+
+
+
+Constructor principal d\textquotesingle{}Enquesta. Inicialitza Enquesta amb el seu propietari i el seu nom. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em creador} & propietari / creador de l\textquotesingle{}enquesta. \\
+\hline
+{\em id} & Nom de l\textquotesingle{}enquesta.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPostcond}{Postcondició}
+Enquesta inicialitzada amb propietari i nom. 
+\end{DoxyPostcond}
+
+
+\doxysubsection{Documentació de les Funcions Membre}
+\Hypertarget{classclasses_1_1enquesta_1_1Enquesta_a3539b35ca7eb696c96f568a468d79c24}\label{classclasses_1_1enquesta_1_1Enquesta_a3539b35ca7eb696c96f568a468d79c24} 
+\index{classes.enquesta.Enquesta@{classes.enquesta.Enquesta}!afegir\_pregunta@{afegir\_pregunta}}
+\index{afegir\_pregunta@{afegir\_pregunta}!classes.enquesta.Enquesta@{classes.enquesta.Enquesta}}
+\doxysubsubsection{\texorpdfstring{afegir\_pregunta()}{afegir\_pregunta()}}
+{\footnotesize\ttfamily void classes.\+enquesta.\+Enquesta.\+afegir\+\_\+pregunta (\begin{DoxyParamCaption}\item[{Pregunta}]{preg }\end{DoxyParamCaption})}
+
+
+
+Afegir una pregunta a la enquesta. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em preg} & Instància de Pregunta ja inicialitzada. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPostcond}{Postcondició}
+S\textquotesingle{}ha afegit una pregunta al final de l\textquotesingle{}enquesta. 
+\end{DoxyPostcond}
+\Hypertarget{classclasses_1_1enquesta_1_1Enquesta_a014348afb8e495a5ace8bb0b7914efe9}\label{classclasses_1_1enquesta_1_1Enquesta_a014348afb8e495a5ace8bb0b7914efe9} 
+\index{classes.enquesta.Enquesta@{classes.enquesta.Enquesta}!afegir\_resposta@{afegir\_resposta}}
+\index{afegir\_resposta@{afegir\_resposta}!classes.enquesta.Enquesta@{classes.enquesta.Enquesta}}
+\doxysubsubsection{\texorpdfstring{afegir\_resposta()}{afegir\_resposta()}}
+{\footnotesize\ttfamily void classes.\+enquesta.\+Enquesta.\+afegir\+\_\+resposta (\begin{DoxyParamCaption}\item[{Resposta\+Usuari}]{resp }\end{DoxyParamCaption})}
+
+
+
+Afegir una resposta a l\textquotesingle{}enquesta. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em resp} & Instància de Resposta\+Usuari ja inicialitzada. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+Una Persona només pot respondre una vegada a l\textquotesingle{}enquesta. En cas contrari es sobreescriurà la resposta anterior. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+S\textquotesingle{}han afegit les respostes d\textquotesingle{}una Persona a totes les preguntes de l\textquotesingle{}enquesta. 
+\end{DoxyPostcond}
+\Hypertarget{classclasses_1_1enquesta_1_1Enquesta_a04215e2c4ff8dd52e7c92faa126b4d53}\label{classclasses_1_1enquesta_1_1Enquesta_a04215e2c4ff8dd52e7c92faa126b4d53} 
+\index{classes.enquesta.Enquesta@{classes.enquesta.Enquesta}!arreglarNulls@{arreglarNulls}}
+\index{arreglarNulls@{arreglarNulls}!classes.enquesta.Enquesta@{classes.enquesta.Enquesta}}
+\doxysubsubsection{\texorpdfstring{arreglarNulls()}{arreglarNulls()}}
+{\footnotesize\ttfamily void classes.\+enquesta.\+Enquesta.\+arreglar\+Nulls (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Canvia les respostes null per els valors mitjans per fer l\textquotesingle{}anàlisi. Per a més informació, veure la funció arreglar\+Opcionals\+Nuls() a la classe Pregunta. 
+
+\begin{DoxyPostcond}{Postcondició}
+Es canvien les respostes null per el valor mitjà de les respostes no null d\textquotesingle{}una mateixa pregunta. Es fa per totes les preguntes. 
+\end{DoxyPostcond}
+\Hypertarget{classclasses_1_1enquesta_1_1Enquesta_a51fdf226d62ce26bf381611d91345f0f}\label{classclasses_1_1enquesta_1_1Enquesta_a51fdf226d62ce26bf381611d91345f0f} 
+\index{classes.enquesta.Enquesta@{classes.enquesta.Enquesta}!copiaProfunda@{copiaProfunda}}
+\index{copiaProfunda@{copiaProfunda}!classes.enquesta.Enquesta@{classes.enquesta.Enquesta}}
+\doxysubsubsection{\texorpdfstring{copiaProfunda()}{copiaProfunda()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classclasses_1_1enquesta_1_1Enquesta}{Enquesta}} classes.\+enquesta.\+Enquesta.\+copia\+Profunda (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Deep copy de l\textquotesingle{}enquesta sencera. 
+
+\begin{DoxyReturn}{Retorna}
+Nova instància d\textquotesingle{}Enquesta idèntica a la actual. 
+\end{DoxyReturn}
+\Hypertarget{classclasses_1_1enquesta_1_1Enquesta_aff0f551bb76ec9fb61b15617721c7f89}\label{classclasses_1_1enquesta_1_1Enquesta_aff0f551bb76ec9fb61b15617721c7f89} 
+\index{classes.enquesta.Enquesta@{classes.enquesta.Enquesta}!eliminar\_pregunta@{eliminar\_pregunta}}
+\index{eliminar\_pregunta@{eliminar\_pregunta}!classes.enquesta.Enquesta@{classes.enquesta.Enquesta}}
+\doxysubsubsection{\texorpdfstring{eliminar\_pregunta()}{eliminar\_pregunta()}}
+{\footnotesize\ttfamily void classes.\+enquesta.\+Enquesta.\+eliminar\+\_\+pregunta (\begin{DoxyParamCaption}\item[{int}]{id\+\_\+p }\end{DoxyParamCaption})}
+
+
+
+Eliminar una pregunta de l\textquotesingle{}enquesta. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em id\+\_\+p} & Número de la pregunta que es vol eliminar. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+id\+\_\+p ha d\textquotesingle{}estar entre 1 i el número total de preguntes que té l\textquotesingle{}enquesta. En cas contrari no s\textquotesingle{}elimina cap pregunta, l\textquotesingle{}estat de l\textquotesingle{}enquesta no es veu modificat. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+S\textquotesingle{}elimina la pregunta número id\+\_\+p de l\textquotesingle{}enquesta. 
+\end{DoxyPostcond}
+\Hypertarget{classclasses_1_1enquesta_1_1Enquesta_a63d789c3c61256ce26a45e864a1cce3d}\label{classclasses_1_1enquesta_1_1Enquesta_a63d789c3c61256ce26a45e864a1cce3d} 
+\index{classes.enquesta.Enquesta@{classes.enquesta.Enquesta}!eliminar\_resposta@{eliminar\_resposta}}
+\index{eliminar\_resposta@{eliminar\_resposta}!classes.enquesta.Enquesta@{classes.enquesta.Enquesta}}
+\doxysubsubsection{\texorpdfstring{eliminar\_resposta()}{eliminar\_resposta()}}
+{\footnotesize\ttfamily void classes.\+enquesta.\+Enquesta.\+eliminar\+\_\+resposta (\begin{DoxyParamCaption}\item[{Persona}]{usuari }\end{DoxyParamCaption})}
+
+
+
+Eliminar una resposta de l\textquotesingle{}enquesta. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em usuari} & Persona que ha respost el conjunt de respostes que es vol eliminar.\+ç \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+usuari ha d\textquotesingle{}haver respost prèviament l\textquotesingle{}enquesta (és a dir, la seva resposta ha d\textquotesingle{}haver sigut afegida prèviament). en cas contrari l\textquotesingle{}estat de l\textquotesingle{}enquesta no es veu modificat. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+S\textquotesingle{}elimina el conjunt de respostes d\textquotesingle{}un usuari de totes les preguntes de l\textquotesingle{}enquesta. 
+\end{DoxyPostcond}
+\Hypertarget{classclasses_1_1enquesta_1_1Enquesta_a0241764e0a3e5b560455f65048812062}\label{classclasses_1_1enquesta_1_1Enquesta_a0241764e0a3e5b560455f65048812062} 
+\index{classes.enquesta.Enquesta@{classes.enquesta.Enquesta}!getCreador@{getCreador}}
+\index{getCreador@{getCreador}!classes.enquesta.Enquesta@{classes.enquesta.Enquesta}}
+\doxysubsubsection{\texorpdfstring{getCreador()}{getCreador()}}
+{\footnotesize\ttfamily Persona classes.\+enquesta.\+Enquesta.\+get\+Creador (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Obté el propietari / creador de l\textquotesingle{}enquesta. 
+
+\begin{DoxyReturn}{Retorna}
+La instància de Persona propietaria / creadora. 
+\end{DoxyReturn}
+\Hypertarget{classclasses_1_1enquesta_1_1Enquesta_ac4bbd2b861e371b53d5ed60360ef8d6f}\label{classclasses_1_1enquesta_1_1Enquesta_ac4bbd2b861e371b53d5ed60360ef8d6f} 
+\index{classes.enquesta.Enquesta@{classes.enquesta.Enquesta}!getId@{getId}}
+\index{getId@{getId}!classes.enquesta.Enquesta@{classes.enquesta.Enquesta}}
+\doxysubsubsection{\texorpdfstring{getId()}{getId()}}
+{\footnotesize\ttfamily String classes.\+enquesta.\+Enquesta.\+get\+Id (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Obté el nom de l\textquotesingle{}enquesta. 
+
+\begin{DoxyReturn}{Retorna}
+Nom de l\textquotesingle{}enquesta. 
+\end{DoxyReturn}
+\Hypertarget{classclasses_1_1enquesta_1_1Enquesta_aec1fc8319aae2572fa40bee3b7d9432d}\label{classclasses_1_1enquesta_1_1Enquesta_aec1fc8319aae2572fa40bee3b7d9432d} 
+\index{classes.enquesta.Enquesta@{classes.enquesta.Enquesta}!getMapaRespostes@{getMapaRespostes}}
+\index{getMapaRespostes@{getMapaRespostes}!classes.enquesta.Enquesta@{classes.enquesta.Enquesta}}
+\doxysubsubsection{\texorpdfstring{getMapaRespostes()}{getMapaRespostes()}}
+{\footnotesize\ttfamily Hash\+Map$<$ Persona, Resposta\+Usuari $>$ classes.\+enquesta.\+Enquesta.\+get\+Mapa\+Respostes (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Obté totes les respostes de totes les persones que han respost l\textquotesingle{}enquesta. 
+
+\begin{DoxyReturn}{Retorna}
+Hash Map del conjunt de respostes de cada persona. 
+\end{DoxyReturn}
+\Hypertarget{classclasses_1_1enquesta_1_1Enquesta_a6a9eeebbec364d009d1ace35bd77fdc8}\label{classclasses_1_1enquesta_1_1Enquesta_a6a9eeebbec364d009d1ace35bd77fdc8} 
+\index{classes.enquesta.Enquesta@{classes.enquesta.Enquesta}!getNumeroPreguntes@{getNumeroPreguntes}}
+\index{getNumeroPreguntes@{getNumeroPreguntes}!classes.enquesta.Enquesta@{classes.enquesta.Enquesta}}
+\doxysubsubsection{\texorpdfstring{getNumeroPreguntes()}{getNumeroPreguntes()}}
+{\footnotesize\ttfamily int classes.\+enquesta.\+Enquesta.\+get\+Numero\+Preguntes (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Obté el número de preguntes que té l\textquotesingle{}enquesta. 
+
+\begin{DoxyReturn}{Retorna}
+Número de preguntes. 
+\end{DoxyReturn}
+\Hypertarget{classclasses_1_1enquesta_1_1Enquesta_a8ec232fda336fb34ccb384a746e1b15c}\label{classclasses_1_1enquesta_1_1Enquesta_a8ec232fda336fb34ccb384a746e1b15c} 
+\index{classes.enquesta.Enquesta@{classes.enquesta.Enquesta}!getNumeroRespostes@{getNumeroRespostes}}
+\index{getNumeroRespostes@{getNumeroRespostes}!classes.enquesta.Enquesta@{classes.enquesta.Enquesta}}
+\doxysubsubsection{\texorpdfstring{getNumeroRespostes()}{getNumeroRespostes()}}
+{\footnotesize\ttfamily int classes.\+enquesta.\+Enquesta.\+get\+Numero\+Respostes (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Obté el número de respostes que té l\textquotesingle{}enquesta. 
+
+\begin{DoxyReturn}{Retorna}
+Número de respostes de l\textquotesingle{}enquesta. 
+\end{DoxyReturn}
+\Hypertarget{classclasses_1_1enquesta_1_1Enquesta_a8124322b5680667e0041d18866dba0d4}\label{classclasses_1_1enquesta_1_1Enquesta_a8124322b5680667e0041d18866dba0d4} 
+\index{classes.enquesta.Enquesta@{classes.enquesta.Enquesta}!getPregunta@{getPregunta}}
+\index{getPregunta@{getPregunta}!classes.enquesta.Enquesta@{classes.enquesta.Enquesta}}
+\doxysubsubsection{\texorpdfstring{getPregunta()}{getPregunta()}}
+{\footnotesize\ttfamily Pregunta classes.\+enquesta.\+Enquesta.\+get\+Pregunta (\begin{DoxyParamCaption}\item[{int}]{id\+\_\+p }\end{DoxyParamCaption})}
+
+
+
+Obté la pregunta que s\textquotesingle{}especifica. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em id\+\_\+p} & Número de la pregunta que es vol obtenir. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Instància de Pregunta. 
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondició}
+id\+\_\+p ha d\textquotesingle{}estar entre 1 i el número total de preguntes que té l\textquotesingle{}enquesta. En cas contrari es retorna null. 
+\end{DoxyPrecond}
+\Hypertarget{classclasses_1_1enquesta_1_1Enquesta_aac666ba33a13918d3ba2849d11445c98}\label{classclasses_1_1enquesta_1_1Enquesta_aac666ba33a13918d3ba2849d11445c98} 
+\index{classes.enquesta.Enquesta@{classes.enquesta.Enquesta}!getRespostaUsuari@{getRespostaUsuari}}
+\index{getRespostaUsuari@{getRespostaUsuari}!classes.enquesta.Enquesta@{classes.enquesta.Enquesta}}
+\doxysubsubsection{\texorpdfstring{getRespostaUsuari()}{getRespostaUsuari()}}
+{\footnotesize\ttfamily Resposta\+Usuari classes.\+enquesta.\+Enquesta.\+get\+Resposta\+Usuari (\begin{DoxyParamCaption}\item[{Persona}]{usuari }\end{DoxyParamCaption})}
+
+
+
+Obté les respostes de la instància Persona de totes les preguntes de l\textquotesingle{}enquesta. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em usuari} & Instància de persona que ha respost l\textquotesingle{}enquesta. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Respostes d\textquotesingle{}una Persona a totes les preguntes de l\textquotesingle{}enquesta. 
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondició}
+usuari ha d\textquotesingle{}haver respost prèviament l\textquotesingle{}enquesta (és a dir, la seva resposta ha d\textquotesingle{}haver sigut afegida prèviament). En cas contrari es retorna null. 
+\end{DoxyPrecond}
+\Hypertarget{classclasses_1_1enquesta_1_1Enquesta_a6cc1567009396f28c6f5e9999e74d51f}\label{classclasses_1_1enquesta_1_1Enquesta_a6cc1567009396f28c6f5e9999e74d51f} 
+\index{classes.enquesta.Enquesta@{classes.enquesta.Enquesta}!getTipusPregunta@{getTipusPregunta}}
+\index{getTipusPregunta@{getTipusPregunta}!classes.enquesta.Enquesta@{classes.enquesta.Enquesta}}
+\doxysubsubsection{\texorpdfstring{getTipusPregunta()}{getTipusPregunta()}}
+{\footnotesize\ttfamily String classes.\+enquesta.\+Enquesta.\+get\+Tipus\+Pregunta (\begin{DoxyParamCaption}\item[{int}]{i }\end{DoxyParamCaption})}
+
+
+
+Obté el tipus d\textquotesingle{}una pregunta de l\textquotesingle{}enquesta. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em i} & Número de la pregunta de la que es vol obtenir el tipus. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Tipus de la pregunta i. 
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondició}
+i ha d\textquotesingle{}estar entre el 1 i el número total de preguntes que té l\textquotesingle{}enquesta. En cas contrari es retorna null. 
+\end{DoxyPrecond}
+\Hypertarget{classclasses_1_1enquesta_1_1Enquesta_a307222f7e19501761cb58425c29fb1ce}\label{classclasses_1_1enquesta_1_1Enquesta_a307222f7e19501761cb58425c29fb1ce} 
+\index{classes.enquesta.Enquesta@{classes.enquesta.Enquesta}!modificar\_pregunta@{modificar\_pregunta}}
+\index{modificar\_pregunta@{modificar\_pregunta}!classes.enquesta.Enquesta@{classes.enquesta.Enquesta}}
+\doxysubsubsection{\texorpdfstring{modificar\_pregunta()}{modificar\_pregunta()}}
+{\footnotesize\ttfamily void classes.\+enquesta.\+Enquesta.\+modificar\+\_\+pregunta (\begin{DoxyParamCaption}\item[{int}]{id\+\_\+p,  }\item[{Pregunta}]{preg }\end{DoxyParamCaption})}
+
+
+
+Modificar / substituir una pregunta de l\textquotesingle{}enquesta. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em id\+\_\+p} & Número de la pregunta que es vol modificar / substituir. \\
+\hline
+{\em preg} & Instància de la nova Pregunta. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+id\+\_\+p ha d\textquotesingle{}estar entre 1 i el número total de preguntes que té l\textquotesingle{}enquesta. En cas contrari no es modifica res, l\textquotesingle{}estat de l\textquotesingle{}enquesta no es veu modificat. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+La pregunta número id\+\_\+p s\textquotesingle{}ha substituit per preg a l\textquotesingle{}enquesta. 
+\end{DoxyPostcond}
+\Hypertarget{classclasses_1_1enquesta_1_1Enquesta_aafd99b068f458c97d1f43fda16def056}\label{classclasses_1_1enquesta_1_1Enquesta_aafd99b068f458c97d1f43fda16def056} 
+\index{classes.enquesta.Enquesta@{classes.enquesta.Enquesta}!modificar\_resposta@{modificar\_resposta}}
+\index{modificar\_resposta@{modificar\_resposta}!classes.enquesta.Enquesta@{classes.enquesta.Enquesta}}
+\doxysubsubsection{\texorpdfstring{modificar\_resposta()}{modificar\_resposta()}}
+{\footnotesize\ttfamily void classes.\+enquesta.\+Enquesta.\+modificar\+\_\+resposta (\begin{DoxyParamCaption}\item[{Resposta\+Usuari}]{resp }\end{DoxyParamCaption})}
+
+
+
+Modificar / sustituir una resposta a l\textquotesingle{}enquesta. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em resp} & Instància de Resposta\+Usuari ja inicialitzada. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+La persona que figura en el conjunt de respostes de la instància Resposta\+Usuari ha d\textquotesingle{}haver respost prèviament l\textquotesingle{}enquesta (és a dir, la seva resposta ha d\textquotesingle{}haver sigut afegida prèviament). En cas contrari l\textquotesingle{}estat de l\textquotesingle{}enquesta no es veu modificat. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+S\textquotesingle{}han substituit totes les respostes d\textquotesingle{}una Persona a totes les preguntes de l\textquotesingle{}enquesta. 
+\end{DoxyPostcond}
+\Hypertarget{classclasses_1_1enquesta_1_1Enquesta_a1c1a8e890d74476379bf40cee17b77a3}\label{classclasses_1_1enquesta_1_1Enquesta_a1c1a8e890d74476379bf40cee17b77a3} 
+\index{classes.enquesta.Enquesta@{classes.enquesta.Enquesta}!obtenirPreguntes@{obtenirPreguntes}}
+\index{obtenirPreguntes@{obtenirPreguntes}!classes.enquesta.Enquesta@{classes.enquesta.Enquesta}}
+\doxysubsubsection{\texorpdfstring{obtenirPreguntes()}{obtenirPreguntes()}}
+{\footnotesize\ttfamily Array\+List$<$ Pregunta $>$ classes.\+enquesta.\+Enquesta.\+obtenir\+Preguntes (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Obté totes les preguntes de l\textquotesingle{}enquesta. 
+
+\begin{DoxyReturn}{Retorna}
+Torna un vector de instàncies Pregunta que formen part de l\textquotesingle{}enquesta. 
+\end{DoxyReturn}
+
+
+\doxysubsection{Documentació de les Dades Membre}
+\Hypertarget{classclasses_1_1enquesta_1_1Enquesta_aa35111154c93428c3a48938931bd8195}\label{classclasses_1_1enquesta_1_1Enquesta_aa35111154c93428c3a48938931bd8195} 
+\index{classes.enquesta.Enquesta@{classes.enquesta.Enquesta}!creador@{creador}}
+\index{creador@{creador}!classes.enquesta.Enquesta@{classes.enquesta.Enquesta}}
+\doxysubsubsection{\texorpdfstring{creador}{creador}}
+{\footnotesize\ttfamily Persona classes.\+enquesta.\+Enquesta.\+creador\hspace{0.3cm}{\ttfamily [private]}}
+
+Persona propietària / creadora de l\textquotesingle{}enquesta \Hypertarget{classclasses_1_1enquesta_1_1Enquesta_a758dc7d7830cebc41bd8838c88b9e640}\label{classclasses_1_1enquesta_1_1Enquesta_a758dc7d7830cebc41bd8838c88b9e640} 
+\index{classes.enquesta.Enquesta@{classes.enquesta.Enquesta}!id@{id}}
+\index{id@{id}!classes.enquesta.Enquesta@{classes.enquesta.Enquesta}}
+\doxysubsubsection{\texorpdfstring{id}{id}}
+{\footnotesize\ttfamily String classes.\+enquesta.\+Enquesta.\+id\hspace{0.3cm}{\ttfamily [private]}}
+
+Nom de l\textquotesingle{}enquesta \Hypertarget{classclasses_1_1enquesta_1_1Enquesta_a84385485d2dff6ce7bf0e46a45c0c7a7}\label{classclasses_1_1enquesta_1_1Enquesta_a84385485d2dff6ce7bf0e46a45c0c7a7} 
+\index{classes.enquesta.Enquesta@{classes.enquesta.Enquesta}!m\_resp@{m\_resp}}
+\index{m\_resp@{m\_resp}!classes.enquesta.Enquesta@{classes.enquesta.Enquesta}}
+\doxysubsubsection{\texorpdfstring{m\_resp}{m\_resp}}
+{\footnotesize\ttfamily Hash\+Map$<$Persona, Resposta\+Usuari$>$ classes.\+enquesta.\+Enquesta.\+m\+\_\+resp\hspace{0.3cm}{\ttfamily [private]}}
+
+Map que relaciona les persones que han respost amb el seu conjunt de respostes \Hypertarget{classclasses_1_1enquesta_1_1Enquesta_ae2506ee15c5e7ecdc5fe4294e22bbf51}\label{classclasses_1_1enquesta_1_1Enquesta_ae2506ee15c5e7ecdc5fe4294e22bbf51} 
+\index{classes.enquesta.Enquesta@{classes.enquesta.Enquesta}!v\_preg@{v\_preg}}
+\index{v\_preg@{v\_preg}!classes.enquesta.Enquesta@{classes.enquesta.Enquesta}}
+\doxysubsubsection{\texorpdfstring{v\_preg}{v\_preg}}
+{\footnotesize\ttfamily Array\+List$<$Pregunta$>$ classes.\+enquesta.\+Enquesta.\+v\+\_\+preg\hspace{0.3cm}{\ttfamily [private]}}
+
+Vector que emmagatzema totes les preguntes que conformen l\textquotesingle{}enquesta 
+
+La documentació d\textquotesingle{}aquesta classe es va generar a partir del següent fitxer\+:\begin{DoxyCompactItemize}
+\item 
+main/classes/enquesta/\mbox{\hyperlink{Enquesta_8java}{Enquesta.\+java}}\end{DoxyCompactItemize}

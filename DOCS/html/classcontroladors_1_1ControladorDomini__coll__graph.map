@@ -1,0 +1,10 @@
+<map id="controladors.ControladorDomini" name="controladors.ControladorDomini">
+<area shape="rect" id="Node000001" title="Controlador del domini (Singleton)" alt="" coords="77,196,260,236"/>
+<area shape="rect" id="Node000002" href="$classcontroladors_1_1ControladorDomini.html" title="Controlador del domini (Singleton)" alt="" coords="239,93,421,133"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="290,143,200,198,197,194,287,138"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="436,104,448,113,440,121,422,125,421,119,438,116,443,114,433,109"/>
+<area shape="rect" id="Node000003" href="$classcontroladors_1_1ClusterAnalyzerCtrl.html" title="Controlador principal per a l&#39;anàlisi de clustering d&#39;enquestes (Singleton)." alt="" coords="5,5,239,31"/>
+<area shape="poly" id="edge5_Node000001_Node000003" title=" " alt="" coords="118,44,112,87,112,110,117,133,133,166,153,194,149,197,128,169,111,134,107,110,107,86,113,44"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="161,34,289,91,287,96,159,39"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="253,10,265,18,257,25,239,28,239,22,255,20,260,18,251,15"/>
+</map>

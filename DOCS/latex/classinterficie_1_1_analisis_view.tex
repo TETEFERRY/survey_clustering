@@ -1,0 +1,408 @@
+\doxysection{Referència de la Classe interficie.\+Analisis\+View}
+\hypertarget{classinterficie_1_1_analisis_view}{}\label{classinterficie_1_1_analisis_view}\index{interficie.AnalisisView@{interficie.AnalisisView}}
+
+
+Vista per a la gestió i execució d\textquotesingle{}anàlisis de clustering.  
+
+
+
+
+Diagrama d\textquotesingle{}Herència per a interficie.\+Analisis\+View\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=192pt]{classinterficie_1_1_analisis_view__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Diagrama de col·laboració per a interficie.\+Analisis\+View\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classinterficie_1_1_analisis_view__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Mètodes públics}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classinterficie_1_1_analisis_view_ac78651561b3d1de734c851f3970b330e}{Analisis\+View}} ()
+\begin{DoxyCompactList}\small\item\em Constructora de la vista d\textquotesingle{}anàlisi. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Mètodes Privats}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classinterficie_1_1_analisis_view_a23ab3b6517e03414215c354e2d97b2ea}{initialize\+UI}} ()
+\begin{DoxyCompactList}\small\item\em Inicialitza tots els components de la interfície. \end{DoxyCompactList}\item 
+HBox \mbox{\hyperlink{classinterficie_1_1_analisis_view_a6de6bef9a1d439704b41ecc4e38d5642}{create\+Top\+Bar}} ()
+\begin{DoxyCompactList}\small\item\em Crea la barra superior amb el nom d\textquotesingle{}usuari i menú desplegable. \end{DoxyCompactList}\item 
+VBox \mbox{\hyperlink{classinterficie_1_1_analisis_view_afbaa1174e8471db22aa1e2b30bdf79b0}{create\+Center\+Content}} ()
+\begin{DoxyCompactList}\small\item\em Crea el contingut central amb tots els controls. \end{DoxyCompactList}\item 
+VBox \mbox{\hyperlink{classinterficie_1_1_analisis_view_a3df6dd5c5923919c30980d05dfe7cbea}{create\+Algoritme\+Section}} ()
+\begin{DoxyCompactList}\small\item\em Crea la secció de selecció d\textquotesingle{}algoritme. \end{DoxyCompactList}\item 
+VBox \mbox{\hyperlink{classinterficie_1_1_analisis_view_ab099ac28671669dcdd52dc67b51f890f}{create\+KConfig\+Section}} ()
+\begin{DoxyCompactList}\small\item\em Crea la secció de configuració del nombre de clusters (K) \end{DoxyCompactList}\item 
+VBox \mbox{\hyperlink{classinterficie_1_1_analisis_view_a8d0a66ecd287c8ef2f99beb051890995}{create\+Enquestes\+Section}} ()
+\begin{DoxyCompactList}\small\item\em Crea la secció de llista d\textquotesingle{}enquestes (placeholder) \end{DoxyCompactList}\item 
+HBox \mbox{\hyperlink{classinterficie_1_1_analisis_view_a07a7890bba298b8e38675f8f2366e129}{create\+Navigation\+Bar}} ()
+\begin{DoxyCompactList}\small\item\em Crea la barra de navegació inferior. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_analisis_view_ac15fe16e9e8e3f19a24e84369aba15ce}{handle\+Executar}} ()
+\begin{DoxyCompactList}\small\item\em Gestiona l\textquotesingle{}event del botó Executar. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_analisis_view_aba986fe5acd67dd79ab7018c0f5dd477}{reset\+Loading\+State}} ()
+\begin{DoxyCompactList}\small\item\em Reseteja l\textquotesingle{}estat de càrrega. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_analisis_view_af284e57016cb97b8acc4c03a881dc7bf}{show\+Alert}} (String title, String message)
+\begin{DoxyCompactList}\small\item\em Mostra un diàleg d\textquotesingle{}alerta. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_analisis_view_aa2f45c257204c9af207ef9c037d6c5dc}{handle\+Logout}} ()
+\begin{DoxyCompactList}\small\item\em Gestiona el logout de l\textquotesingle{}usuari. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_analisis_view_ae61b9396497466538ac81ad6287bb666}{navigate\+To\+Login}} ()
+\begin{DoxyCompactList}\small\item\em Navega a la vista de login. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_analisis_view_a01f8bf9fd96bdfad7b0d598cd170c164}{navigate\+To\+Enquesta\+View}} ()
+\begin{DoxyCompactList}\small\item\em Navega a la vista d\textquotesingle{}enquestes (\doxylink{classinterficie_1_1_main_page}{Main\+Page}) \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_analisis_view_a3adf6217ce55eeb038a8625b5faf2627}{navigate\+To\+Gestio\+Respostes\+View}} ()
+\begin{DoxyCompactList}\small\item\em Navega a la vista de gestió de respostes. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_analisis_view_ae36da38cacdf1dd841774802cbacef18}{show\+Clustering\+Results}} (List$<$ \mbox{\hyperlink{classclasses_1_1cluster_1_1_cluster}{Cluster}} $>$ clusters)
+\begin{DoxyCompactList}\small\item\em Mostra els resultats del clustering a la interfície. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_analisis_view_af61fcbaed1f4271115788e0fb0103663}{navigate\+To\+Gestionar\+Usuaris}} ()
+\begin{DoxyCompactList}\small\item\em Navega a la vista de gestió d\textquotesingle{}usuaris (només Admin) \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Atributs Privats}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classinterficie_1_1_session_manager}{Session\+Manager}} \mbox{\hyperlink{classinterficie_1_1_analisis_view_aab39ae7a82f4863a2be7408ab8939a2c}{session\+Manager}}
+\item 
+Toggle\+Group \mbox{\hyperlink{classinterficie_1_1_analisis_view_abd821f366d60c454012a9ba881457c9c}{algoritme\+Group}}
+\item 
+Radio\+Button \mbox{\hyperlink{classinterficie_1_1_analisis_view_a5b4933377a7d1dad24dd8c8fab04e9e8}{rb\+KMeans}}
+\item 
+Radio\+Button \mbox{\hyperlink{classinterficie_1_1_analisis_view_a27d6821ef507480dac0c16432b60cf31}{rb\+KMeans\+Plus\+Plus}}
+\item 
+Toggle\+Group \mbox{\hyperlink{classinterficie_1_1_analisis_view_af46664757bf45bd4ddf464664f360327}{k\+Config\+Group}}
+\item 
+Radio\+Button \mbox{\hyperlink{classinterficie_1_1_analisis_view_a67251071e0cf169149f5b8518652ac02}{rb\+Manual}}
+\item 
+Radio\+Button \mbox{\hyperlink{classinterficie_1_1_analisis_view_a442727317bec876602a647f59c4786ce}{rb\+Elbow\+Method}}
+\item 
+Text\+Field \mbox{\hyperlink{classinterficie_1_1_analisis_view_a57a6564644dd729d1da6ca7e2293d0f8}{tf\+KValue}}
+\item 
+VBox \mbox{\hyperlink{classinterficie_1_1_analisis_view_ad53e4c55f30be5a5f5d5d98fbe9976f4}{enquestes\+Container}}
+\item 
+Toggle\+Group \mbox{\hyperlink{classinterficie_1_1_analisis_view_a22bce4dadb1cfa8014b8ad07f022111c}{enquestes\+Group}}
+\item 
+String \mbox{\hyperlink{classinterficie_1_1_analisis_view_a229b47d92acb76802e3d22bee19eec87}{selected\+Survey\+Title}}
+\item 
+VBox \mbox{\hyperlink{classinterficie_1_1_analisis_view_a1ba34a403fdd0549b06b631769419751}{results\+Container}}
+\item 
+VBox \mbox{\hyperlink{classinterficie_1_1_analisis_view_a6784c611feb995e800d0a4bb16ea6815}{loading\+Box}}
+\item 
+Progress\+Indicator \mbox{\hyperlink{classinterficie_1_1_analisis_view_a57d52dbe5a0ac59a4934cbf2be88c389}{loading\+Indicator}}
+\item 
+Label \mbox{\hyperlink{classinterficie_1_1_analisis_view_a346e65e2ad02083e7fa21772e1d0f0a9}{loading\+Label}}
+\item 
+VBox \mbox{\hyperlink{classinterficie_1_1_analisis_view_aeb09c88adfcd348a26eedee1127f3de3}{center\+Content}}
+\item 
+Button \mbox{\hyperlink{classinterficie_1_1_analisis_view_a30cebe08b3e88807afd1c6c341d5ec24}{btn\+Executar}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Descripció Detallada}
+Vista per a la gestió i execució d\textquotesingle{}anàlisis de clustering. 
+
+\begin{DoxyVerb}   Permet seleccionar l'algoritme (K-means o K-means++),
+   configurar el nombre de clusters (K) manualment o amb el mètode del
+   colze,
+   i seleccionar enquestes per analitzar.
+\end{DoxyVerb}
+ \begin{DoxyAuthor}{Autor}
+FerranC 
+\end{DoxyAuthor}
+
+
+\doxysubsection{Documentació del Constructor i el Destructor}
+\Hypertarget{classinterficie_1_1_analisis_view_ac78651561b3d1de734c851f3970b330e}\index{interficie.AnalisisView@{interficie.AnalisisView}!AnalisisView@{AnalisisView}}
+\index{AnalisisView@{AnalisisView}!interficie.AnalisisView@{interficie.AnalisisView}}
+\doxysubsubsection{\texorpdfstring{AnalisisView()}{AnalisisView()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_analisis_view_ac78651561b3d1de734c851f3970b330e} 
+interficie.\+Analisis\+View.\+Analisis\+View (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Constructora de la vista d\textquotesingle{}anàlisi. 
+
+
+
+\doxysubsection{Documentació de les Funcions Membre}
+\Hypertarget{classinterficie_1_1_analisis_view_a3df6dd5c5923919c30980d05dfe7cbea}\index{interficie.AnalisisView@{interficie.AnalisisView}!createAlgoritmeSection@{createAlgoritmeSection}}
+\index{createAlgoritmeSection@{createAlgoritmeSection}!interficie.AnalisisView@{interficie.AnalisisView}}
+\doxysubsubsection{\texorpdfstring{createAlgoritmeSection()}{createAlgoritmeSection()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_analisis_view_a3df6dd5c5923919c30980d05dfe7cbea} 
+VBox interficie.\+Analisis\+View.\+create\+Algoritme\+Section (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Crea la secció de selecció d\textquotesingle{}algoritme. 
+
+\Hypertarget{classinterficie_1_1_analisis_view_afbaa1174e8471db22aa1e2b30bdf79b0}\index{interficie.AnalisisView@{interficie.AnalisisView}!createCenterContent@{createCenterContent}}
+\index{createCenterContent@{createCenterContent}!interficie.AnalisisView@{interficie.AnalisisView}}
+\doxysubsubsection{\texorpdfstring{createCenterContent()}{createCenterContent()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_analisis_view_afbaa1174e8471db22aa1e2b30bdf79b0} 
+VBox interficie.\+Analisis\+View.\+create\+Center\+Content (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Crea el contingut central amb tots els controls. 
+
+\Hypertarget{classinterficie_1_1_analisis_view_a8d0a66ecd287c8ef2f99beb051890995}\index{interficie.AnalisisView@{interficie.AnalisisView}!createEnquestesSection@{createEnquestesSection}}
+\index{createEnquestesSection@{createEnquestesSection}!interficie.AnalisisView@{interficie.AnalisisView}}
+\doxysubsubsection{\texorpdfstring{createEnquestesSection()}{createEnquestesSection()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_analisis_view_a8d0a66ecd287c8ef2f99beb051890995} 
+VBox interficie.\+Analisis\+View.\+create\+Enquestes\+Section (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Crea la secció de llista d\textquotesingle{}enquestes (placeholder) 
+
+\Hypertarget{classinterficie_1_1_analisis_view_ab099ac28671669dcdd52dc67b51f890f}\index{interficie.AnalisisView@{interficie.AnalisisView}!createKConfigSection@{createKConfigSection}}
+\index{createKConfigSection@{createKConfigSection}!interficie.AnalisisView@{interficie.AnalisisView}}
+\doxysubsubsection{\texorpdfstring{createKConfigSection()}{createKConfigSection()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_analisis_view_ab099ac28671669dcdd52dc67b51f890f} 
+VBox interficie.\+Analisis\+View.\+create\+KConfig\+Section (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Crea la secció de configuració del nombre de clusters (K) 
+
+\Hypertarget{classinterficie_1_1_analisis_view_a07a7890bba298b8e38675f8f2366e129}\index{interficie.AnalisisView@{interficie.AnalisisView}!createNavigationBar@{createNavigationBar}}
+\index{createNavigationBar@{createNavigationBar}!interficie.AnalisisView@{interficie.AnalisisView}}
+\doxysubsubsection{\texorpdfstring{createNavigationBar()}{createNavigationBar()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_analisis_view_a07a7890bba298b8e38675f8f2366e129} 
+HBox interficie.\+Analisis\+View.\+create\+Navigation\+Bar (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Crea la barra de navegació inferior. 
+
+\Hypertarget{classinterficie_1_1_analisis_view_a6de6bef9a1d439704b41ecc4e38d5642}\index{interficie.AnalisisView@{interficie.AnalisisView}!createTopBar@{createTopBar}}
+\index{createTopBar@{createTopBar}!interficie.AnalisisView@{interficie.AnalisisView}}
+\doxysubsubsection{\texorpdfstring{createTopBar()}{createTopBar()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_analisis_view_a6de6bef9a1d439704b41ecc4e38d5642} 
+HBox interficie.\+Analisis\+View.\+create\+Top\+Bar (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Crea la barra superior amb el nom d\textquotesingle{}usuari i menú desplegable. 
+
+\Hypertarget{classinterficie_1_1_analisis_view_ac15fe16e9e8e3f19a24e84369aba15ce}\index{interficie.AnalisisView@{interficie.AnalisisView}!handleExecutar@{handleExecutar}}
+\index{handleExecutar@{handleExecutar}!interficie.AnalisisView@{interficie.AnalisisView}}
+\doxysubsubsection{\texorpdfstring{handleExecutar()}{handleExecutar()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_analisis_view_ac15fe16e9e8e3f19a24e84369aba15ce} 
+void interficie.\+Analisis\+View.\+handle\+Executar (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Gestiona l\textquotesingle{}event del botó Executar. 
+
+\Hypertarget{classinterficie_1_1_analisis_view_aa2f45c257204c9af207ef9c037d6c5dc}\index{interficie.AnalisisView@{interficie.AnalisisView}!handleLogout@{handleLogout}}
+\index{handleLogout@{handleLogout}!interficie.AnalisisView@{interficie.AnalisisView}}
+\doxysubsubsection{\texorpdfstring{handleLogout()}{handleLogout()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_analisis_view_aa2f45c257204c9af207ef9c037d6c5dc} 
+void interficie.\+Analisis\+View.\+handle\+Logout (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Gestiona el logout de l\textquotesingle{}usuari. 
+
+\Hypertarget{classinterficie_1_1_analisis_view_a23ab3b6517e03414215c354e2d97b2ea}\index{interficie.AnalisisView@{interficie.AnalisisView}!initializeUI@{initializeUI}}
+\index{initializeUI@{initializeUI}!interficie.AnalisisView@{interficie.AnalisisView}}
+\doxysubsubsection{\texorpdfstring{initializeUI()}{initializeUI()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_analisis_view_a23ab3b6517e03414215c354e2d97b2ea} 
+void interficie.\+Analisis\+View.\+initialize\+UI (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Inicialitza tots els components de la interfície. 
+
+\Hypertarget{classinterficie_1_1_analisis_view_a01f8bf9fd96bdfad7b0d598cd170c164}\index{interficie.AnalisisView@{interficie.AnalisisView}!navigateToEnquestaView@{navigateToEnquestaView}}
+\index{navigateToEnquestaView@{navigateToEnquestaView}!interficie.AnalisisView@{interficie.AnalisisView}}
+\doxysubsubsection{\texorpdfstring{navigateToEnquestaView()}{navigateToEnquestaView()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_analisis_view_a01f8bf9fd96bdfad7b0d598cd170c164} 
+void interficie.\+Analisis\+View.\+navigate\+To\+Enquesta\+View (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Navega a la vista d\textquotesingle{}enquestes (\doxylink{classinterficie_1_1_main_page}{Main\+Page}) 
+
+\Hypertarget{classinterficie_1_1_analisis_view_af61fcbaed1f4271115788e0fb0103663}\index{interficie.AnalisisView@{interficie.AnalisisView}!navigateToGestionarUsuaris@{navigateToGestionarUsuaris}}
+\index{navigateToGestionarUsuaris@{navigateToGestionarUsuaris}!interficie.AnalisisView@{interficie.AnalisisView}}
+\doxysubsubsection{\texorpdfstring{navigateToGestionarUsuaris()}{navigateToGestionarUsuaris()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_analisis_view_af61fcbaed1f4271115788e0fb0103663} 
+void interficie.\+Analisis\+View.\+navigate\+To\+Gestionar\+Usuaris (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Navega a la vista de gestió d\textquotesingle{}usuaris (només Admin) 
+
+\Hypertarget{classinterficie_1_1_analisis_view_a3adf6217ce55eeb038a8625b5faf2627}\index{interficie.AnalisisView@{interficie.AnalisisView}!navigateToGestioRespostesView@{navigateToGestioRespostesView}}
+\index{navigateToGestioRespostesView@{navigateToGestioRespostesView}!interficie.AnalisisView@{interficie.AnalisisView}}
+\doxysubsubsection{\texorpdfstring{navigateToGestioRespostesView()}{navigateToGestioRespostesView()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_analisis_view_a3adf6217ce55eeb038a8625b5faf2627} 
+void interficie.\+Analisis\+View.\+navigate\+To\+Gestio\+Respostes\+View (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Navega a la vista de gestió de respostes. 
+
+\Hypertarget{classinterficie_1_1_analisis_view_ae61b9396497466538ac81ad6287bb666}\index{interficie.AnalisisView@{interficie.AnalisisView}!navigateToLogin@{navigateToLogin}}
+\index{navigateToLogin@{navigateToLogin}!interficie.AnalisisView@{interficie.AnalisisView}}
+\doxysubsubsection{\texorpdfstring{navigateToLogin()}{navigateToLogin()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_analisis_view_ae61b9396497466538ac81ad6287bb666} 
+void interficie.\+Analisis\+View.\+navigate\+To\+Login (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Navega a la vista de login. 
+
+\Hypertarget{classinterficie_1_1_analisis_view_aba986fe5acd67dd79ab7018c0f5dd477}\index{interficie.AnalisisView@{interficie.AnalisisView}!resetLoadingState@{resetLoadingState}}
+\index{resetLoadingState@{resetLoadingState}!interficie.AnalisisView@{interficie.AnalisisView}}
+\doxysubsubsection{\texorpdfstring{resetLoadingState()}{resetLoadingState()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_analisis_view_aba986fe5acd67dd79ab7018c0f5dd477} 
+void interficie.\+Analisis\+View.\+reset\+Loading\+State (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Reseteja l\textquotesingle{}estat de càrrega. 
+
+\Hypertarget{classinterficie_1_1_analisis_view_af284e57016cb97b8acc4c03a881dc7bf}\index{interficie.AnalisisView@{interficie.AnalisisView}!showAlert@{showAlert}}
+\index{showAlert@{showAlert}!interficie.AnalisisView@{interficie.AnalisisView}}
+\doxysubsubsection{\texorpdfstring{showAlert()}{showAlert()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_analisis_view_af284e57016cb97b8acc4c03a881dc7bf} 
+void interficie.\+Analisis\+View.\+show\+Alert (\begin{DoxyParamCaption}\item[{String}]{title}{, }\item[{String}]{message}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Mostra un diàleg d\textquotesingle{}alerta. 
+
+\Hypertarget{classinterficie_1_1_analisis_view_ae36da38cacdf1dd841774802cbacef18}\index{interficie.AnalisisView@{interficie.AnalisisView}!showClusteringResults@{showClusteringResults}}
+\index{showClusteringResults@{showClusteringResults}!interficie.AnalisisView@{interficie.AnalisisView}}
+\doxysubsubsection{\texorpdfstring{showClusteringResults()}{showClusteringResults()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_analisis_view_ae36da38cacdf1dd841774802cbacef18} 
+void interficie.\+Analisis\+View.\+show\+Clustering\+Results (\begin{DoxyParamCaption}\item[{List$<$ \mbox{\hyperlink{classclasses_1_1cluster_1_1_cluster}{Cluster}} $>$}]{clusters}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Mostra els resultats del clustering a la interfície. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em clusters} & Llista de clusters a mostrar \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Documentació de les Dades Membre}
+\Hypertarget{classinterficie_1_1_analisis_view_abd821f366d60c454012a9ba881457c9c}\index{interficie.AnalisisView@{interficie.AnalisisView}!algoritmeGroup@{algoritmeGroup}}
+\index{algoritmeGroup@{algoritmeGroup}!interficie.AnalisisView@{interficie.AnalisisView}}
+\doxysubsubsection{\texorpdfstring{algoritmeGroup}{algoritmeGroup}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_analisis_view_abd821f366d60c454012a9ba881457c9c} 
+Toggle\+Group interficie.\+Analisis\+View.\+algoritme\+Group\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classinterficie_1_1_analisis_view_a30cebe08b3e88807afd1c6c341d5ec24}\index{interficie.AnalisisView@{interficie.AnalisisView}!btnExecutar@{btnExecutar}}
+\index{btnExecutar@{btnExecutar}!interficie.AnalisisView@{interficie.AnalisisView}}
+\doxysubsubsection{\texorpdfstring{btnExecutar}{btnExecutar}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_analisis_view_a30cebe08b3e88807afd1c6c341d5ec24} 
+Button interficie.\+Analisis\+View.\+btn\+Executar\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classinterficie_1_1_analisis_view_aeb09c88adfcd348a26eedee1127f3de3}\index{interficie.AnalisisView@{interficie.AnalisisView}!centerContent@{centerContent}}
+\index{centerContent@{centerContent}!interficie.AnalisisView@{interficie.AnalisisView}}
+\doxysubsubsection{\texorpdfstring{centerContent}{centerContent}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_analisis_view_aeb09c88adfcd348a26eedee1127f3de3} 
+VBox interficie.\+Analisis\+View.\+center\+Content\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classinterficie_1_1_analisis_view_ad53e4c55f30be5a5f5d5d98fbe9976f4}\index{interficie.AnalisisView@{interficie.AnalisisView}!enquestesContainer@{enquestesContainer}}
+\index{enquestesContainer@{enquestesContainer}!interficie.AnalisisView@{interficie.AnalisisView}}
+\doxysubsubsection{\texorpdfstring{enquestesContainer}{enquestesContainer}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_analisis_view_ad53e4c55f30be5a5f5d5d98fbe9976f4} 
+VBox interficie.\+Analisis\+View.\+enquestes\+Container\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classinterficie_1_1_analisis_view_a22bce4dadb1cfa8014b8ad07f022111c}\index{interficie.AnalisisView@{interficie.AnalisisView}!enquestesGroup@{enquestesGroup}}
+\index{enquestesGroup@{enquestesGroup}!interficie.AnalisisView@{interficie.AnalisisView}}
+\doxysubsubsection{\texorpdfstring{enquestesGroup}{enquestesGroup}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_analisis_view_a22bce4dadb1cfa8014b8ad07f022111c} 
+Toggle\+Group interficie.\+Analisis\+View.\+enquestes\+Group\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classinterficie_1_1_analisis_view_af46664757bf45bd4ddf464664f360327}\index{interficie.AnalisisView@{interficie.AnalisisView}!kConfigGroup@{kConfigGroup}}
+\index{kConfigGroup@{kConfigGroup}!interficie.AnalisisView@{interficie.AnalisisView}}
+\doxysubsubsection{\texorpdfstring{kConfigGroup}{kConfigGroup}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_analisis_view_af46664757bf45bd4ddf464664f360327} 
+Toggle\+Group interficie.\+Analisis\+View.\+k\+Config\+Group\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classinterficie_1_1_analisis_view_a6784c611feb995e800d0a4bb16ea6815}\index{interficie.AnalisisView@{interficie.AnalisisView}!loadingBox@{loadingBox}}
+\index{loadingBox@{loadingBox}!interficie.AnalisisView@{interficie.AnalisisView}}
+\doxysubsubsection{\texorpdfstring{loadingBox}{loadingBox}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_analisis_view_a6784c611feb995e800d0a4bb16ea6815} 
+VBox interficie.\+Analisis\+View.\+loading\+Box\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classinterficie_1_1_analisis_view_a57d52dbe5a0ac59a4934cbf2be88c389}\index{interficie.AnalisisView@{interficie.AnalisisView}!loadingIndicator@{loadingIndicator}}
+\index{loadingIndicator@{loadingIndicator}!interficie.AnalisisView@{interficie.AnalisisView}}
+\doxysubsubsection{\texorpdfstring{loadingIndicator}{loadingIndicator}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_analisis_view_a57d52dbe5a0ac59a4934cbf2be88c389} 
+Progress\+Indicator interficie.\+Analisis\+View.\+loading\+Indicator\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classinterficie_1_1_analisis_view_a346e65e2ad02083e7fa21772e1d0f0a9}\index{interficie.AnalisisView@{interficie.AnalisisView}!loadingLabel@{loadingLabel}}
+\index{loadingLabel@{loadingLabel}!interficie.AnalisisView@{interficie.AnalisisView}}
+\doxysubsubsection{\texorpdfstring{loadingLabel}{loadingLabel}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_analisis_view_a346e65e2ad02083e7fa21772e1d0f0a9} 
+Label interficie.\+Analisis\+View.\+loading\+Label\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classinterficie_1_1_analisis_view_a442727317bec876602a647f59c4786ce}\index{interficie.AnalisisView@{interficie.AnalisisView}!rbElbowMethod@{rbElbowMethod}}
+\index{rbElbowMethod@{rbElbowMethod}!interficie.AnalisisView@{interficie.AnalisisView}}
+\doxysubsubsection{\texorpdfstring{rbElbowMethod}{rbElbowMethod}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_analisis_view_a442727317bec876602a647f59c4786ce} 
+Radio\+Button interficie.\+Analisis\+View.\+rb\+Elbow\+Method\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classinterficie_1_1_analisis_view_a5b4933377a7d1dad24dd8c8fab04e9e8}\index{interficie.AnalisisView@{interficie.AnalisisView}!rbKMeans@{rbKMeans}}
+\index{rbKMeans@{rbKMeans}!interficie.AnalisisView@{interficie.AnalisisView}}
+\doxysubsubsection{\texorpdfstring{rbKMeans}{rbKMeans}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_analisis_view_a5b4933377a7d1dad24dd8c8fab04e9e8} 
+Radio\+Button interficie.\+Analisis\+View.\+rb\+KMeans\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classinterficie_1_1_analisis_view_a27d6821ef507480dac0c16432b60cf31}\index{interficie.AnalisisView@{interficie.AnalisisView}!rbKMeansPlusPlus@{rbKMeansPlusPlus}}
+\index{rbKMeansPlusPlus@{rbKMeansPlusPlus}!interficie.AnalisisView@{interficie.AnalisisView}}
+\doxysubsubsection{\texorpdfstring{rbKMeansPlusPlus}{rbKMeansPlusPlus}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_analisis_view_a27d6821ef507480dac0c16432b60cf31} 
+Radio\+Button interficie.\+Analisis\+View.\+rb\+KMeans\+Plus\+Plus\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classinterficie_1_1_analisis_view_a67251071e0cf169149f5b8518652ac02}\index{interficie.AnalisisView@{interficie.AnalisisView}!rbManual@{rbManual}}
+\index{rbManual@{rbManual}!interficie.AnalisisView@{interficie.AnalisisView}}
+\doxysubsubsection{\texorpdfstring{rbManual}{rbManual}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_analisis_view_a67251071e0cf169149f5b8518652ac02} 
+Radio\+Button interficie.\+Analisis\+View.\+rb\+Manual\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classinterficie_1_1_analisis_view_a1ba34a403fdd0549b06b631769419751}\index{interficie.AnalisisView@{interficie.AnalisisView}!resultsContainer@{resultsContainer}}
+\index{resultsContainer@{resultsContainer}!interficie.AnalisisView@{interficie.AnalisisView}}
+\doxysubsubsection{\texorpdfstring{resultsContainer}{resultsContainer}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_analisis_view_a1ba34a403fdd0549b06b631769419751} 
+VBox interficie.\+Analisis\+View.\+results\+Container\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classinterficie_1_1_analisis_view_a229b47d92acb76802e3d22bee19eec87}\index{interficie.AnalisisView@{interficie.AnalisisView}!selectedSurveyTitle@{selectedSurveyTitle}}
+\index{selectedSurveyTitle@{selectedSurveyTitle}!interficie.AnalisisView@{interficie.AnalisisView}}
+\doxysubsubsection{\texorpdfstring{selectedSurveyTitle}{selectedSurveyTitle}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_analisis_view_a229b47d92acb76802e3d22bee19eec87} 
+String interficie.\+Analisis\+View.\+selected\+Survey\+Title\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classinterficie_1_1_analisis_view_aab39ae7a82f4863a2be7408ab8939a2c}\index{interficie.AnalisisView@{interficie.AnalisisView}!sessionManager@{sessionManager}}
+\index{sessionManager@{sessionManager}!interficie.AnalisisView@{interficie.AnalisisView}}
+\doxysubsubsection{\texorpdfstring{sessionManager}{sessionManager}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_analisis_view_aab39ae7a82f4863a2be7408ab8939a2c} 
+\mbox{\hyperlink{classinterficie_1_1_session_manager}{Session\+Manager}} interficie.\+Analisis\+View.\+session\+Manager\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classinterficie_1_1_analisis_view_a57a6564644dd729d1da6ca7e2293d0f8}\index{interficie.AnalisisView@{interficie.AnalisisView}!tfKValue@{tfKValue}}
+\index{tfKValue@{tfKValue}!interficie.AnalisisView@{interficie.AnalisisView}}
+\doxysubsubsection{\texorpdfstring{tfKValue}{tfKValue}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_analisis_view_a57a6564644dd729d1da6ca7e2293d0f8} 
+Text\+Field interficie.\+Analisis\+View.\+tf\+KValue\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+La documentació d\textquotesingle{}aquesta classe es va generar a partir del següent fitxer\+:\begin{DoxyCompactItemize}
+\item 
+C\+:/\+Users/mario/\+Documents/uni/prop/subgrup-\/prop33.\+2/\+FONTS/main/interficie/\mbox{\hyperlink{_analisis_view_8java}{Analisis\+View.\+java}}\end{DoxyCompactItemize}

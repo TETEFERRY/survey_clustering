@@ -1,0 +1,339 @@
+\doxysection{Referència de la Classe interficie.\+Respondre\+View}
+\hypertarget{classinterficie_1_1_respondre_view}{}\label{classinterficie_1_1_respondre_view}\index{interficie.RespondreView@{interficie.RespondreView}}
+
+
+Vista per respondre enquestes. Permet a l\textquotesingle{}usuari respondre una enquesta. Es mostren totes les preguntes que té l\textquotesingle{}enquesta i segons el tipus d\textquotesingle{}aquesta l\textquotesingle{}usuari pot respondre d\textquotesingle{}una manera o una altra.  
+
+
+
+
+Diagrama d\textquotesingle{}Herència per a interficie.\+Respondre\+View\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=205pt]{classinterficie_1_1_respondre_view__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Diagrama de col·laboració per a interficie.\+Respondre\+View\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classinterficie_1_1_respondre_view__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Mètodes públics}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classinterficie_1_1_respondre_view_ad6c9cdec286e9e1627391a2adf4bb1d0}{Respondre\+View}} (String enq)
+\begin{DoxyCompactList}\small\item\em Constructor principal de la vista \doxylink{classinterficie_1_1_respondre_view}{Respondre\+View}. Inicialitza tota la vista, els seus paràmetres i crida a totes les funcions per generar la UI. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Mètodes Privats}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classinterficie_1_1_respondre_view_ad4054f5109d1d0a54edb3ec9f8ef8eb6}{initialize\+UI}} ()
+\begin{DoxyCompactList}\small\item\em Genera les diferents seccions de la interfície. Afegeix una petita instrucció per anunciar a l\textquotesingle{}usuari que ja pot respondre. \end{DoxyCompactList}\item 
+Stack\+Pane \mbox{\hyperlink{classinterficie_1_1_respondre_view_a6bc01b434df330a4004c64b57fbceb8a}{create\+Top\+Bar}} ()
+\begin{DoxyCompactList}\small\item\em Genera la part superior de la interfície. Afegeix l\textquotesingle{}usuari que ha fet login i la lògica necessària per fer logout. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_respondre_view_aac410a2e1318d107c79a9342f34ccdee}{handle\+Logout}} ()
+\begin{DoxyCompactList}\small\item\em Gestiona el log out de l\textquotesingle{}usuari actual. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_respondre_view_af2396d6ffd23ae1533d21647a58c7e91}{navigate\+To\+Login}} ()
+\begin{DoxyCompactList}\small\item\em Canvia a la vista \doxylink{classinterficie_1_1_login_view}{Login\+View} Es crida quan l\textquotesingle{}usuari actual fa logout. \end{DoxyCompactList}\item 
+VBox \mbox{\hyperlink{classinterficie_1_1_respondre_view_acc791386d7c87bd919bf69557ee11296}{create\+Center\+Content}} ()
+\begin{DoxyCompactList}\small\item\em Genera el contingut del centre de la pantalla. Conté la lògica necessària perquè l\textquotesingle{}usuari pugui respondre còmodament l\textquotesingle{}enquesta. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_respondre_view_ab0efa38d266a4c6316cc23aeadc86691}{afegir\+\_\+pregunta\+\_\+lliure}} (VBox container)
+\begin{DoxyCompactList}\small\item\em Funció que s\textquotesingle{}utuilitza per afegir una pregunta amb resposta lliure. Per cada pregunta lliure que conté l\textquotesingle{}enquesta es crida a aquesta funció, que l\textquotesingle{}afegeix al contingut central i prepara els camps perquè l\textquotesingle{}usuari la pugui respondre, afegint-\/los als atributs per més tard guardar la resposta. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_respondre_view_a784e685c0913e51da1069f5f925f54ae}{afegir\+\_\+pregunta\+\_\+numerica}} (VBox container)
+\begin{DoxyCompactList}\small\item\em Funció que s\textquotesingle{}utuilitza per afegir una pregunta amb resposta numèrica. Per cada pregunta numèrica que conté l\textquotesingle{}enquesta es crida a aquesta funció, que l\textquotesingle{}afegeix al contingut central i prepara els camps perquè l\textquotesingle{}usuari la pugui respondre, afegint-\/los als atributs per més tard guardar la resposta. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_respondre_view_a54e19227c0c71e145df8cfdac6489344}{afegir\+\_\+pregunta\+\_\+una\+\_\+opcio}} (VBox container, Array\+List$<$ String $>$ opcions, Boolean opcional)
+\begin{DoxyCompactList}\small\item\em Funció que s\textquotesingle{}utuilitza per afegir una pregunta amb resposta on només es pot seleccionar una opció. Per cada pregunta ordenada o no ordenada que conté l\textquotesingle{}enquesta es crida a aquesta funció, que l\textquotesingle{}afegeix al contingut central i prepara un toggle group perquè l\textquotesingle{}usuari pugui seleccionar l\textquotesingle{}opció que vulgui respondre, afegint-\/lo als atributs per més tard guardar la resposta. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_respondre_view_a2be90cc9f030b0dbf9175e8797441ccc}{afegir\+\_\+pregunta\+\_\+multiple}} (VBox container, Array\+List$<$ String $>$ opcions)
+\begin{DoxyCompactList}\small\item\em Funció que s\textquotesingle{}utuilitza per afegir una pregunta amb resposta múltiple. Per cada pregunta múltiple que conté l\textquotesingle{}enquesta es crida a aquesta funció, que l\textquotesingle{}afegeix les diferents opcions al contingut central i prepara els camps perquè l\textquotesingle{}usuari pugui seleccionar les que vulgui, afegint-\/los als atributs per més tard guardar la resposta. \end{DoxyCompactList}\item 
+HBox \mbox{\hyperlink{classinterficie_1_1_respondre_view_a8e1d0bac85d81482d7d5816279041c93}{lower\+Buttons}} ()
+\begin{DoxyCompactList}\small\item\em Genera els botons inferiors per guardar la resposta o cancel·lar el procés. Genera un botó que crida a la funció guardar enquesta i un altre que cancel·la el procés i torna al menú principal. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_respondre_view_a28ebd782bbfbbfd747d8de401e998d4e}{guardar\+Enquesta}} ()
+\begin{DoxyCompactList}\small\item\em Funció que guarda la resposta de l\textquotesingle{}usuari. Aquesta funció recorre tots els camps dels diferents tipus de resposta on l\textquotesingle{}usuari ha respost l\textquotesingle{}enquesta. Si l\textquotesingle{}usuari no ha respost una pregunta obligatòria, no ha respost alguna pregunta on es selecciona només una opció o ha respost una pregunta numèrica amb un text que no sigui un número, s\textquotesingle{}avisa a l\textquotesingle{}usuari que revisi les seves respostes, indicant què és el que ha fet malament. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_respondre_view_ac17c4e97eea8b64ab8b5b1d26ca64f7a}{tornar\+Menu\+Gestio\+Respostes}} ()
+\begin{DoxyCompactList}\small\item\em Canvia a la vista Menu\+Gestio\+Respostes Es crida quan l\textquotesingle{}usuari prem el botó inferior Cancel·lar o quan es guarda una resposta a una enquesta. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_respondre_view_abb84494b56986653f6ab974471a2a363}{mostra\+Alerta\+Error}} (String titol, String missatge)
+\begin{DoxyCompactList}\small\item\em Mostra un pop-\/up d\textquotesingle{}error. L\textquotesingle{}usuari no pot fer res més que acceptar l\textquotesingle{}error. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Mètodes Privats Estàtics}
+\begin{DoxyCompactItemize}
+\item 
+static boolean \mbox{\hyperlink{classinterficie_1_1_respondre_view_ac0914e07eb66e328268d586770ce8909}{is\+Double}} (String num)
+\begin{DoxyCompactList}\small\item\em Comprova si un String és un número. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Descripció Detallada}
+Vista per respondre enquestes. Permet a l\textquotesingle{}usuari respondre una enquesta. Es mostren totes les preguntes que té l\textquotesingle{}enquesta i segons el tipus d\textquotesingle{}aquesta l\textquotesingle{}usuari pot respondre d\textquotesingle{}una manera o una altra. 
+
+Es mostre amb un \texorpdfstring{$\ast$}{*} les preguntes que són obligatòries respondre. Si l\textquotesingle{}usuari no respon alguna pregunta que és obligatòria, no es pot guardar la resposta i es demana a l\textquotesingle{}usuari que la respongui.
+
+\begin{DoxyAuthor}{Autor}
+Adrián Rodríguez 
+\end{DoxyAuthor}
+
+
+\doxysubsection{Documentació del Constructor i el Destructor}
+\Hypertarget{classinterficie_1_1_respondre_view_ad6c9cdec286e9e1627391a2adf4bb1d0}\index{interficie.RespondreView@{interficie.RespondreView}!RespondreView@{RespondreView}}
+\index{RespondreView@{RespondreView}!interficie.RespondreView@{interficie.RespondreView}}
+\doxysubsubsection{\texorpdfstring{RespondreView()}{RespondreView()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_respondre_view_ad6c9cdec286e9e1627391a2adf4bb1d0} 
+interficie.\+Respondre\+View.\+Respondre\+View (\begin{DoxyParamCaption}\item[{String}]{enq}{}\end{DoxyParamCaption})}
+
+
+
+Constructor principal de la vista \doxylink{classinterficie_1_1_respondre_view}{Respondre\+View}. Inicialitza tota la vista, els seus paràmetres i crida a totes les funcions per generar la UI. 
+
+Inicialitza la vista amb les preguntes ja llestes perquè l\textquotesingle{}usuari les pugui respondre.
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em enq} & Nom de l\textquotesingle{}enquesta que es vol respondre. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+{\ttfamily enq} ha de ser un nom d\textquotesingle{}enquesta vàlid, és a dir, ha d\textquotesingle{}existir a la base de dades i ha d\textquotesingle{}estar disponible perquè l\textquotesingle{}usuari la pugui respondre. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+Interfície construida. 
+\end{DoxyPostcond}
+
+
+\doxysubsection{Documentació de les Funcions Membre}
+\Hypertarget{classinterficie_1_1_respondre_view_ab0efa38d266a4c6316cc23aeadc86691}\index{interficie.RespondreView@{interficie.RespondreView}!afegir\_pregunta\_lliure@{afegir\_pregunta\_lliure}}
+\index{afegir\_pregunta\_lliure@{afegir\_pregunta\_lliure}!interficie.RespondreView@{interficie.RespondreView}}
+\doxysubsubsection{\texorpdfstring{afegir\_pregunta\_lliure()}{afegir\_pregunta\_lliure()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_respondre_view_ab0efa38d266a4c6316cc23aeadc86691} 
+void interficie.\+Respondre\+View.\+afegir\+\_\+pregunta\+\_\+lliure (\begin{DoxyParamCaption}\item[{VBox}]{container}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Funció que s\textquotesingle{}utuilitza per afegir una pregunta amb resposta lliure. Per cada pregunta lliure que conté l\textquotesingle{}enquesta es crida a aquesta funció, que l\textquotesingle{}afegeix al contingut central i prepara els camps perquè l\textquotesingle{}usuari la pugui respondre, afegint-\/los als atributs per més tard guardar la resposta. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em container} & Contenidor que conté el títol de la pregunta i on s\textquotesingle{}han d\textquotesingle{}afegir els camps per respondre-\/la. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+{\ttfamily container} ha de respondre al contenidor que conté la pregunta on es vol afegir la lògica per respondre-\/la. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+S\textquotesingle{}han afegit els camps necessàris per respondre la pregunta. 
+\end{DoxyPostcond}
+\Hypertarget{classinterficie_1_1_respondre_view_a2be90cc9f030b0dbf9175e8797441ccc}\index{interficie.RespondreView@{interficie.RespondreView}!afegir\_pregunta\_multiple@{afegir\_pregunta\_multiple}}
+\index{afegir\_pregunta\_multiple@{afegir\_pregunta\_multiple}!interficie.RespondreView@{interficie.RespondreView}}
+\doxysubsubsection{\texorpdfstring{afegir\_pregunta\_multiple()}{afegir\_pregunta\_multiple()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_respondre_view_a2be90cc9f030b0dbf9175e8797441ccc} 
+void interficie.\+Respondre\+View.\+afegir\+\_\+pregunta\+\_\+multiple (\begin{DoxyParamCaption}\item[{VBox}]{container}{, }\item[{Array\+List$<$ String $>$}]{opcions}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Funció que s\textquotesingle{}utuilitza per afegir una pregunta amb resposta múltiple. Per cada pregunta múltiple que conté l\textquotesingle{}enquesta es crida a aquesta funció, que l\textquotesingle{}afegeix les diferents opcions al contingut central i prepara els camps perquè l\textquotesingle{}usuari pugui seleccionar les que vulgui, afegint-\/los als atributs per més tard guardar la resposta. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em container} & Contenidor que conté el títol de la pregunta i on s\textquotesingle{}han d\textquotesingle{}afegir els camps per respondre-\/la. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+{\ttfamily container} ha de respondre al contenidor que conté la pregunta on es vol afegir la lògica per respondre-\/la. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+S\textquotesingle{}han afegit els camps necessàris per respondre la pregunta. 
+\end{DoxyPostcond}
+\Hypertarget{classinterficie_1_1_respondre_view_a784e685c0913e51da1069f5f925f54ae}\index{interficie.RespondreView@{interficie.RespondreView}!afegir\_pregunta\_numerica@{afegir\_pregunta\_numerica}}
+\index{afegir\_pregunta\_numerica@{afegir\_pregunta\_numerica}!interficie.RespondreView@{interficie.RespondreView}}
+\doxysubsubsection{\texorpdfstring{afegir\_pregunta\_numerica()}{afegir\_pregunta\_numerica()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_respondre_view_a784e685c0913e51da1069f5f925f54ae} 
+void interficie.\+Respondre\+View.\+afegir\+\_\+pregunta\+\_\+numerica (\begin{DoxyParamCaption}\item[{VBox}]{container}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Funció que s\textquotesingle{}utuilitza per afegir una pregunta amb resposta numèrica. Per cada pregunta numèrica que conté l\textquotesingle{}enquesta es crida a aquesta funció, que l\textquotesingle{}afegeix al contingut central i prepara els camps perquè l\textquotesingle{}usuari la pugui respondre, afegint-\/los als atributs per més tard guardar la resposta. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em container} & Contenidor que conté el títol de la pregunta i on s\textquotesingle{}han d\textquotesingle{}afegir els camps per respondre-\/la. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+{\ttfamily container} ha de respondre al contenidor que conté la pregunta on es vol afegir la lògica per respondre-\/la. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+S\textquotesingle{}han afegit els camps necessàris per respondre la pregunta. 
+\end{DoxyPostcond}
+\Hypertarget{classinterficie_1_1_respondre_view_a54e19227c0c71e145df8cfdac6489344}\index{interficie.RespondreView@{interficie.RespondreView}!afegir\_pregunta\_una\_opcio@{afegir\_pregunta\_una\_opcio}}
+\index{afegir\_pregunta\_una\_opcio@{afegir\_pregunta\_una\_opcio}!interficie.RespondreView@{interficie.RespondreView}}
+\doxysubsubsection{\texorpdfstring{afegir\_pregunta\_una\_opcio()}{afegir\_pregunta\_una\_opcio()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_respondre_view_a54e19227c0c71e145df8cfdac6489344} 
+void interficie.\+Respondre\+View.\+afegir\+\_\+pregunta\+\_\+una\+\_\+opcio (\begin{DoxyParamCaption}\item[{VBox}]{container}{, }\item[{Array\+List$<$ String $>$}]{opcions}{, }\item[{Boolean}]{opcional}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Funció que s\textquotesingle{}utuilitza per afegir una pregunta amb resposta on només es pot seleccionar una opció. Per cada pregunta ordenada o no ordenada que conté l\textquotesingle{}enquesta es crida a aquesta funció, que l\textquotesingle{}afegeix al contingut central i prepara un toggle group perquè l\textquotesingle{}usuari pugui seleccionar l\textquotesingle{}opció que vulgui respondre, afegint-\/lo als atributs per més tard guardar la resposta. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em container} & Contenidor que conté el títol de la pregunta i on s\textquotesingle{}han d\textquotesingle{}afegir els camps per respondre-\/la. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+{\ttfamily container} ha de respondre al contenidor que conté la pregunta on es vol afegir la lògica per respondre-\/la. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+S\textquotesingle{}han afegit els camps necessàris per respondre la pregunta. 
+\end{DoxyPostcond}
+\Hypertarget{classinterficie_1_1_respondre_view_acc791386d7c87bd919bf69557ee11296}\index{interficie.RespondreView@{interficie.RespondreView}!createCenterContent@{createCenterContent}}
+\index{createCenterContent@{createCenterContent}!interficie.RespondreView@{interficie.RespondreView}}
+\doxysubsubsection{\texorpdfstring{createCenterContent()}{createCenterContent()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_respondre_view_acc791386d7c87bd919bf69557ee11296} 
+VBox interficie.\+Respondre\+View.\+create\+Center\+Content (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Genera el contingut del centre de la pantalla. Conté la lògica necessària perquè l\textquotesingle{}usuari pugui respondre còmodament l\textquotesingle{}enquesta. 
+
+\begin{DoxyReturn}{Retorna}
+Retorna el contenidor que conté tota la implementació. 
+\end{DoxyReturn}
+\Hypertarget{classinterficie_1_1_respondre_view_a6bc01b434df330a4004c64b57fbceb8a}\index{interficie.RespondreView@{interficie.RespondreView}!createTopBar@{createTopBar}}
+\index{createTopBar@{createTopBar}!interficie.RespondreView@{interficie.RespondreView}}
+\doxysubsubsection{\texorpdfstring{createTopBar()}{createTopBar()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_respondre_view_a6bc01b434df330a4004c64b57fbceb8a} 
+Stack\+Pane interficie.\+Respondre\+View.\+create\+Top\+Bar (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Genera la part superior de la interfície. Afegeix l\textquotesingle{}usuari que ha fet login i la lògica necessària per fer logout. 
+
+\begin{DoxyReturn}{Retorna}
+Objecte per posar a la part superior. 
+\end{DoxyReturn}
+\Hypertarget{classinterficie_1_1_respondre_view_a28ebd782bbfbbfd747d8de401e998d4e}\index{interficie.RespondreView@{interficie.RespondreView}!guardarEnquesta@{guardarEnquesta}}
+\index{guardarEnquesta@{guardarEnquesta}!interficie.RespondreView@{interficie.RespondreView}}
+\doxysubsubsection{\texorpdfstring{guardarEnquesta()}{guardarEnquesta()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_respondre_view_a28ebd782bbfbbfd747d8de401e998d4e} 
+void interficie.\+Respondre\+View.\+guardar\+Enquesta (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Funció que guarda la resposta de l\textquotesingle{}usuari. Aquesta funció recorre tots els camps dels diferents tipus de resposta on l\textquotesingle{}usuari ha respost l\textquotesingle{}enquesta. Si l\textquotesingle{}usuari no ha respost una pregunta obligatòria, no ha respost alguna pregunta on es selecciona només una opció o ha respost una pregunta numèrica amb un text que no sigui un número, s\textquotesingle{}avisa a l\textquotesingle{}usuari que revisi les seves respostes, indicant què és el que ha fet malament. 
+
+\begin{DoxyPrecond}{Precondició}
+L\textquotesingle{}usuari ha d\textquotesingle{}haver respost bé les preguntes, com explicat. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+Si l\textquotesingle{}usuari ha respost bé l\textquotesingle{}enquesta, aquesta s\textquotesingle{}ha enviat per guardar. 
+\end{DoxyPostcond}
+\Hypertarget{classinterficie_1_1_respondre_view_aac410a2e1318d107c79a9342f34ccdee}\index{interficie.RespondreView@{interficie.RespondreView}!handleLogout@{handleLogout}}
+\index{handleLogout@{handleLogout}!interficie.RespondreView@{interficie.RespondreView}}
+\doxysubsubsection{\texorpdfstring{handleLogout()}{handleLogout()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_respondre_view_aac410a2e1318d107c79a9342f34ccdee} 
+void interficie.\+Respondre\+View.\+handle\+Logout (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Gestiona el log out de l\textquotesingle{}usuari actual. 
+
+\begin{DoxyPostcond}{Postcondició}
+L\textquotesingle{}usuari actual ha deixat de ser l\textquotesingle{}usuari actual. 
+\end{DoxyPostcond}
+\Hypertarget{classinterficie_1_1_respondre_view_ad4054f5109d1d0a54edb3ec9f8ef8eb6}\index{interficie.RespondreView@{interficie.RespondreView}!initializeUI@{initializeUI}}
+\index{initializeUI@{initializeUI}!interficie.RespondreView@{interficie.RespondreView}}
+\doxysubsubsection{\texorpdfstring{initializeUI()}{initializeUI()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_respondre_view_ad4054f5109d1d0a54edb3ec9f8ef8eb6} 
+void interficie.\+Respondre\+View.\+initialize\+UI (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Genera les diferents seccions de la interfície. Afegeix una petita instrucció per anunciar a l\textquotesingle{}usuari que ja pot respondre. 
+
+\Hypertarget{classinterficie_1_1_respondre_view_ac0914e07eb66e328268d586770ce8909}\index{interficie.RespondreView@{interficie.RespondreView}!isDouble@{isDouble}}
+\index{isDouble@{isDouble}!interficie.RespondreView@{interficie.RespondreView}}
+\doxysubsubsection{\texorpdfstring{isDouble()}{isDouble()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_respondre_view_ac0914e07eb66e328268d586770ce8909} 
+static boolean interficie.\+Respondre\+View.\+is\+Double (\begin{DoxyParamCaption}\item[{String}]{num}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [private]}}
+
+
+
+Comprova si un String és un número. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em num} & String que es vol comprovar. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Booleà que indica si {\ttfamily num} és un número o no. 
+\end{DoxyReturn}
+\Hypertarget{classinterficie_1_1_respondre_view_a8e1d0bac85d81482d7d5816279041c93}\index{interficie.RespondreView@{interficie.RespondreView}!lowerButtons@{lowerButtons}}
+\index{lowerButtons@{lowerButtons}!interficie.RespondreView@{interficie.RespondreView}}
+\doxysubsubsection{\texorpdfstring{lowerButtons()}{lowerButtons()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_respondre_view_a8e1d0bac85d81482d7d5816279041c93} 
+HBox interficie.\+Respondre\+View.\+lower\+Buttons (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Genera els botons inferiors per guardar la resposta o cancel·lar el procés. Genera un botó que crida a la funció guardar enquesta i un altre que cancel·la el procés i torna al menú principal. 
+
+\begin{DoxyReturn}{Retorna}
+Retorna el contenidor amb les funcionalitats. 
+\end{DoxyReturn}
+\begin{DoxyPostcond}{Postcondició}
+S\textquotesingle{}han creat els botons i s\textquotesingle{}han afegit a la interfície. 
+\end{DoxyPostcond}
+\Hypertarget{classinterficie_1_1_respondre_view_abb84494b56986653f6ab974471a2a363}\index{interficie.RespondreView@{interficie.RespondreView}!mostraAlertaError@{mostraAlertaError}}
+\index{mostraAlertaError@{mostraAlertaError}!interficie.RespondreView@{interficie.RespondreView}}
+\doxysubsubsection{\texorpdfstring{mostraAlertaError()}{mostraAlertaError()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_respondre_view_abb84494b56986653f6ab974471a2a363} 
+void interficie.\+Respondre\+View.\+mostra\+Alerta\+Error (\begin{DoxyParamCaption}\item[{String}]{titol}{, }\item[{String}]{missatge}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Mostra un pop-\/up d\textquotesingle{}error. L\textquotesingle{}usuari no pot fer res més que acceptar l\textquotesingle{}error. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em titol} & Títol de l\textquotesingle{}error. \\
+\hline
+{\em missatge} & Missatge informatiu de l\textquotesingle{}error. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPostcond}{Postcondició}
+L\textquotesingle{}usuari queda informat de l\textquotesingle{}estat actual de l\textquotesingle{}aplicació. 
+\end{DoxyPostcond}
+\Hypertarget{classinterficie_1_1_respondre_view_af2396d6ffd23ae1533d21647a58c7e91}\index{interficie.RespondreView@{interficie.RespondreView}!navigateToLogin@{navigateToLogin}}
+\index{navigateToLogin@{navigateToLogin}!interficie.RespondreView@{interficie.RespondreView}}
+\doxysubsubsection{\texorpdfstring{navigateToLogin()}{navigateToLogin()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_respondre_view_af2396d6ffd23ae1533d21647a58c7e91} 
+void interficie.\+Respondre\+View.\+navigate\+To\+Login (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Canvia a la vista \doxylink{classinterficie_1_1_login_view}{Login\+View} Es crida quan l\textquotesingle{}usuari actual fa logout. 
+
+\begin{DoxyPostcond}{Postcondició}
+La vista actual és \doxylink{classinterficie_1_1_login_view}{Login\+View}. 
+\end{DoxyPostcond}
+\Hypertarget{classinterficie_1_1_respondre_view_ac17c4e97eea8b64ab8b5b1d26ca64f7a}\index{interficie.RespondreView@{interficie.RespondreView}!tornarMenuGestioRespostes@{tornarMenuGestioRespostes}}
+\index{tornarMenuGestioRespostes@{tornarMenuGestioRespostes}!interficie.RespondreView@{interficie.RespondreView}}
+\doxysubsubsection{\texorpdfstring{tornarMenuGestioRespostes()}{tornarMenuGestioRespostes()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_respondre_view_ac17c4e97eea8b64ab8b5b1d26ca64f7a} 
+void interficie.\+Respondre\+View.\+tornar\+Menu\+Gestio\+Respostes (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Canvia a la vista Menu\+Gestio\+Respostes Es crida quan l\textquotesingle{}usuari prem el botó inferior Cancel·lar o quan es guarda una resposta a una enquesta. 
+
+\begin{DoxyPostcond}{Postcondició}
+La vista actual és Menu\+Gestio\+Respostes. 
+\end{DoxyPostcond}
+
+
+La documentació d\textquotesingle{}aquesta classe es va generar a partir del següent fitxer\+:\begin{DoxyCompactItemize}
+\item 
+C\+:/\+Users/mario/\+Documents/uni/prop/subgrup-\/prop33.\+2/\+FONTS/main/interficie/\mbox{\hyperlink{_respondre_view_8java}{Respondre\+View.\+java}}\end{DoxyCompactItemize}

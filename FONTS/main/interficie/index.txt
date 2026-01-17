@@ -1,0 +1,13 @@
+================================================================================
+DIRECTORI INTERFICIE
+================================================================================
+
+Aquest directori conte els arxius font principals de les vistes del projecte.
+
+   Vistes de la interficie grafica JavaFX:
+    - MainApp.java (aplicacio principal)
+    - Vistes d'autenticacio (Login, SignUp)
+    - Vistes funcionals (MainPage, Creacio, Respondre, Analisis, etc.)
+    - SessionManager.java
+
+================================================================================

@@ -1,0 +1,168 @@
+\doxysection{Referència de la Classe interficie.\+Session\+Manager}
+\hypertarget{classinterficie_1_1_session_manager}{}\label{classinterficie_1_1_session_manager}\index{interficie.SessionManager@{interficie.SessionManager}}
+
+
+Gestor de sessió per mantenir la informació de l\textquotesingle{}usuari logat.  
+
+
+
+
+Diagrama de col·laboració per a interficie.\+Session\+Manager\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classinterficie_1_1_session_manager__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Mètodes públics}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classinterficie_1_1_session_manager_a981d2a463d025d29ff59b892ea1aaa8f}{set\+Usuari\+Actual}} (String username)
+\begin{DoxyCompactList}\small\item\em Estableix l\textquotesingle{}usuari que ha fet login. \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classinterficie_1_1_session_manager_aec6787ad2db738cc612f49781e357b98}{get\+Usuari\+Actual}} ()
+\begin{DoxyCompactList}\small\item\em Obté el nom d\textquotesingle{}usuari actualment logat. \end{DoxyCompactList}\item 
+boolean \mbox{\hyperlink{classinterficie_1_1_session_manager_a7598685b61a22020ae096eafdb0bdb6a}{is\+Logged\+In}} ()
+\begin{DoxyCompactList}\small\item\em Comprova si hi ha una sessió activa. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_session_manager_adb3d3c907f39e3a8aebf878be0344721}{logout}} ()
+\begin{DoxyCompactList}\small\item\em Tanca la sessió actual. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Mètodes Públics Estàtics}
+\begin{DoxyCompactItemize}
+\item 
+static \mbox{\hyperlink{classinterficie_1_1_session_manager}{Session\+Manager}} \mbox{\hyperlink{classinterficie_1_1_session_manager_a985b9561cf0e6035c286d5cc5328f6d7}{get\+Instance}} ()
+\begin{DoxyCompactList}\small\item\em Obté l\textquotesingle{}única instància del gestor de sessió \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Mètodes Privats}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classinterficie_1_1_session_manager_a0a0ab18ec885cf3495a6e2781c0b625f}{Session\+Manager}} ()
+\begin{DoxyCompactList}\small\item\em Constructora privada per evitar instanciació externa. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Atributs Privats}
+\begin{DoxyCompactItemize}
+\item 
+String \mbox{\hyperlink{classinterficie_1_1_session_manager_a41a95646ed67cfdcda13a16720ec67d2}{username\+Actual}} = null
+\item 
+\mbox{\hyperlink{classcontroladors_1_1_controlador_presentacio}{Controlador\+Presentacio}} \mbox{\hyperlink{classinterficie_1_1_session_manager_a3150b714e7cc321d5c0358b178968627}{controlador\+Presentacio}}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Atributs Privats Estàtics}
+\begin{DoxyCompactItemize}
+\item 
+static \mbox{\hyperlink{classinterficie_1_1_session_manager}{Session\+Manager}} \mbox{\hyperlink{classinterficie_1_1_session_manager_a94a559dc8ca3a3b9c1dd2ab960110eed}{instance}} = null
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Descripció Detallada}
+Gestor de sessió per mantenir la informació de l\textquotesingle{}usuari logat. 
+
+\begin{DoxyVerb}   Singleton que emmagatzema el nom d'usuari actual que ha fet login.
+   Permet accedir a la informació de l'usuari des de qualsevol vista.
+   No duplica l'objecte Persona que ja existeix al ControladorDomini.
+\end{DoxyVerb}
+ \begin{DoxyAuthor}{Autor}
+FerranC 
+\end{DoxyAuthor}
+
+
+\doxysubsection{Documentació del Constructor i el Destructor}
+\Hypertarget{classinterficie_1_1_session_manager_a0a0ab18ec885cf3495a6e2781c0b625f}\index{interficie.SessionManager@{interficie.SessionManager}!SessionManager@{SessionManager}}
+\index{SessionManager@{SessionManager}!interficie.SessionManager@{interficie.SessionManager}}
+\doxysubsubsection{\texorpdfstring{SessionManager()}{SessionManager()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_session_manager_a0a0ab18ec885cf3495a6e2781c0b625f} 
+interficie.\+Session\+Manager.\+Session\+Manager (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Constructora privada per evitar instanciació externa. 
+
+
+
+\doxysubsection{Documentació de les Funcions Membre}
+\Hypertarget{classinterficie_1_1_session_manager_a985b9561cf0e6035c286d5cc5328f6d7}\index{interficie.SessionManager@{interficie.SessionManager}!getInstance@{getInstance}}
+\index{getInstance@{getInstance}!interficie.SessionManager@{interficie.SessionManager}}
+\doxysubsubsection{\texorpdfstring{getInstance()}{getInstance()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_session_manager_a985b9561cf0e6035c286d5cc5328f6d7} 
+static \mbox{\hyperlink{classinterficie_1_1_session_manager}{Session\+Manager}} interficie.\+Session\+Manager.\+get\+Instance (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Obté l\textquotesingle{}única instància del gestor de sessió 
+
+\begin{DoxyReturn}{Retorna}
+La instància del \doxylink{classinterficie_1_1_session_manager}{Session\+Manager} 
+\end{DoxyReturn}
+\Hypertarget{classinterficie_1_1_session_manager_aec6787ad2db738cc612f49781e357b98}\index{interficie.SessionManager@{interficie.SessionManager}!getUsuariActual@{getUsuariActual}}
+\index{getUsuariActual@{getUsuariActual}!interficie.SessionManager@{interficie.SessionManager}}
+\doxysubsubsection{\texorpdfstring{getUsuariActual()}{getUsuariActual()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_session_manager_aec6787ad2db738cc612f49781e357b98} 
+String interficie.\+Session\+Manager.\+get\+Usuari\+Actual (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Obté el nom d\textquotesingle{}usuari actualment logat. 
+
+\begin{DoxyReturn}{Retorna}
+El nom d\textquotesingle{}usuari o null si no hi ha sessió activa 
+\end{DoxyReturn}
+\Hypertarget{classinterficie_1_1_session_manager_a7598685b61a22020ae096eafdb0bdb6a}\index{interficie.SessionManager@{interficie.SessionManager}!isLoggedIn@{isLoggedIn}}
+\index{isLoggedIn@{isLoggedIn}!interficie.SessionManager@{interficie.SessionManager}}
+\doxysubsubsection{\texorpdfstring{isLoggedIn()}{isLoggedIn()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_session_manager_a7598685b61a22020ae096eafdb0bdb6a} 
+boolean interficie.\+Session\+Manager.\+is\+Logged\+In (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Comprova si hi ha una sessió activa. 
+
+\begin{DoxyReturn}{Retorna}
+true si hi ha un usuari logat, false altrament 
+\end{DoxyReturn}
+\Hypertarget{classinterficie_1_1_session_manager_adb3d3c907f39e3a8aebf878be0344721}\index{interficie.SessionManager@{interficie.SessionManager}!logout@{logout}}
+\index{logout@{logout}!interficie.SessionManager@{interficie.SessionManager}}
+\doxysubsubsection{\texorpdfstring{logout()}{logout()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_session_manager_adb3d3c907f39e3a8aebf878be0344721} 
+void interficie.\+Session\+Manager.\+logout (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Tanca la sessió actual. 
+
+\Hypertarget{classinterficie_1_1_session_manager_a981d2a463d025d29ff59b892ea1aaa8f}\index{interficie.SessionManager@{interficie.SessionManager}!setUsuariActual@{setUsuariActual}}
+\index{setUsuariActual@{setUsuariActual}!interficie.SessionManager@{interficie.SessionManager}}
+\doxysubsubsection{\texorpdfstring{setUsuariActual()}{setUsuariActual()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_session_manager_a981d2a463d025d29ff59b892ea1aaa8f} 
+void interficie.\+Session\+Manager.\+set\+Usuari\+Actual (\begin{DoxyParamCaption}\item[{String}]{username}{}\end{DoxyParamCaption})}
+
+
+
+Estableix l\textquotesingle{}usuari que ha fet login. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em username} & El nom d\textquotesingle{}usuari logat \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Documentació de les Dades Membre}
+\Hypertarget{classinterficie_1_1_session_manager_a3150b714e7cc321d5c0358b178968627}\index{interficie.SessionManager@{interficie.SessionManager}!controladorPresentacio@{controladorPresentacio}}
+\index{controladorPresentacio@{controladorPresentacio}!interficie.SessionManager@{interficie.SessionManager}}
+\doxysubsubsection{\texorpdfstring{controladorPresentacio}{controladorPresentacio}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_session_manager_a3150b714e7cc321d5c0358b178968627} 
+\mbox{\hyperlink{classcontroladors_1_1_controlador_presentacio}{Controlador\+Presentacio}} interficie.\+Session\+Manager.\+controlador\+Presentacio\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classinterficie_1_1_session_manager_a94a559dc8ca3a3b9c1dd2ab960110eed}\index{interficie.SessionManager@{interficie.SessionManager}!instance@{instance}}
+\index{instance@{instance}!interficie.SessionManager@{interficie.SessionManager}}
+\doxysubsubsection{\texorpdfstring{instance}{instance}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_session_manager_a94a559dc8ca3a3b9c1dd2ab960110eed} 
+\mbox{\hyperlink{classinterficie_1_1_session_manager}{Session\+Manager}} interficie.\+Session\+Manager.\+instance = null\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [private]}}
+
+\Hypertarget{classinterficie_1_1_session_manager_a41a95646ed67cfdcda13a16720ec67d2}\index{interficie.SessionManager@{interficie.SessionManager}!usernameActual@{usernameActual}}
+\index{usernameActual@{usernameActual}!interficie.SessionManager@{interficie.SessionManager}}
+\doxysubsubsection{\texorpdfstring{usernameActual}{usernameActual}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_session_manager_a41a95646ed67cfdcda13a16720ec67d2} 
+String interficie.\+Session\+Manager.\+username\+Actual = null\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+La documentació d\textquotesingle{}aquesta classe es va generar a partir del següent fitxer\+:\begin{DoxyCompactItemize}
+\item 
+C\+:/\+Users/mario/\+Documents/uni/prop/subgrup-\/prop33.\+2/\+FONTS/main/interficie/\mbox{\hyperlink{_session_manager_8java}{Session\+Manager.\+java}}\end{DoxyCompactItemize}

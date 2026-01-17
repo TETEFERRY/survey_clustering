@@ -1,0 +1,27 @@
+================================================================================
+DIRECTORI CLASSES
+================================================================================
+
+Aquest directori conte les classes del domini del projecte, organitzades per
+funcionalitat.
+
+SUBDIRECTORIS:
+
+  enquestes/
+    Preguntes de les enquestes en format .csv
+    - facil.csv
+    - loan.csv
+    - estudi.csv
+    - salut.csv
+    - xarxes.csv
+
+  respostes/
+    Respostes de les enquestes en format .csv
+    - facil_respostes.csv
+    - loan_respostes.csv
+    - estudi_respostes.csv
+    - salut_respostes.csv
+    - xarxes_respostes.csv
+
+
+================================================================================

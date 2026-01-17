@@ -1,0 +1,9 @@
+<map id="classes.enquesta.Enquesta" name="classes.enquesta.Enquesta">
+<area shape="rect" id="Node000001" title="Representació d&#39;una enquesta. Guarda preguntes i respostes." alt="" coords="319,64,501,91"/>
+<area shape="rect" id="Node000002" href="$classclasses_1_1persona_1_1_persona.html" title=" " alt="" coords="30,5,199,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="200,33,341,62,336,65,200,38"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="20,56,209,99"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="224,75,321,76,316,78,225,80"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="5,123,224,181"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="238,118,356,91,351,92,239,123"/>
+</map>

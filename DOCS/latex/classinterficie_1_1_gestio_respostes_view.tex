@@ -1,0 +1,320 @@
+\doxysection{Referència de la Classe interficie.\+Gestio\+Respostes\+View}
+\hypertarget{classinterficie_1_1_gestio_respostes_view}{}\label{classinterficie_1_1_gestio_respostes_view}\index{interficie.GestioRespostesView@{interficie.GestioRespostesView}}
+
+
+Vista de la gestió de respostes.  
+
+
+
+
+Diagrama d\textquotesingle{}Herència per a interficie.\+Gestio\+Respostes\+View\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=233pt]{classinterficie_1_1_gestio_respostes_view__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Diagrama de col·laboració per a interficie.\+Gestio\+Respostes\+View\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classinterficie_1_1_gestio_respostes_view__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Mètodes públics}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classinterficie_1_1_gestio_respostes_view_a3c1a8672735eb7ca0ce162af11ac20d0}{Gestio\+Respostes\+View}} ()
+\begin{DoxyCompactList}\small\item\em Constructor principal de la vista \doxylink{classinterficie_1_1_gestio_respostes_view}{Gestio\+Respostes\+View} Inicialitza tota la vista, inicialitzant els paràmetres i cridant a totes les funcions per generar la UI. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Mètodes Privats}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classinterficie_1_1_gestio_respostes_view_a54db519aabc6ebccb92fb65be3dfe391}{initialize\+UI}} ()
+\begin{DoxyCompactList}\small\item\em Genera les diferents seccions de la interfície. \end{DoxyCompactList}\item 
+HBox \mbox{\hyperlink{classinterficie_1_1_gestio_respostes_view_accc5adc8376e004b3f2f343e48f4c2ec}{create\+Top\+Bar}} ()
+\begin{DoxyCompactList}\small\item\em Genera la part superior de la interfície. Només afegeix l\textquotesingle{}usuari que ha fet login i la lògica necessària per fer logout. \end{DoxyCompactList}\item 
+VBox \mbox{\hyperlink{classinterficie_1_1_gestio_respostes_view_ab4d0f005d3ada462b7817fe8e9561dcc}{create\+Center\+Content}} ()
+\begin{DoxyCompactList}\small\item\em Genera el contingut del centre de la pantalla. Conté el títol de la secció, els botons per respondre enquestes o eliminar les respostes ja existents d\textquotesingle{}aquest usuari. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_gestio_respostes_view_a7f29ff26515194b87720857da8df0cd2}{importar\+Resposta}} ()
+\begin{DoxyCompactList}\small\item\em Lògica per seleccionar quin conjunt de respostes es vol importar. Es mostra un pop-\/up amb el llistat de les possibles respostes que es poden importar. Hi han botons per importar les respostes i un per cancel·lar la operació. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_gestio_respostes_view_a9ed6f4ea37d86d460286f8c7b7f4c477}{crear\+\_\+llistat}} ()
+\begin{DoxyCompactList}\small\item\em Genera el llistat d\textquotesingle{}enquestes que l\textquotesingle{}usuari pot respondre. S\textquotesingle{}afegeixen botons a cada enquesta per respondre i eliminar. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_gestio_respostes_view_abb1d01aaa5a987c245d8d69257c23ab5}{respondre\+Enquesta}} (String eq)
+\begin{DoxyCompactList}\small\item\em Canvia a la vista \doxylink{classinterficie_1_1_respondre_view}{Respondre\+View}. Es crida quan l\textquotesingle{}usuari prem el botó Respondre Enquesta. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_gestio_respostes_view_adfa1d8ad2ec262c3790e4a3585e7df63}{eliminar\+Resposta}} (String nom\+\_\+e)
+\begin{DoxyCompactList}\small\item\em Elimina la resposta d\textquotesingle{}un usuari. Al prèmer el botó es mostra un pop-\/up on l\textquotesingle{}usuari confirma que vol eliminar la seva resposta a aquella enquesta. L\textquotesingle{}usuari pot seguir contestant-\/la. \end{DoxyCompactList}\item 
+HBox \mbox{\hyperlink{classinterficie_1_1_gestio_respostes_view_a842011ce6562ce45cc0451e9770dc885}{create\+Navigation\+Bar}} ()
+\begin{DoxyCompactList}\small\item\em Crea la barra de navegació inferior. S\textquotesingle{}utilitza per navegar entre aquesta vista i la de gestió de respostes i anàlisi. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_gestio_respostes_view_a2c5ec9feee9edf14a61668cc4ce31c8b}{navigate\+To\+Main\+Page}} ()
+\begin{DoxyCompactList}\small\item\em Canvia a la vista \doxylink{classinterficie_1_1_main_page}{Main\+Page}. Es crida quan l\textquotesingle{}usuari prem el botó inferior Enquestes. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_gestio_respostes_view_a22ff39937bddbae7e9b484776a3e871a}{navigate\+To\+Analisi\+View}} ()
+\begin{DoxyCompactList}\small\item\em Canvia a la vista Analisi\+View. Es crida quan l\textquotesingle{}usuari prem el botó inferior Anàlisi. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_gestio_respostes_view_a3b6c8a313fa42b40ff6020bbf3e0eb91}{navigate\+To\+Gestionar\+Usuaris}} ()
+\begin{DoxyCompactList}\small\item\em Navega a la vista de gestió d\textquotesingle{}usuaris (només Admin) \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_gestio_respostes_view_a7a1ffe7f5225945fd2651f010eb475cb}{handle\+Logout}} ()
+\begin{DoxyCompactList}\small\item\em Gestiona el log out de l\textquotesingle{}usuari actual. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_gestio_respostes_view_a7b51ae8a0b7eb02743c730d92b252138}{navigate\+To\+Login}} ()
+\begin{DoxyCompactList}\small\item\em Canvia a la vista \doxylink{classinterficie_1_1_login_view}{Login\+View} Es crida quan l\textquotesingle{}usuari actual fa logout. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_gestio_respostes_view_ad1ecae49a5bcd83b5eb537f0f5f8f81d}{mostra\+Alerta\+Error}} (String titol, String missatge)
+\begin{DoxyCompactList}\small\item\em Mostra un pop-\/up d\textquotesingle{}error. L\textquotesingle{}usuari no pot fer res més que acceptar l\textquotesingle{}error. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Atributs Privats}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classinterficie_1_1_session_manager}{Session\+Manager}} \mbox{\hyperlink{classinterficie_1_1_gestio_respostes_view_ae17664e0acb73d4ad69aa24899912b32}{session\+Manager}}
+\item 
+\mbox{\hyperlink{classcontroladors_1_1_controlador_presentacio}{Controlador\+Presentacio}} \mbox{\hyperlink{classinterficie_1_1_gestio_respostes_view_ab7fa4b08257a38c869b550a9be10ef1a}{controlador\+Presentacio}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Descripció Detallada}
+Vista de la gestió de respostes. 
+
+\begin{DoxyVerb}   Permet a l'usuari gestionar les enquestes que pot respondre. L'usuari
+   pot respondre les enquestes que ha importat / exportat a la secció
+   d'enquestes. També pot eliminar la seva resposta.
+
+   També pot importar respostes d'altres usuaris per fer l'anàlisi
+   d'aquestes o afegir la seva resposta.
+\end{DoxyVerb}
+ \begin{DoxyAuthor}{Autor}
+Adrián Rodríguez 
+\end{DoxyAuthor}
+
+
+\doxysubsection{Documentació del Constructor i el Destructor}
+\Hypertarget{classinterficie_1_1_gestio_respostes_view_a3c1a8672735eb7ca0ce162af11ac20d0}\index{interficie.GestioRespostesView@{interficie.GestioRespostesView}!GestioRespostesView@{GestioRespostesView}}
+\index{GestioRespostesView@{GestioRespostesView}!interficie.GestioRespostesView@{interficie.GestioRespostesView}}
+\doxysubsubsection{\texorpdfstring{GestioRespostesView()}{GestioRespostesView()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_gestio_respostes_view_a3c1a8672735eb7ca0ce162af11ac20d0} 
+interficie.\+Gestio\+Respostes\+View.\+Gestio\+Respostes\+View (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Constructor principal de la vista \doxylink{classinterficie_1_1_gestio_respostes_view}{Gestio\+Respostes\+View} Inicialitza tota la vista, inicialitzant els paràmetres i cridant a totes les funcions per generar la UI. 
+
+\begin{DoxyPostcond}{Postcondició}
+Interfície construida. 
+\end{DoxyPostcond}
+
+
+\doxysubsection{Documentació de les Funcions Membre}
+\Hypertarget{classinterficie_1_1_gestio_respostes_view_a9ed6f4ea37d86d460286f8c7b7f4c477}\index{interficie.GestioRespostesView@{interficie.GestioRespostesView}!crear\_llistat@{crear\_llistat}}
+\index{crear\_llistat@{crear\_llistat}!interficie.GestioRespostesView@{interficie.GestioRespostesView}}
+\doxysubsubsection{\texorpdfstring{crear\_llistat()}{crear\_llistat()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_gestio_respostes_view_a9ed6f4ea37d86d460286f8c7b7f4c477} 
+void interficie.\+Gestio\+Respostes\+View.\+crear\+\_\+llistat (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Genera el llistat d\textquotesingle{}enquestes que l\textquotesingle{}usuari pot respondre. S\textquotesingle{}afegeixen botons a cada enquesta per respondre i eliminar. 
+
+\Hypertarget{classinterficie_1_1_gestio_respostes_view_ab4d0f005d3ada462b7817fe8e9561dcc}\index{interficie.GestioRespostesView@{interficie.GestioRespostesView}!createCenterContent@{createCenterContent}}
+\index{createCenterContent@{createCenterContent}!interficie.GestioRespostesView@{interficie.GestioRespostesView}}
+\doxysubsubsection{\texorpdfstring{createCenterContent()}{createCenterContent()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_gestio_respostes_view_ab4d0f005d3ada462b7817fe8e9561dcc} 
+VBox interficie.\+Gestio\+Respostes\+View.\+create\+Center\+Content (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Genera el contingut del centre de la pantalla. Conté el títol de la secció, els botons per respondre enquestes o eliminar les respostes ja existents d\textquotesingle{}aquest usuari. 
+
+\begin{DoxyReturn}{Retorna}
+Objecte que conté el descrit anteriorment. 
+\end{DoxyReturn}
+\Hypertarget{classinterficie_1_1_gestio_respostes_view_a842011ce6562ce45cc0451e9770dc885}\index{interficie.GestioRespostesView@{interficie.GestioRespostesView}!createNavigationBar@{createNavigationBar}}
+\index{createNavigationBar@{createNavigationBar}!interficie.GestioRespostesView@{interficie.GestioRespostesView}}
+\doxysubsubsection{\texorpdfstring{createNavigationBar()}{createNavigationBar()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_gestio_respostes_view_a842011ce6562ce45cc0451e9770dc885} 
+HBox interficie.\+Gestio\+Respostes\+View.\+create\+Navigation\+Bar (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Crea la barra de navegació inferior. S\textquotesingle{}utilitza per navegar entre aquesta vista i la de gestió de respostes i anàlisi. 
+
+\begin{DoxyReturn}{Retorna}
+L\textquotesingle{}objecte que conté els elements necessaris. 
+\end{DoxyReturn}
+\Hypertarget{classinterficie_1_1_gestio_respostes_view_accc5adc8376e004b3f2f343e48f4c2ec}\index{interficie.GestioRespostesView@{interficie.GestioRespostesView}!createTopBar@{createTopBar}}
+\index{createTopBar@{createTopBar}!interficie.GestioRespostesView@{interficie.GestioRespostesView}}
+\doxysubsubsection{\texorpdfstring{createTopBar()}{createTopBar()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_gestio_respostes_view_accc5adc8376e004b3f2f343e48f4c2ec} 
+HBox interficie.\+Gestio\+Respostes\+View.\+create\+Top\+Bar (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Genera la part superior de la interfície. Només afegeix l\textquotesingle{}usuari que ha fet login i la lògica necessària per fer logout. 
+
+\begin{DoxyReturn}{Retorna}
+Objecte per posar a la part superior. 
+\end{DoxyReturn}
+\Hypertarget{classinterficie_1_1_gestio_respostes_view_adfa1d8ad2ec262c3790e4a3585e7df63}\index{interficie.GestioRespostesView@{interficie.GestioRespostesView}!eliminarResposta@{eliminarResposta}}
+\index{eliminarResposta@{eliminarResposta}!interficie.GestioRespostesView@{interficie.GestioRespostesView}}
+\doxysubsubsection{\texorpdfstring{eliminarResposta()}{eliminarResposta()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_gestio_respostes_view_adfa1d8ad2ec262c3790e4a3585e7df63} 
+void interficie.\+Gestio\+Respostes\+View.\+eliminar\+Resposta (\begin{DoxyParamCaption}\item[{String}]{nom\+\_\+e}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Elimina la resposta d\textquotesingle{}un usuari. Al prèmer el botó es mostra un pop-\/up on l\textquotesingle{}usuari confirma que vol eliminar la seva resposta a aquella enquesta. L\textquotesingle{}usuari pot seguir contestant-\/la. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em nom\+\_\+e} & Nom de l\textquotesingle{}enquesta a eliminar la resposta. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+L\textquotesingle{}enquesta {\ttfamily nom-\/e} ha d\textquotesingle{}existir a la base de dades i estar disponible per a l\textquotesingle{}usuari. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+S\textquotesingle{}ha eliminat la resposta de l\textquotesingle{}usuari actual de l\textquotesingle{}enquesta {\ttfamily nom\+\_\+e}. 
+\end{DoxyPostcond}
+\Hypertarget{classinterficie_1_1_gestio_respostes_view_a7a1ffe7f5225945fd2651f010eb475cb}\index{interficie.GestioRespostesView@{interficie.GestioRespostesView}!handleLogout@{handleLogout}}
+\index{handleLogout@{handleLogout}!interficie.GestioRespostesView@{interficie.GestioRespostesView}}
+\doxysubsubsection{\texorpdfstring{handleLogout()}{handleLogout()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_gestio_respostes_view_a7a1ffe7f5225945fd2651f010eb475cb} 
+void interficie.\+Gestio\+Respostes\+View.\+handle\+Logout (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Gestiona el log out de l\textquotesingle{}usuari actual. 
+
+\begin{DoxyPostcond}{Postcondició}
+L\textquotesingle{}usuari actual ha deixat de ser l\textquotesingle{}usuari actual. 
+\end{DoxyPostcond}
+\Hypertarget{classinterficie_1_1_gestio_respostes_view_a7f29ff26515194b87720857da8df0cd2}\index{interficie.GestioRespostesView@{interficie.GestioRespostesView}!importarResposta@{importarResposta}}
+\index{importarResposta@{importarResposta}!interficie.GestioRespostesView@{interficie.GestioRespostesView}}
+\doxysubsubsection{\texorpdfstring{importarResposta()}{importarResposta()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_gestio_respostes_view_a7f29ff26515194b87720857da8df0cd2} 
+void interficie.\+Gestio\+Respostes\+View.\+importar\+Resposta (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Lògica per seleccionar quin conjunt de respostes es vol importar. Es mostra un pop-\/up amb el llistat de les possibles respostes que es poden importar. Hi han botons per importar les respostes i un per cancel·lar la operació. 
+
+\Hypertarget{classinterficie_1_1_gestio_respostes_view_a54db519aabc6ebccb92fb65be3dfe391}\index{interficie.GestioRespostesView@{interficie.GestioRespostesView}!initializeUI@{initializeUI}}
+\index{initializeUI@{initializeUI}!interficie.GestioRespostesView@{interficie.GestioRespostesView}}
+\doxysubsubsection{\texorpdfstring{initializeUI()}{initializeUI()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_gestio_respostes_view_a54db519aabc6ebccb92fb65be3dfe391} 
+void interficie.\+Gestio\+Respostes\+View.\+initialize\+UI (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Genera les diferents seccions de la interfície. 
+
+\Hypertarget{classinterficie_1_1_gestio_respostes_view_ad1ecae49a5bcd83b5eb537f0f5f8f81d}\index{interficie.GestioRespostesView@{interficie.GestioRespostesView}!mostraAlertaError@{mostraAlertaError}}
+\index{mostraAlertaError@{mostraAlertaError}!interficie.GestioRespostesView@{interficie.GestioRespostesView}}
+\doxysubsubsection{\texorpdfstring{mostraAlertaError()}{mostraAlertaError()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_gestio_respostes_view_ad1ecae49a5bcd83b5eb537f0f5f8f81d} 
+void interficie.\+Gestio\+Respostes\+View.\+mostra\+Alerta\+Error (\begin{DoxyParamCaption}\item[{String}]{titol}{, }\item[{String}]{missatge}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Mostra un pop-\/up d\textquotesingle{}error. L\textquotesingle{}usuari no pot fer res més que acceptar l\textquotesingle{}error. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em titol} & Títol de l\textquotesingle{}error. \\
+\hline
+{\em missatge} & Missatge informatiu de l\textquotesingle{}error. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPostcond}{Postcondició}
+L\textquotesingle{}usuari queda informat de l\textquotesingle{}estat actual de l\textquotesingle{}aplicació. 
+\end{DoxyPostcond}
+\Hypertarget{classinterficie_1_1_gestio_respostes_view_a22ff39937bddbae7e9b484776a3e871a}\index{interficie.GestioRespostesView@{interficie.GestioRespostesView}!navigateToAnalisiView@{navigateToAnalisiView}}
+\index{navigateToAnalisiView@{navigateToAnalisiView}!interficie.GestioRespostesView@{interficie.GestioRespostesView}}
+\doxysubsubsection{\texorpdfstring{navigateToAnalisiView()}{navigateToAnalisiView()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_gestio_respostes_view_a22ff39937bddbae7e9b484776a3e871a} 
+void interficie.\+Gestio\+Respostes\+View.\+navigate\+To\+Analisi\+View (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Canvia a la vista Analisi\+View. Es crida quan l\textquotesingle{}usuari prem el botó inferior Anàlisi. 
+
+\begin{DoxyPostcond}{Postcondició}
+La vista actual és Analisi\+View. 
+\end{DoxyPostcond}
+\Hypertarget{classinterficie_1_1_gestio_respostes_view_a3b6c8a313fa42b40ff6020bbf3e0eb91}\index{interficie.GestioRespostesView@{interficie.GestioRespostesView}!navigateToGestionarUsuaris@{navigateToGestionarUsuaris}}
+\index{navigateToGestionarUsuaris@{navigateToGestionarUsuaris}!interficie.GestioRespostesView@{interficie.GestioRespostesView}}
+\doxysubsubsection{\texorpdfstring{navigateToGestionarUsuaris()}{navigateToGestionarUsuaris()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_gestio_respostes_view_a3b6c8a313fa42b40ff6020bbf3e0eb91} 
+void interficie.\+Gestio\+Respostes\+View.\+navigate\+To\+Gestionar\+Usuaris (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Navega a la vista de gestió d\textquotesingle{}usuaris (només Admin) 
+
+\begin{DoxyPostcond}{Postcondició}
+La vista actual és \doxylink{classinterficie_1_1_gestionar_usuaris_view}{Gestionar\+Usuaris\+View} 
+\end{DoxyPostcond}
+\Hypertarget{classinterficie_1_1_gestio_respostes_view_a7b51ae8a0b7eb02743c730d92b252138}\index{interficie.GestioRespostesView@{interficie.GestioRespostesView}!navigateToLogin@{navigateToLogin}}
+\index{navigateToLogin@{navigateToLogin}!interficie.GestioRespostesView@{interficie.GestioRespostesView}}
+\doxysubsubsection{\texorpdfstring{navigateToLogin()}{navigateToLogin()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_gestio_respostes_view_a7b51ae8a0b7eb02743c730d92b252138} 
+void interficie.\+Gestio\+Respostes\+View.\+navigate\+To\+Login (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Canvia a la vista \doxylink{classinterficie_1_1_login_view}{Login\+View} Es crida quan l\textquotesingle{}usuari actual fa logout. 
+
+\begin{DoxyPostcond}{Postcondició}
+La vista actual és \doxylink{classinterficie_1_1_login_view}{Login\+View}. 
+\end{DoxyPostcond}
+\Hypertarget{classinterficie_1_1_gestio_respostes_view_a2c5ec9feee9edf14a61668cc4ce31c8b}\index{interficie.GestioRespostesView@{interficie.GestioRespostesView}!navigateToMainPage@{navigateToMainPage}}
+\index{navigateToMainPage@{navigateToMainPage}!interficie.GestioRespostesView@{interficie.GestioRespostesView}}
+\doxysubsubsection{\texorpdfstring{navigateToMainPage()}{navigateToMainPage()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_gestio_respostes_view_a2c5ec9feee9edf14a61668cc4ce31c8b} 
+void interficie.\+Gestio\+Respostes\+View.\+navigate\+To\+Main\+Page (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Canvia a la vista \doxylink{classinterficie_1_1_main_page}{Main\+Page}. Es crida quan l\textquotesingle{}usuari prem el botó inferior Enquestes. 
+
+\begin{DoxyPostcond}{Postcondició}
+La vista actual és \doxylink{classinterficie_1_1_main_page}{Main\+Page}. 
+\end{DoxyPostcond}
+\Hypertarget{classinterficie_1_1_gestio_respostes_view_abb1d01aaa5a987c245d8d69257c23ab5}\index{interficie.GestioRespostesView@{interficie.GestioRespostesView}!respondreEnquesta@{respondreEnquesta}}
+\index{respondreEnquesta@{respondreEnquesta}!interficie.GestioRespostesView@{interficie.GestioRespostesView}}
+\doxysubsubsection{\texorpdfstring{respondreEnquesta()}{respondreEnquesta()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_gestio_respostes_view_abb1d01aaa5a987c245d8d69257c23ab5} 
+void interficie.\+Gestio\+Respostes\+View.\+respondre\+Enquesta (\begin{DoxyParamCaption}\item[{String}]{eq}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Canvia a la vista \doxylink{classinterficie_1_1_respondre_view}{Respondre\+View}. Es crida quan l\textquotesingle{}usuari prem el botó Respondre Enquesta. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em eq} & Nom de l\textquotesingle{}enquesta que es vol respondre \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+{\ttfamily eq} ha de ser una enquesta vàlida, que l\textquotesingle{}usuari tingui disponible per respondre. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+La vista actual és \doxylink{classinterficie_1_1_creacio_view}{Creacio\+View}. 
+\end{DoxyPostcond}
+
+
+\doxysubsection{Documentació de les Dades Membre}
+\Hypertarget{classinterficie_1_1_gestio_respostes_view_ab7fa4b08257a38c869b550a9be10ef1a}\index{interficie.GestioRespostesView@{interficie.GestioRespostesView}!controladorPresentacio@{controladorPresentacio}}
+\index{controladorPresentacio@{controladorPresentacio}!interficie.GestioRespostesView@{interficie.GestioRespostesView}}
+\doxysubsubsection{\texorpdfstring{controladorPresentacio}{controladorPresentacio}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_gestio_respostes_view_ab7fa4b08257a38c869b550a9be10ef1a} 
+\mbox{\hyperlink{classcontroladors_1_1_controlador_presentacio}{Controlador\+Presentacio}} interficie.\+Gestio\+Respostes\+View.\+controlador\+Presentacio\hspace{0.3cm}{\ttfamily [private]}}
+
+Instància del controlador de Presentació. \Hypertarget{classinterficie_1_1_gestio_respostes_view_ae17664e0acb73d4ad69aa24899912b32}\index{interficie.GestioRespostesView@{interficie.GestioRespostesView}!sessionManager@{sessionManager}}
+\index{sessionManager@{sessionManager}!interficie.GestioRespostesView@{interficie.GestioRespostesView}}
+\doxysubsubsection{\texorpdfstring{sessionManager}{sessionManager}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_gestio_respostes_view_ae17664e0acb73d4ad69aa24899912b32} 
+\mbox{\hyperlink{classinterficie_1_1_session_manager}{Session\+Manager}} interficie.\+Gestio\+Respostes\+View.\+session\+Manager\hspace{0.3cm}{\ttfamily [private]}}
+
+Instància del gestor de sessió. 
+
+La documentació d\textquotesingle{}aquesta classe es va generar a partir del següent fitxer\+:\begin{DoxyCompactItemize}
+\item 
+C\+:/\+Users/mario/\+Documents/uni/prop/subgrup-\/prop33.\+2/\+FONTS/main/interficie/\mbox{\hyperlink{_gestio_respostes_view_8java}{Gestio\+Respostes\+View.\+java}}\end{DoxyCompactItemize}

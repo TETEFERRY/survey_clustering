@@ -1,0 +1,225 @@
+\doxysection{Referència de la Classe classes.\+cluster.\+Cluster}
+\hypertarget{classclasses_1_1cluster_1_1_cluster}{}\label{classclasses_1_1cluster_1_1_cluster}\index{classes.cluster.Cluster@{classes.cluster.Cluster}}
+
+
+Representació d\textquotesingle{}un cluster.  
+
+
+
+
+Diagrama de col·laboració per a classes.\+cluster.\+Cluster\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classclasses_1_1cluster_1_1_cluster__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Mètodes públics}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classclasses_1_1cluster_1_1_cluster_a6b5756df642a67fdeb3d8d8f85e431a2}{Cluster}} (int ID, \mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} centre, Array\+List$<$ \mbox{\hyperlink{classclasses_1_1pregunta_1_1_pregunta}{Pregunta}} $>$ \mbox{\hyperlink{classclasses_1_1cluster_1_1_cluster_a56497c0d414b795485412d0cd5c2cf0a}{preguntes}})
+\begin{DoxyCompactList}\small\item\em Constructor principal del cluster. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classclasses_1_1cluster_1_1_cluster_a598f07fb488aa338013fce1dbd325030}{netejar\+Respostes}} ()
+\begin{DoxyCompactList}\small\item\em Buida els punts del cluster. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classclasses_1_1cluster_1_1_cluster_a563b4735c0dcdc04d97939a7a7034cbd}{afegir\+Resposta\+Usuari}} (\mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} r)
+\begin{DoxyCompactList}\small\item\em Afegeix la resposta r a la llista de respostes d. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classclasses_1_1cluster_1_1_cluster_a53b64c4e43ae97b302882d4975ea5e85}{establir\+Centroide}} (\mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} centre)
+\begin{DoxyCompactList}\small\item\em Estableix un nou centroide. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} \mbox{\hyperlink{classclasses_1_1cluster_1_1_cluster_ac800a987bc042edd1ab6a73bd3e19b1b}{calcular\+Centroide\+Respostes}} ()
+\begin{DoxyCompactList}\small\item\em Calcula el nou centroide d\textquotesingle{}un cluster segons els seus punts. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classclasses_1_1cluster_1_1_cluster_a1bf4a66fb4ac077909b3cb93c47aa402}{get\+Id}} ()
+\begin{DoxyCompactList}\small\item\em Obté l\textquotesingle{}identificador del cluster. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} \mbox{\hyperlink{classclasses_1_1cluster_1_1_cluster_ac59313fef08e0c5cf6e6370f474cd3e2}{get\+Centroide}} ()
+\begin{DoxyCompactList}\small\item\em Obté el centroide del cluster. \end{DoxyCompactList}\item 
+Array\+List$<$ \mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} $>$ \mbox{\hyperlink{classclasses_1_1cluster_1_1_cluster_a24cec786864d8ab7e6795673867b4be3}{obtenir\+Respostes}} ()
+\begin{DoxyCompactList}\small\item\em Obté els punts del cluster. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Atributs Privats}
+\begin{DoxyCompactItemize}
+\item 
+int \mbox{\hyperlink{classclasses_1_1cluster_1_1_cluster_a06c01644d82f99c1b732200bf743ab7a}{id}}
+\item 
+\mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} \mbox{\hyperlink{classclasses_1_1cluster_1_1_cluster_a62f264a74638f8fe1afb85a843ea9cff}{centroide}}
+\item 
+Array\+List$<$ \mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} $>$ \mbox{\hyperlink{classclasses_1_1cluster_1_1_cluster_adbc70566635f1d51ca2734f08757ee83}{punts}}
+\item 
+Array\+List$<$ \mbox{\hyperlink{classclasses_1_1pregunta_1_1_pregunta}{Pregunta}} $>$ \mbox{\hyperlink{classclasses_1_1cluster_1_1_cluster_a56497c0d414b795485412d0cd5c2cf0a}{preguntes}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Descripció Detallada}
+Representació d\textquotesingle{}un cluster. 
+
+\begin{DoxyAuthor}{Autor}
+Pol Parera 
+\end{DoxyAuthor}
+
+
+\doxysubsection{Documentació del Constructor i el Destructor}
+\Hypertarget{classclasses_1_1cluster_1_1_cluster_a6b5756df642a67fdeb3d8d8f85e431a2}\index{classes.cluster.Cluster@{classes.cluster.Cluster}!Cluster@{Cluster}}
+\index{Cluster@{Cluster}!classes.cluster.Cluster@{classes.cluster.Cluster}}
+\doxysubsubsection{\texorpdfstring{Cluster()}{Cluster()}}
+{\footnotesize\ttfamily \label{classclasses_1_1cluster_1_1_cluster_a6b5756df642a67fdeb3d8d8f85e431a2} 
+classes.\+cluster.\+Cluster.\+Cluster (\begin{DoxyParamCaption}\item[{int}]{ID}{, }\item[{\mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}}}]{centre}{, }\item[{Array\+List$<$ \mbox{\hyperlink{classclasses_1_1pregunta_1_1_pregunta}{Pregunta}} $>$}]{preguntes}{}\end{DoxyParamCaption})}
+
+
+
+Constructor principal del cluster. 
+
+Inicialitza el cluster amb un identificador i un centre.
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em ID} & Identificador del cluster. \\
+\hline
+{\em centre} & Punt central del cluster.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+centre != null i preguntes != null. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+\doxylink{classclasses_1_1cluster_1_1_cluster}{Cluster} inicialitzat amb identificador i centre. 
+\end{DoxyPostcond}
+
+
+\doxysubsection{Documentació de les Funcions Membre}
+\Hypertarget{classclasses_1_1cluster_1_1_cluster_a563b4735c0dcdc04d97939a7a7034cbd}\index{classes.cluster.Cluster@{classes.cluster.Cluster}!afegirRespostaUsuari@{afegirRespostaUsuari}}
+\index{afegirRespostaUsuari@{afegirRespostaUsuari}!classes.cluster.Cluster@{classes.cluster.Cluster}}
+\doxysubsubsection{\texorpdfstring{afegirRespostaUsuari()}{afegirRespostaUsuari()}}
+{\footnotesize\ttfamily \label{classclasses_1_1cluster_1_1_cluster_a563b4735c0dcdc04d97939a7a7034cbd} 
+void classes.\+cluster.\+Cluster.\+afegir\+Resposta\+Usuari (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}}}]{r}{}\end{DoxyParamCaption})}
+
+
+
+Afegeix la resposta r a la llista de respostes d. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em r} & Resposta d\textquotesingle{}un usuari a l\textquotesingle{}enquesta.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+r != null 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+S\textquotesingle{}ha afegit la resposta de l\textquotesingle{}usuari al cluster. 
+\end{DoxyPostcond}
+\Hypertarget{classclasses_1_1cluster_1_1_cluster_ac800a987bc042edd1ab6a73bd3e19b1b}\index{classes.cluster.Cluster@{classes.cluster.Cluster}!calcularCentroideRespostes@{calcularCentroideRespostes}}
+\index{calcularCentroideRespostes@{calcularCentroideRespostes}!classes.cluster.Cluster@{classes.cluster.Cluster}}
+\doxysubsubsection{\texorpdfstring{calcularCentroideRespostes()}{calcularCentroideRespostes()}}
+{\footnotesize\ttfamily \label{classclasses_1_1cluster_1_1_cluster_ac800a987bc042edd1ab6a73bd3e19b1b} 
+\mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} classes.\+cluster.\+Cluster.\+calcular\+Centroide\+Respostes (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Calcula el nou centroide d\textquotesingle{}un cluster segons els seus punts. 
+
+\begin{DoxyReturn}{Retorna}
+El nou centroide del cluster. 
+\end{DoxyReturn}
+\Hypertarget{classclasses_1_1cluster_1_1_cluster_a53b64c4e43ae97b302882d4975ea5e85}\index{classes.cluster.Cluster@{classes.cluster.Cluster}!establirCentroide@{establirCentroide}}
+\index{establirCentroide@{establirCentroide}!classes.cluster.Cluster@{classes.cluster.Cluster}}
+\doxysubsubsection{\texorpdfstring{establirCentroide()}{establirCentroide()}}
+{\footnotesize\ttfamily \label{classclasses_1_1cluster_1_1_cluster_a53b64c4e43ae97b302882d4975ea5e85} 
+void classes.\+cluster.\+Cluster.\+establir\+Centroide (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}}}]{centre}{}\end{DoxyParamCaption})}
+
+
+
+Estableix un nou centroide. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em centre} & Nou centre del cluster.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+centre != null 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+centre és el centroide del cluster. 
+\end{DoxyPostcond}
+\Hypertarget{classclasses_1_1cluster_1_1_cluster_ac59313fef08e0c5cf6e6370f474cd3e2}\index{classes.cluster.Cluster@{classes.cluster.Cluster}!getCentroide@{getCentroide}}
+\index{getCentroide@{getCentroide}!classes.cluster.Cluster@{classes.cluster.Cluster}}
+\doxysubsubsection{\texorpdfstring{getCentroide()}{getCentroide()}}
+{\footnotesize\ttfamily \label{classclasses_1_1cluster_1_1_cluster_ac59313fef08e0c5cf6e6370f474cd3e2} 
+\mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} classes.\+cluster.\+Cluster.\+get\+Centroide (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Obté el centroide del cluster. 
+
+\begin{DoxyReturn}{Retorna}
+El centroide del cluster. 
+\end{DoxyReturn}
+\Hypertarget{classclasses_1_1cluster_1_1_cluster_a1bf4a66fb4ac077909b3cb93c47aa402}\index{classes.cluster.Cluster@{classes.cluster.Cluster}!getId@{getId}}
+\index{getId@{getId}!classes.cluster.Cluster@{classes.cluster.Cluster}}
+\doxysubsubsection{\texorpdfstring{getId()}{getId()}}
+{\footnotesize\ttfamily \label{classclasses_1_1cluster_1_1_cluster_a1bf4a66fb4ac077909b3cb93c47aa402} 
+int classes.\+cluster.\+Cluster.\+get\+Id (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Obté l\textquotesingle{}identificador del cluster. 
+
+\begin{DoxyReturn}{Retorna}
+L\textquotesingle{}identificador del cluster. 
+\end{DoxyReturn}
+\Hypertarget{classclasses_1_1cluster_1_1_cluster_a598f07fb488aa338013fce1dbd325030}\index{classes.cluster.Cluster@{classes.cluster.Cluster}!netejarRespostes@{netejarRespostes}}
+\index{netejarRespostes@{netejarRespostes}!classes.cluster.Cluster@{classes.cluster.Cluster}}
+\doxysubsubsection{\texorpdfstring{netejarRespostes()}{netejarRespostes()}}
+{\footnotesize\ttfamily \label{classclasses_1_1cluster_1_1_cluster_a598f07fb488aa338013fce1dbd325030} 
+void classes.\+cluster.\+Cluster.\+netejar\+Respostes (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Buida els punts del cluster. 
+
+\begin{DoxyPostcond}{Postcondició}
+La llista de respostes d\textquotesingle{}usuari del cluster és buida. 
+\end{DoxyPostcond}
+\Hypertarget{classclasses_1_1cluster_1_1_cluster_a24cec786864d8ab7e6795673867b4be3}\index{classes.cluster.Cluster@{classes.cluster.Cluster}!obtenirRespostes@{obtenirRespostes}}
+\index{obtenirRespostes@{obtenirRespostes}!classes.cluster.Cluster@{classes.cluster.Cluster}}
+\doxysubsubsection{\texorpdfstring{obtenirRespostes()}{obtenirRespostes()}}
+{\footnotesize\ttfamily \label{classclasses_1_1cluster_1_1_cluster_a24cec786864d8ab7e6795673867b4be3} 
+Array\+List$<$ \mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} $>$ classes.\+cluster.\+Cluster.\+obtenir\+Respostes (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Obté els punts del cluster. 
+
+\begin{DoxyReturn}{Retorna}
+Els punts del cluster. 
+\end{DoxyReturn}
+
+
+\doxysubsection{Documentació de les Dades Membre}
+\Hypertarget{classclasses_1_1cluster_1_1_cluster_a62f264a74638f8fe1afb85a843ea9cff}\index{classes.cluster.Cluster@{classes.cluster.Cluster}!centroide@{centroide}}
+\index{centroide@{centroide}!classes.cluster.Cluster@{classes.cluster.Cluster}}
+\doxysubsubsection{\texorpdfstring{centroide}{centroide}}
+{\footnotesize\ttfamily \label{classclasses_1_1cluster_1_1_cluster_a62f264a74638f8fe1afb85a843ea9cff} 
+\mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} classes.\+cluster.\+Cluster.\+centroide\hspace{0.3cm}{\ttfamily [private]}}
+
+Centre del cluster \Hypertarget{classclasses_1_1cluster_1_1_cluster_a06c01644d82f99c1b732200bf743ab7a}\index{classes.cluster.Cluster@{classes.cluster.Cluster}!id@{id}}
+\index{id@{id}!classes.cluster.Cluster@{classes.cluster.Cluster}}
+\doxysubsubsection{\texorpdfstring{id}{id}}
+{\footnotesize\ttfamily \label{classclasses_1_1cluster_1_1_cluster_a06c01644d82f99c1b732200bf743ab7a} 
+int classes.\+cluster.\+Cluster.\+id\hspace{0.3cm}{\ttfamily [private]}}
+
+Identificador d\textquotesingle{}un cluster \Hypertarget{classclasses_1_1cluster_1_1_cluster_a56497c0d414b795485412d0cd5c2cf0a}\index{classes.cluster.Cluster@{classes.cluster.Cluster}!preguntes@{preguntes}}
+\index{preguntes@{preguntes}!classes.cluster.Cluster@{classes.cluster.Cluster}}
+\doxysubsubsection{\texorpdfstring{preguntes}{preguntes}}
+{\footnotesize\ttfamily \label{classclasses_1_1cluster_1_1_cluster_a56497c0d414b795485412d0cd5c2cf0a} 
+Array\+List$<$\mbox{\hyperlink{classclasses_1_1pregunta_1_1_pregunta}{Pregunta}}$>$ classes.\+cluster.\+Cluster.\+preguntes\hspace{0.3cm}{\ttfamily [private]}}
+
+Llista de les preguntes \Hypertarget{classclasses_1_1cluster_1_1_cluster_adbc70566635f1d51ca2734f08757ee83}\index{classes.cluster.Cluster@{classes.cluster.Cluster}!punts@{punts}}
+\index{punts@{punts}!classes.cluster.Cluster@{classes.cluster.Cluster}}
+\doxysubsubsection{\texorpdfstring{punts}{punts}}
+{\footnotesize\ttfamily \label{classclasses_1_1cluster_1_1_cluster_adbc70566635f1d51ca2734f08757ee83} 
+Array\+List$<$\mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}}$>$ classes.\+cluster.\+Cluster.\+punts\hspace{0.3cm}{\ttfamily [private]}}
+
+Conjunt de punts dins del cluster 
+
+La documentació d\textquotesingle{}aquesta classe es va generar a partir del següent fitxer\+:\begin{DoxyCompactItemize}
+\item 
+C\+:/\+Users/mario/\+Documents/uni/prop/subgrup-\/prop33.\+2/\+FONTS/main/classes/cluster/\mbox{\hyperlink{_cluster_8java}{Cluster.\+java}}\end{DoxyCompactItemize}

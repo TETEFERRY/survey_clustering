@@ -1,0 +1,22 @@
+================================================================================
+DIRECTORI CLUSTER
+================================================================================
+
+Aquest directori conte la classe que representa un cluster.
+
+FITXER:
+
+  Cluster.java
+    Representacio d'un cluster generat per l'algoritme de clustering.
+    
+    Atributs principals:
+    - Centroide: Punt central del cluster
+    - Membres: Llista d'usuaris que pertanyen al cluster
+    - Identificador del cluster
+    
+    Funcionalitats:
+    - Calcul de distancies entre punts i el centroide
+    - Gestio de membres del cluster
+    - Actualitzacio del centroide
+
+================================================================================

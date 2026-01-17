@@ -1,0 +1,29 @@
+================================================================================
+DIRECTORI PERSISTENCIA
+================================================================================
+
+Aquest directori conte la classe principal de persistencia de dades.
+
+FITXER:
+
+  Persistencia.java
+    Gestio de persistencia de dades en fitxers CSV.
+    
+    Funcionalitats:
+    - Lectura de fitxers CSV (enquestes, respostes, usuaris)
+    - Escriptura de fitxers CSV
+    - Gestio de rutes de fitxers
+    - Validacio de format CSV
+    - Conversio entre objectes i format CSV
+    
+    Fitxers gestionats:
+    - usuaris.csv: Base de dades d'usuaris
+    - [titol].csv: Enquestes
+    - [titol]_respostes.csv: Respostes a enquestes
+
+NOTES:
+  - Utilitza ';' com a separador de columnes
+  - Els fitxers es guarden a EXE/DATA/
+  - Gestiona errors de lectura/escriptura
+
+================================================================================

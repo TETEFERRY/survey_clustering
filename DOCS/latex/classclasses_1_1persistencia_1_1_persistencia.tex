@@ -1,0 +1,372 @@
+\doxysection{Referència de la Classe classes.\+persistencia.\+Persistencia}
+\hypertarget{classclasses_1_1persistencia_1_1_persistencia}{}\label{classclasses_1_1persistencia_1_1_persistencia}\index{classes.persistencia.Persistencia@{classes.persistencia.Persistencia}}
+
+
+\doxylink{classclasses_1_1persistencia_1_1_persistencia}{Persistencia} (Singleton)  
+
+
+
+
+Diagrama de col·laboració per a classes.\+persistencia.\+Persistencia\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=269pt]{classclasses_1_1persistencia_1_1_persistencia__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Mètodes públics}
+\begin{DoxyCompactItemize}
+\item 
+String \mbox{\hyperlink{classclasses_1_1persistencia_1_1_persistencia_ae79e8400a79fc5b1e30458ce390ec169}{importar\+Enquesta}} (String id)
+\begin{DoxyCompactList}\small\item\em retorna en forma de string l\textquotesingle{}enquesta guardada en exportades. \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classclasses_1_1persistencia_1_1_persistencia_a22a177408446a664ae93d2593ed9b7d7}{importar\+Respostes}} (String id)
+\begin{DoxyCompactList}\small\item\em retorna en forma de string les respostes a l\textquotesingle{}enquesta guardades en exportades. \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classclasses_1_1persistencia_1_1_persistencia_a152be1beca7504bee76b6fe24c60a78c}{importar\+Users}} ()
+\begin{DoxyCompactList}\small\item\em retorna una string amb els usuaris registrats. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classclasses_1_1persistencia_1_1_persistencia_a9b37e3a849947dd5d1446f17938f8eba}{exportar\+Enquesta}} (String id, String enquesta)
+\begin{DoxyCompactList}\small\item\em guarda l\textquotesingle{}enquesta en forma de string. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classclasses_1_1persistencia_1_1_persistencia_ad4a359b544d866cdeb9b32a72d8b70a3}{exportar\+Respostes}} (String id, String resposta)
+\begin{DoxyCompactList}\small\item\em guarda les respostes en forma de string. \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classclasses_1_1persistencia_1_1_persistencia_a437ec6973c9247480254157c5e85578a}{load\+Enquesta}} (String id, String user)
+\begin{DoxyCompactList}\small\item\em retorna una String amb el contingut de l\textquotesingle{}enquesta guardada id a la carpeta del usuari user. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classclasses_1_1persistencia_1_1_persistencia_a33e43e52818fb28b20f29ded2f2246b6}{guardar\+Usuaris}} (String file)
+\begin{DoxyCompactList}\small\item\em guarda la string rebuda per parametre al arxiu de usuaris registrats. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classclasses_1_1persistencia_1_1_persistencia_a0e833afd41bf04855e754e78b3c4c7ce}{guardar\+Como\+Enquesta}} (String user, String id, String enquesta)
+\begin{DoxyCompactList}\small\item\em guarda en String el contingut de l\textquotesingle{}enquesta id a la carpeta del usuari user. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classclasses_1_1persistencia_1_1_persistencia_a75b8354cc22d1275489a209058ec3255}{guardar\+Como\+Respostes}} (String id, String respostes)
+\begin{DoxyCompactList}\small\item\em guarda en String el contingut de les respostes a l\textquotesingle{}enquesta id. \end{DoxyCompactList}\item 
+String\mbox{[}$\,$\mbox{]} \mbox{\hyperlink{classclasses_1_1persistencia_1_1_persistencia_aee3572e928f05ee6dacf3a5a701b0381}{enquestes\+Possibles\+Importables}} ()
+\begin{DoxyCompactList}\small\item\em retorna una String amb totes les enquestes dins de la carpeta exportades. \end{DoxyCompactList}\item 
+String\mbox{[}$\,$\mbox{]} \mbox{\hyperlink{classclasses_1_1persistencia_1_1_persistencia_a860fc235b33f54c87cd3f2845b3f84c2}{respostes\+Possibles\+Importables}} ()
+\begin{DoxyCompactList}\small\item\em retorna una String amb totes les respostes dins de la carpeta exportades. \end{DoxyCompactList}\item 
+String\mbox{[}$\,$\mbox{]} \mbox{\hyperlink{classclasses_1_1persistencia_1_1_persistencia_aa064ba5af2b25e5052b8221dae0c2ba9}{enquestes\+Usuari}} (String user)
+\begin{DoxyCompactList}\small\item\em retorna una String amb les enquestes dins la carpeta de usuari. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classclasses_1_1persistencia_1_1_persistencia_ae8c066bf858288ce2ff057e2954263e9}{borrar\+Enquesta}} (String id, String user)
+\begin{DoxyCompactList}\small\item\em borra l\textquotesingle{}enquesta de un usuari. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classclasses_1_1persistencia_1_1_persistencia_af6e1d3f6789774ff1e2ef987e9d5045c}{borrar\+Usuari}} (String id)
+\begin{DoxyCompactList}\small\item\em borra la carpeta i les enquestes del usuari, també borra totes les respotes que hagi fet a cualsevol enquesta. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classclasses_1_1persistencia_1_1_persistencia_a9997cf42864eb1e4dc14874dd91f6f0b}{crea\+Carpeta\+Usuari}} (String id)
+\begin{DoxyCompactList}\small\item\em crea una nova carpeta d\textquotesingle{}usuari. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Mètodes Públics Estàtics}
+\begin{DoxyCompactItemize}
+\item 
+static \mbox{\hyperlink{classclasses_1_1persistencia_1_1_persistencia}{Persistencia}} \mbox{\hyperlink{classclasses_1_1persistencia_1_1_persistencia_afa9e985190da74071ed84fec182e2811}{get\+Instance}} ()
+\begin{DoxyCompactList}\small\item\em Obté l\textquotesingle{}única instància de la classe \doxylink{classclasses_1_1persistencia_1_1_persistencia}{Persistencia}. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Mètodes Privats}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classclasses_1_1persistencia_1_1_persistencia_aa5ca732c4038f05d1a53f435a2bab101}{Persistencia}} ()
+\begin{DoxyCompactList}\small\item\em Constructora privada per evitar instanciació externa. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Atributs Privats Estàtics}
+\begin{DoxyCompactItemize}
+\item 
+static \mbox{\hyperlink{classclasses_1_1persistencia_1_1_persistencia}{Persistencia}} \mbox{\hyperlink{classclasses_1_1persistencia_1_1_persistencia_ad6d8173fd00bb72dd87c14943c6258e3}{p}} = null
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Descripció Detallada}
+\doxylink{classclasses_1_1persistencia_1_1_persistencia}{Persistencia} (Singleton) 
+
+\begin{DoxyVerb}   Guarda o llegeix de memoria els fixers que contenen les dades que utilitza el programa.
+\end{DoxyVerb}
+ \begin{DoxyAuthor}{Autor}
+Mario Cid 
+\end{DoxyAuthor}
+
+
+\doxysubsection{Documentació del Constructor i el Destructor}
+\Hypertarget{classclasses_1_1persistencia_1_1_persistencia_aa5ca732c4038f05d1a53f435a2bab101}\index{classes.persistencia.Persistencia@{classes.persistencia.Persistencia}!Persistencia@{Persistencia}}
+\index{Persistencia@{Persistencia}!classes.persistencia.Persistencia@{classes.persistencia.Persistencia}}
+\doxysubsubsection{\texorpdfstring{Persistencia()}{Persistencia()}}
+{\footnotesize\ttfamily \label{classclasses_1_1persistencia_1_1_persistencia_aa5ca732c4038f05d1a53f435a2bab101} 
+classes.\+persistencia.\+Persistencia.\+Persistencia (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Constructora privada per evitar instanciació externa. 
+
+
+
+\doxysubsection{Documentació de les Funcions Membre}
+\Hypertarget{classclasses_1_1persistencia_1_1_persistencia_ae8c066bf858288ce2ff057e2954263e9}\index{classes.persistencia.Persistencia@{classes.persistencia.Persistencia}!borrarEnquesta@{borrarEnquesta}}
+\index{borrarEnquesta@{borrarEnquesta}!classes.persistencia.Persistencia@{classes.persistencia.Persistencia}}
+\doxysubsubsection{\texorpdfstring{borrarEnquesta()}{borrarEnquesta()}}
+{\footnotesize\ttfamily \label{classclasses_1_1persistencia_1_1_persistencia_ae8c066bf858288ce2ff057e2954263e9} 
+void classes.\+persistencia.\+Persistencia.\+borrar\+Enquesta (\begin{DoxyParamCaption}\item[{String}]{id}{, }\item[{String}]{user}{}\end{DoxyParamCaption})}
+
+
+
+borra l\textquotesingle{}enquesta de un usuari. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em id} & Nom de l\textquotesingle{}enquesta a borrar. \\
+\hline
+{\em user} & usuari que té la enquesta. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPostcond}{Postcondició}
+ja no existeix l\textquotesingle{}arxiu de l\textquotesingle{}enquesta. 
+\end{DoxyPostcond}
+\Hypertarget{classclasses_1_1persistencia_1_1_persistencia_af6e1d3f6789774ff1e2ef987e9d5045c}\index{classes.persistencia.Persistencia@{classes.persistencia.Persistencia}!borrarUsuari@{borrarUsuari}}
+\index{borrarUsuari@{borrarUsuari}!classes.persistencia.Persistencia@{classes.persistencia.Persistencia}}
+\doxysubsubsection{\texorpdfstring{borrarUsuari()}{borrarUsuari()}}
+{\footnotesize\ttfamily \label{classclasses_1_1persistencia_1_1_persistencia_af6e1d3f6789774ff1e2ef987e9d5045c} 
+void classes.\+persistencia.\+Persistencia.\+borrar\+Usuari (\begin{DoxyParamCaption}\item[{String}]{id}{}\end{DoxyParamCaption})}
+
+
+
+borra la carpeta i les enquestes del usuari, també borra totes les respotes que hagi fet a cualsevol enquesta. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em id} & Nom del usuari a borrar. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPostcond}{Postcondició}
+ja no existeix existencia de l\textquotesingle{}usuari en els arxius. 
+\end{DoxyPostcond}
+\Hypertarget{classclasses_1_1persistencia_1_1_persistencia_a9997cf42864eb1e4dc14874dd91f6f0b}\index{classes.persistencia.Persistencia@{classes.persistencia.Persistencia}!creaCarpetaUsuari@{creaCarpetaUsuari}}
+\index{creaCarpetaUsuari@{creaCarpetaUsuari}!classes.persistencia.Persistencia@{classes.persistencia.Persistencia}}
+\doxysubsubsection{\texorpdfstring{creaCarpetaUsuari()}{creaCarpetaUsuari()}}
+{\footnotesize\ttfamily \label{classclasses_1_1persistencia_1_1_persistencia_a9997cf42864eb1e4dc14874dd91f6f0b} 
+void classes.\+persistencia.\+Persistencia.\+crea\+Carpeta\+Usuari (\begin{DoxyParamCaption}\item[{String}]{id}{}\end{DoxyParamCaption})}
+
+
+
+crea una nova carpeta d\textquotesingle{}usuari. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em id} & Nom de la carpeta d\textquotesingle{}usuari a crear. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPostcond}{Postcondició}
+existeix una carpeta d\textquotesingle{}usuari de nom id. 
+\end{DoxyPostcond}
+\Hypertarget{classclasses_1_1persistencia_1_1_persistencia_aee3572e928f05ee6dacf3a5a701b0381}\index{classes.persistencia.Persistencia@{classes.persistencia.Persistencia}!enquestesPossiblesImportables@{enquestesPossiblesImportables}}
+\index{enquestesPossiblesImportables@{enquestesPossiblesImportables}!classes.persistencia.Persistencia@{classes.persistencia.Persistencia}}
+\doxysubsubsection{\texorpdfstring{enquestesPossiblesImportables()}{enquestesPossiblesImportables()}}
+{\footnotesize\ttfamily \label{classclasses_1_1persistencia_1_1_persistencia_aee3572e928f05ee6dacf3a5a701b0381} 
+String\mbox{[}$\,$\mbox{]} classes.\+persistencia.\+Persistencia.\+enquestes\+Possibles\+Importables (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+retorna una String amb totes les enquestes dins de la carpeta exportades. 
+
+\Hypertarget{classclasses_1_1persistencia_1_1_persistencia_aa064ba5af2b25e5052b8221dae0c2ba9}\index{classes.persistencia.Persistencia@{classes.persistencia.Persistencia}!enquestesUsuari@{enquestesUsuari}}
+\index{enquestesUsuari@{enquestesUsuari}!classes.persistencia.Persistencia@{classes.persistencia.Persistencia}}
+\doxysubsubsection{\texorpdfstring{enquestesUsuari()}{enquestesUsuari()}}
+{\footnotesize\ttfamily \label{classclasses_1_1persistencia_1_1_persistencia_aa064ba5af2b25e5052b8221dae0c2ba9} 
+String\mbox{[}$\,$\mbox{]} classes.\+persistencia.\+Persistencia.\+enquestes\+Usuari (\begin{DoxyParamCaption}\item[{String}]{user}{}\end{DoxyParamCaption})}
+
+
+
+retorna una String amb les enquestes dins la carpeta de usuari. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em user} & Usuari a consultar enquestes \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classclasses_1_1persistencia_1_1_persistencia_a9b37e3a849947dd5d1446f17938f8eba}\index{classes.persistencia.Persistencia@{classes.persistencia.Persistencia}!exportarEnquesta@{exportarEnquesta}}
+\index{exportarEnquesta@{exportarEnquesta}!classes.persistencia.Persistencia@{classes.persistencia.Persistencia}}
+\doxysubsubsection{\texorpdfstring{exportarEnquesta()}{exportarEnquesta()}}
+{\footnotesize\ttfamily \label{classclasses_1_1persistencia_1_1_persistencia_a9b37e3a849947dd5d1446f17938f8eba} 
+void classes.\+persistencia.\+Persistencia.\+exportar\+Enquesta (\begin{DoxyParamCaption}\item[{String}]{id}{, }\item[{String}]{enquesta}{}\end{DoxyParamCaption})}
+
+
+
+guarda l\textquotesingle{}enquesta en forma de string. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em id} & Nom de l\textquotesingle{}enquesta a exportar. \\
+\hline
+{\em enquesta} & Contingut a exportar. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPostcond}{Postcondició}
+L\textquotesingle{}arxiu de nom id.\+csv en exportades té la enquesta en forma de String. 
+\end{DoxyPostcond}
+\Hypertarget{classclasses_1_1persistencia_1_1_persistencia_ad4a359b544d866cdeb9b32a72d8b70a3}\index{classes.persistencia.Persistencia@{classes.persistencia.Persistencia}!exportarRespostes@{exportarRespostes}}
+\index{exportarRespostes@{exportarRespostes}!classes.persistencia.Persistencia@{classes.persistencia.Persistencia}}
+\doxysubsubsection{\texorpdfstring{exportarRespostes()}{exportarRespostes()}}
+{\footnotesize\ttfamily \label{classclasses_1_1persistencia_1_1_persistencia_ad4a359b544d866cdeb9b32a72d8b70a3} 
+void classes.\+persistencia.\+Persistencia.\+exportar\+Respostes (\begin{DoxyParamCaption}\item[{String}]{id}{, }\item[{String}]{resposta}{}\end{DoxyParamCaption})}
+
+
+
+guarda les respostes en forma de string. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em id} & Nom de les respostes a exportar. \\
+\hline
+{\em enquesta} & Contingut a exportar. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPostcond}{Postcondició}
+L\textquotesingle{}arxiu de nom id\+\_\+respostes.\+csv en exportades té les respostes en forma de String. 
+\end{DoxyPostcond}
+\Hypertarget{classclasses_1_1persistencia_1_1_persistencia_afa9e985190da74071ed84fec182e2811}\index{classes.persistencia.Persistencia@{classes.persistencia.Persistencia}!getInstance@{getInstance}}
+\index{getInstance@{getInstance}!classes.persistencia.Persistencia@{classes.persistencia.Persistencia}}
+\doxysubsubsection{\texorpdfstring{getInstance()}{getInstance()}}
+{\footnotesize\ttfamily \label{classclasses_1_1persistencia_1_1_persistencia_afa9e985190da74071ed84fec182e2811} 
+static \mbox{\hyperlink{classclasses_1_1persistencia_1_1_persistencia}{Persistencia}} classes.\+persistencia.\+Persistencia.\+get\+Instance (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Obté l\textquotesingle{}única instància de la classe \doxylink{classclasses_1_1persistencia_1_1_persistencia}{Persistencia}. 
+
+\begin{DoxyReturn}{Retorna}
+La instància de la classe \doxylink{classclasses_1_1persistencia_1_1_persistencia}{Persistencia} 
+\end{DoxyReturn}
+\Hypertarget{classclasses_1_1persistencia_1_1_persistencia_a0e833afd41bf04855e754e78b3c4c7ce}\index{classes.persistencia.Persistencia@{classes.persistencia.Persistencia}!guardarComoEnquesta@{guardarComoEnquesta}}
+\index{guardarComoEnquesta@{guardarComoEnquesta}!classes.persistencia.Persistencia@{classes.persistencia.Persistencia}}
+\doxysubsubsection{\texorpdfstring{guardarComoEnquesta()}{guardarComoEnquesta()}}
+{\footnotesize\ttfamily \label{classclasses_1_1persistencia_1_1_persistencia_a0e833afd41bf04855e754e78b3c4c7ce} 
+void classes.\+persistencia.\+Persistencia.\+guardar\+Como\+Enquesta (\begin{DoxyParamCaption}\item[{String}]{user}{, }\item[{String}]{id}{, }\item[{String}]{enquesta}{}\end{DoxyParamCaption})}
+
+
+
+guarda en String el contingut de l\textquotesingle{}enquesta id a la carpeta del usuari user. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em file} & Nom de l\textquotesingle{}enquesta a guardar. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classclasses_1_1persistencia_1_1_persistencia_a75b8354cc22d1275489a209058ec3255}\index{classes.persistencia.Persistencia@{classes.persistencia.Persistencia}!guardarComoRespostes@{guardarComoRespostes}}
+\index{guardarComoRespostes@{guardarComoRespostes}!classes.persistencia.Persistencia@{classes.persistencia.Persistencia}}
+\doxysubsubsection{\texorpdfstring{guardarComoRespostes()}{guardarComoRespostes()}}
+{\footnotesize\ttfamily \label{classclasses_1_1persistencia_1_1_persistencia_a75b8354cc22d1275489a209058ec3255} 
+void classes.\+persistencia.\+Persistencia.\+guardar\+Como\+Respostes (\begin{DoxyParamCaption}\item[{String}]{id}{, }\item[{String}]{respostes}{}\end{DoxyParamCaption})}
+
+
+
+guarda en String el contingut de les respostes a l\textquotesingle{}enquesta id. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em file} & Nom de les respostes a guardar. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classclasses_1_1persistencia_1_1_persistencia_a33e43e52818fb28b20f29ded2f2246b6}\index{classes.persistencia.Persistencia@{classes.persistencia.Persistencia}!guardarUsuaris@{guardarUsuaris}}
+\index{guardarUsuaris@{guardarUsuaris}!classes.persistencia.Persistencia@{classes.persistencia.Persistencia}}
+\doxysubsubsection{\texorpdfstring{guardarUsuaris()}{guardarUsuaris()}}
+{\footnotesize\ttfamily \label{classclasses_1_1persistencia_1_1_persistencia_a33e43e52818fb28b20f29ded2f2246b6} 
+void classes.\+persistencia.\+Persistencia.\+guardar\+Usuaris (\begin{DoxyParamCaption}\item[{String}]{file}{}\end{DoxyParamCaption})}
+
+
+
+guarda la string rebuda per parametre al arxiu de usuaris registrats. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em file} & Llista de usuaris a guardar. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classclasses_1_1persistencia_1_1_persistencia_ae79e8400a79fc5b1e30458ce390ec169}\index{classes.persistencia.Persistencia@{classes.persistencia.Persistencia}!importarEnquesta@{importarEnquesta}}
+\index{importarEnquesta@{importarEnquesta}!classes.persistencia.Persistencia@{classes.persistencia.Persistencia}}
+\doxysubsubsection{\texorpdfstring{importarEnquesta()}{importarEnquesta()}}
+{\footnotesize\ttfamily \label{classclasses_1_1persistencia_1_1_persistencia_ae79e8400a79fc5b1e30458ce390ec169} 
+String classes.\+persistencia.\+Persistencia.\+importar\+Enquesta (\begin{DoxyParamCaption}\item[{String}]{id}{}\end{DoxyParamCaption})}
+
+
+
+retorna en forma de string l\textquotesingle{}enquesta guardada en exportades. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em id} & Nom de l\textquotesingle{}enquesta a importar. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+Existeix enquesta amb nom id 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+String conté el mateix que el arxiu. 
+\end{DoxyPostcond}
+\Hypertarget{classclasses_1_1persistencia_1_1_persistencia_a22a177408446a664ae93d2593ed9b7d7}\index{classes.persistencia.Persistencia@{classes.persistencia.Persistencia}!importarRespostes@{importarRespostes}}
+\index{importarRespostes@{importarRespostes}!classes.persistencia.Persistencia@{classes.persistencia.Persistencia}}
+\doxysubsubsection{\texorpdfstring{importarRespostes()}{importarRespostes()}}
+{\footnotesize\ttfamily \label{classclasses_1_1persistencia_1_1_persistencia_a22a177408446a664ae93d2593ed9b7d7} 
+String classes.\+persistencia.\+Persistencia.\+importar\+Respostes (\begin{DoxyParamCaption}\item[{String}]{id}{}\end{DoxyParamCaption})}
+
+
+
+retorna en forma de string les respostes a l\textquotesingle{}enquesta guardades en exportades. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em id} & Nom de l\textquotesingle{}enquesta a importar les respostes. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+Existeix enquesta amb nom id 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+String conté el mateix que el arxiu. 
+\end{DoxyPostcond}
+\Hypertarget{classclasses_1_1persistencia_1_1_persistencia_a152be1beca7504bee76b6fe24c60a78c}\index{classes.persistencia.Persistencia@{classes.persistencia.Persistencia}!importarUsers@{importarUsers}}
+\index{importarUsers@{importarUsers}!classes.persistencia.Persistencia@{classes.persistencia.Persistencia}}
+\doxysubsubsection{\texorpdfstring{importarUsers()}{importarUsers()}}
+{\footnotesize\ttfamily \label{classclasses_1_1persistencia_1_1_persistencia_a152be1beca7504bee76b6fe24c60a78c} 
+String classes.\+persistencia.\+Persistencia.\+importar\+Users (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+retorna una string amb els usuaris registrats. 
+
+\begin{DoxyPrecond}{Precondició}
+Existeix arxius de usuaris 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+la String retornada conté el mateix que el arxiu. 
+\end{DoxyPostcond}
+\Hypertarget{classclasses_1_1persistencia_1_1_persistencia_a437ec6973c9247480254157c5e85578a}\index{classes.persistencia.Persistencia@{classes.persistencia.Persistencia}!loadEnquesta@{loadEnquesta}}
+\index{loadEnquesta@{loadEnquesta}!classes.persistencia.Persistencia@{classes.persistencia.Persistencia}}
+\doxysubsubsection{\texorpdfstring{loadEnquesta()}{loadEnquesta()}}
+{\footnotesize\ttfamily \label{classclasses_1_1persistencia_1_1_persistencia_a437ec6973c9247480254157c5e85578a} 
+String classes.\+persistencia.\+Persistencia.\+load\+Enquesta (\begin{DoxyParamCaption}\item[{String}]{id}{, }\item[{String}]{user}{}\end{DoxyParamCaption})}
+
+
+
+retorna una String amb el contingut de l\textquotesingle{}enquesta guardada id a la carpeta del usuari user. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em id} & Nom de l\textquotesingle{}enquesta a llegir. \\
+\hline
+{\em user} & usuari que té la enquesta. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPostcond}{Postcondició}
+La Sting retornada té el contingut del arxiu. 
+\end{DoxyPostcond}
+\Hypertarget{classclasses_1_1persistencia_1_1_persistencia_a860fc235b33f54c87cd3f2845b3f84c2}\index{classes.persistencia.Persistencia@{classes.persistencia.Persistencia}!respostesPossiblesImportables@{respostesPossiblesImportables}}
+\index{respostesPossiblesImportables@{respostesPossiblesImportables}!classes.persistencia.Persistencia@{classes.persistencia.Persistencia}}
+\doxysubsubsection{\texorpdfstring{respostesPossiblesImportables()}{respostesPossiblesImportables()}}
+{\footnotesize\ttfamily \label{classclasses_1_1persistencia_1_1_persistencia_a860fc235b33f54c87cd3f2845b3f84c2} 
+String\mbox{[}$\,$\mbox{]} classes.\+persistencia.\+Persistencia.\+respostes\+Possibles\+Importables (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+retorna una String amb totes les respostes dins de la carpeta exportades. 
+
+
+
+\doxysubsection{Documentació de les Dades Membre}
+\Hypertarget{classclasses_1_1persistencia_1_1_persistencia_ad6d8173fd00bb72dd87c14943c6258e3}\index{classes.persistencia.Persistencia@{classes.persistencia.Persistencia}!p@{p}}
+\index{p@{p}!classes.persistencia.Persistencia@{classes.persistencia.Persistencia}}
+\doxysubsubsection{\texorpdfstring{p}{p}}
+{\footnotesize\ttfamily \label{classclasses_1_1persistencia_1_1_persistencia_ad6d8173fd00bb72dd87c14943c6258e3} 
+\mbox{\hyperlink{classclasses_1_1persistencia_1_1_persistencia}{Persistencia}} classes.\+persistencia.\+Persistencia.\+p = null\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [private]}}
+
+Instància única per al singleton 
+
+La documentació d\textquotesingle{}aquesta classe es va generar a partir del següent fitxer\+:\begin{DoxyCompactItemize}
+\item 
+C\+:/\+Users/mario/\+Documents/uni/prop/subgrup-\/prop33.\+2/\+FONTS/main/classes/persistencia/\mbox{\hyperlink{_persistencia_8java}{Persistencia.\+java}}\end{DoxyCompactItemize}

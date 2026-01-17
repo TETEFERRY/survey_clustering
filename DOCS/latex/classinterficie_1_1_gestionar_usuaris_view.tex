@@ -1,0 +1,339 @@
+\doxysection{Referència de la Classe interficie.\+Gestionar\+Usuaris\+View}
+\hypertarget{classinterficie_1_1_gestionar_usuaris_view}{}\label{classinterficie_1_1_gestionar_usuaris_view}\index{interficie.GestionarUsuarisView@{interficie.GestionarUsuarisView}}
+
+
+Vista per gestionar usuaris (només accessible per Admins)  
+
+
+
+
+Diagrama d\textquotesingle{}Herència per a interficie.\+Gestionar\+Usuaris\+View\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=233pt]{classinterficie_1_1_gestionar_usuaris_view__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Diagrama de col·laboració per a interficie.\+Gestionar\+Usuaris\+View\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classinterficie_1_1_gestionar_usuaris_view__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Mètodes públics}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classinterficie_1_1_gestionar_usuaris_view_ab68919f516c237bb292e816408521608}{Gestionar\+Usuaris\+View}} ()
+\begin{DoxyCompactList}\small\item\em Constructora de la vista de gestió d\textquotesingle{}usuaris. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Mètodes Privats}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classinterficie_1_1_gestionar_usuaris_view_afe0cb2292fb97e0cd248cabd619bc07e}{initialize\+UI}} ()
+\begin{DoxyCompactList}\small\item\em Inicialitza tots els components de la interfície. \end{DoxyCompactList}\item 
+HBox \mbox{\hyperlink{classinterficie_1_1_gestionar_usuaris_view_a82c8b40d0a1e2f40963b84ff417e479a}{create\+Top\+Bar}} ()
+\begin{DoxyCompactList}\small\item\em Crea la barra superior amb títol i botó tornar. \end{DoxyCompactList}\item 
+VBox \mbox{\hyperlink{classinterficie_1_1_gestionar_usuaris_view_a3a59c429178c40c9c2b1874e1e1afd5e}{create\+Center\+Content}} ()
+\begin{DoxyCompactList}\small\item\em Crea el contingut central amb títol i llista d\textquotesingle{}usuaris. \end{DoxyCompactList}\item 
+HBox \mbox{\hyperlink{classinterficie_1_1_gestionar_usuaris_view_a08a22bf54d00da948551707cb0ecade8}{create\+Search\+Box}} ()
+\begin{DoxyCompactList}\small\item\em Crea la barra de cerca. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_gestionar_usuaris_view_aaf7baeac9dac000c170b67cfadbff5b1}{carregar\+Usuaris}} ()
+\begin{DoxyCompactList}\small\item\em Carrega la llista d\textquotesingle{}usuaris des del controlador. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_gestionar_usuaris_view_adddfcf1adc65d9ff0d9fd67b27df6fab}{mostrar\+Usuaris}} (Array\+List$<$ String $>$ usuaris, int limit)
+\begin{DoxyCompactList}\small\item\em Mostra una llista d\textquotesingle{}usuaris amb un límit opcional. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_gestionar_usuaris_view_a78de5a7cff34369dae334cefc69171a9}{filtrar\+Usuaris}} (String search\+Text)
+\begin{DoxyCompactList}\small\item\em Filtra els usuaris segons el text de cerca. \end{DoxyCompactList}\item 
+HBox \mbox{\hyperlink{classinterficie_1_1_gestionar_usuaris_view_a014c40882384d6c73da2855f9709031f}{create\+User\+Row}} (String username)
+\begin{DoxyCompactList}\small\item\em Crea una fila per un usuari amb botó eliminar. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_gestionar_usuaris_view_a7e802eaa1593dce7a3ff3bcf3f3df2c2}{handle\+Eliminar\+Usuari}} (String username)
+\begin{DoxyCompactList}\small\item\em Gestiona l\textquotesingle{}eliminació d\textquotesingle{}un usuari amb confirmació \end{DoxyCompactList}\item 
+boolean \mbox{\hyperlink{classinterficie_1_1_gestionar_usuaris_view_aa6f203363d5f240562c4fe62a5180bcf}{mostrar\+Confirmacio}} (String username)
+\begin{DoxyCompactList}\small\item\em Mostra un diàleg de confirmació \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_gestionar_usuaris_view_ad9d9a6ddc190b33c71dbc053e8e21d4c}{mostrar\+Missatge}} (String missatge, boolean is\+Error)
+\begin{DoxyCompactList}\small\item\em Mostra un missatge a l\textquotesingle{}usuari. \end{DoxyCompactList}\item 
+HBox \mbox{\hyperlink{classinterficie_1_1_gestionar_usuaris_view_ac789b816343a897a710896ce936d927d}{create\+Navigation\+Bar}} ()
+\begin{DoxyCompactList}\small\item\em Crea la barra de navegació inferior. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_gestionar_usuaris_view_a50bc03972b24a897ea1e9109688ed52e}{navigate\+To\+Analisi\+View}} ()
+\begin{DoxyCompactList}\small\item\em Navega a la vista d\textquotesingle{}anàlisi. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_gestionar_usuaris_view_a4e08421d4de5b914e76c08efbdaa414a}{navigate\+To\+Main\+Page}} ()
+\begin{DoxyCompactList}\small\item\em Navega de tornada a la pàgina principal. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_gestionar_usuaris_view_a2876e18686a4bdfbc69e34cb7d27fe9c}{handle\+Logout}} ()
+\begin{DoxyCompactList}\small\item\em Gestiona el logout de l\textquotesingle{}usuari. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_gestionar_usuaris_view_a7d887cfeb28e61ea2d2149d997da2f81}{navigate\+To\+Login}} ()
+\begin{DoxyCompactList}\small\item\em Navega a la vista de login. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_gestionar_usuaris_view_ac1657d33fad4956b803cd379e43e5c39}{navigate\+To\+Gestio\+Respostes\+View}} ()
+\begin{DoxyCompactList}\small\item\em Navega a la vista de gestió de respostes. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Atributs Privats}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classcontroladors_1_1_controlador_presentacio}{Controlador\+Presentacio}} \mbox{\hyperlink{classinterficie_1_1_gestionar_usuaris_view_a6a7475ad2c73630ebc5098feb296db40}{controlador\+Presentacio}}
+\item 
+\mbox{\hyperlink{classinterficie_1_1_session_manager}{Session\+Manager}} \mbox{\hyperlink{classinterficie_1_1_gestionar_usuaris_view_a41a05d1c144fc03b256fac3351129399}{session\+Manager}}
+\item 
+VBox \mbox{\hyperlink{classinterficie_1_1_gestionar_usuaris_view_a4d1bc79cf8a9b8b2196c9ace345ade11}{user\+List\+Container}}
+\item 
+Label \mbox{\hyperlink{classinterficie_1_1_gestionar_usuaris_view_a721b77b36c121fd1ae3897082d444daf}{message\+Label}}
+\item 
+Text\+Field \mbox{\hyperlink{classinterficie_1_1_gestionar_usuaris_view_a9a269cadbf5b36f101343036c3f732e2}{search\+Field}}
+\item 
+Array\+List$<$ String $>$ \mbox{\hyperlink{classinterficie_1_1_gestionar_usuaris_view_a120ac5889a8854c4738ee281178849a4}{all\+Users}}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Atributs Privats Estàtics}
+\begin{DoxyCompactItemize}
+\item 
+static final int \mbox{\hyperlink{classinterficie_1_1_gestionar_usuaris_view_a1df44a34628b88a0050cb3e1648fa9cf}{PREVIEW\+\_\+\+LIMIT}} = 20
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Descripció Detallada}
+Vista per gestionar usuaris (només accessible per Admins) 
+
+\begin{DoxyVerb}   Permet als administradors visualitzar tots els usuaris registrats
+   i eliminar-los amb confirmació.
+\end{DoxyVerb}
+ \begin{DoxyAuthor}{Autor}
+FerranC 
+\end{DoxyAuthor}
+
+
+\doxysubsection{Documentació del Constructor i el Destructor}
+\Hypertarget{classinterficie_1_1_gestionar_usuaris_view_ab68919f516c237bb292e816408521608}\index{interficie.GestionarUsuarisView@{interficie.GestionarUsuarisView}!GestionarUsuarisView@{GestionarUsuarisView}}
+\index{GestionarUsuarisView@{GestionarUsuarisView}!interficie.GestionarUsuarisView@{interficie.GestionarUsuarisView}}
+\doxysubsubsection{\texorpdfstring{GestionarUsuarisView()}{GestionarUsuarisView()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_gestionar_usuaris_view_ab68919f516c237bb292e816408521608} 
+interficie.\+Gestionar\+Usuaris\+View.\+Gestionar\+Usuaris\+View (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Constructora de la vista de gestió d\textquotesingle{}usuaris. 
+
+
+
+\doxysubsection{Documentació de les Funcions Membre}
+\Hypertarget{classinterficie_1_1_gestionar_usuaris_view_aaf7baeac9dac000c170b67cfadbff5b1}\index{interficie.GestionarUsuarisView@{interficie.GestionarUsuarisView}!carregarUsuaris@{carregarUsuaris}}
+\index{carregarUsuaris@{carregarUsuaris}!interficie.GestionarUsuarisView@{interficie.GestionarUsuarisView}}
+\doxysubsubsection{\texorpdfstring{carregarUsuaris()}{carregarUsuaris()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_gestionar_usuaris_view_aaf7baeac9dac000c170b67cfadbff5b1} 
+void interficie.\+Gestionar\+Usuaris\+View.\+carregar\+Usuaris (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Carrega la llista d\textquotesingle{}usuaris des del controlador. 
+
+\Hypertarget{classinterficie_1_1_gestionar_usuaris_view_a3a59c429178c40c9c2b1874e1e1afd5e}\index{interficie.GestionarUsuarisView@{interficie.GestionarUsuarisView}!createCenterContent@{createCenterContent}}
+\index{createCenterContent@{createCenterContent}!interficie.GestionarUsuarisView@{interficie.GestionarUsuarisView}}
+\doxysubsubsection{\texorpdfstring{createCenterContent()}{createCenterContent()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_gestionar_usuaris_view_a3a59c429178c40c9c2b1874e1e1afd5e} 
+VBox interficie.\+Gestionar\+Usuaris\+View.\+create\+Center\+Content (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Crea el contingut central amb títol i llista d\textquotesingle{}usuaris. 
+
+\Hypertarget{classinterficie_1_1_gestionar_usuaris_view_ac789b816343a897a710896ce936d927d}\index{interficie.GestionarUsuarisView@{interficie.GestionarUsuarisView}!createNavigationBar@{createNavigationBar}}
+\index{createNavigationBar@{createNavigationBar}!interficie.GestionarUsuarisView@{interficie.GestionarUsuarisView}}
+\doxysubsubsection{\texorpdfstring{createNavigationBar()}{createNavigationBar()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_gestionar_usuaris_view_ac789b816343a897a710896ce936d927d} 
+HBox interficie.\+Gestionar\+Usuaris\+View.\+create\+Navigation\+Bar (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Crea la barra de navegació inferior. 
+
+\Hypertarget{classinterficie_1_1_gestionar_usuaris_view_a08a22bf54d00da948551707cb0ecade8}\index{interficie.GestionarUsuarisView@{interficie.GestionarUsuarisView}!createSearchBox@{createSearchBox}}
+\index{createSearchBox@{createSearchBox}!interficie.GestionarUsuarisView@{interficie.GestionarUsuarisView}}
+\doxysubsubsection{\texorpdfstring{createSearchBox()}{createSearchBox()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_gestionar_usuaris_view_a08a22bf54d00da948551707cb0ecade8} 
+HBox interficie.\+Gestionar\+Usuaris\+View.\+create\+Search\+Box (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Crea la barra de cerca. 
+
+\Hypertarget{classinterficie_1_1_gestionar_usuaris_view_a82c8b40d0a1e2f40963b84ff417e479a}\index{interficie.GestionarUsuarisView@{interficie.GestionarUsuarisView}!createTopBar@{createTopBar}}
+\index{createTopBar@{createTopBar}!interficie.GestionarUsuarisView@{interficie.GestionarUsuarisView}}
+\doxysubsubsection{\texorpdfstring{createTopBar()}{createTopBar()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_gestionar_usuaris_view_a82c8b40d0a1e2f40963b84ff417e479a} 
+HBox interficie.\+Gestionar\+Usuaris\+View.\+create\+Top\+Bar (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Crea la barra superior amb títol i botó tornar. 
+
+\Hypertarget{classinterficie_1_1_gestionar_usuaris_view_a014c40882384d6c73da2855f9709031f}\index{interficie.GestionarUsuarisView@{interficie.GestionarUsuarisView}!createUserRow@{createUserRow}}
+\index{createUserRow@{createUserRow}!interficie.GestionarUsuarisView@{interficie.GestionarUsuarisView}}
+\doxysubsubsection{\texorpdfstring{createUserRow()}{createUserRow()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_gestionar_usuaris_view_a014c40882384d6c73da2855f9709031f} 
+HBox interficie.\+Gestionar\+Usuaris\+View.\+create\+User\+Row (\begin{DoxyParamCaption}\item[{String}]{username}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Crea una fila per un usuari amb botó eliminar. 
+
+\Hypertarget{classinterficie_1_1_gestionar_usuaris_view_a78de5a7cff34369dae334cefc69171a9}\index{interficie.GestionarUsuarisView@{interficie.GestionarUsuarisView}!filtrarUsuaris@{filtrarUsuaris}}
+\index{filtrarUsuaris@{filtrarUsuaris}!interficie.GestionarUsuarisView@{interficie.GestionarUsuarisView}}
+\doxysubsubsection{\texorpdfstring{filtrarUsuaris()}{filtrarUsuaris()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_gestionar_usuaris_view_a78de5a7cff34369dae334cefc69171a9} 
+void interficie.\+Gestionar\+Usuaris\+View.\+filtrar\+Usuaris (\begin{DoxyParamCaption}\item[{String}]{search\+Text}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Filtra els usuaris segons el text de cerca. 
+
+\Hypertarget{classinterficie_1_1_gestionar_usuaris_view_a7e802eaa1593dce7a3ff3bcf3f3df2c2}\index{interficie.GestionarUsuarisView@{interficie.GestionarUsuarisView}!handleEliminarUsuari@{handleEliminarUsuari}}
+\index{handleEliminarUsuari@{handleEliminarUsuari}!interficie.GestionarUsuarisView@{interficie.GestionarUsuarisView}}
+\doxysubsubsection{\texorpdfstring{handleEliminarUsuari()}{handleEliminarUsuari()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_gestionar_usuaris_view_a7e802eaa1593dce7a3ff3bcf3f3df2c2} 
+void interficie.\+Gestionar\+Usuaris\+View.\+handle\+Eliminar\+Usuari (\begin{DoxyParamCaption}\item[{String}]{username}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Gestiona l\textquotesingle{}eliminació d\textquotesingle{}un usuari amb confirmació 
+
+\Hypertarget{classinterficie_1_1_gestionar_usuaris_view_a2876e18686a4bdfbc69e34cb7d27fe9c}\index{interficie.GestionarUsuarisView@{interficie.GestionarUsuarisView}!handleLogout@{handleLogout}}
+\index{handleLogout@{handleLogout}!interficie.GestionarUsuarisView@{interficie.GestionarUsuarisView}}
+\doxysubsubsection{\texorpdfstring{handleLogout()}{handleLogout()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_gestionar_usuaris_view_a2876e18686a4bdfbc69e34cb7d27fe9c} 
+void interficie.\+Gestionar\+Usuaris\+View.\+handle\+Logout (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Gestiona el logout de l\textquotesingle{}usuari. 
+
+\Hypertarget{classinterficie_1_1_gestionar_usuaris_view_afe0cb2292fb97e0cd248cabd619bc07e}\index{interficie.GestionarUsuarisView@{interficie.GestionarUsuarisView}!initializeUI@{initializeUI}}
+\index{initializeUI@{initializeUI}!interficie.GestionarUsuarisView@{interficie.GestionarUsuarisView}}
+\doxysubsubsection{\texorpdfstring{initializeUI()}{initializeUI()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_gestionar_usuaris_view_afe0cb2292fb97e0cd248cabd619bc07e} 
+void interficie.\+Gestionar\+Usuaris\+View.\+initialize\+UI (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Inicialitza tots els components de la interfície. 
+
+\Hypertarget{classinterficie_1_1_gestionar_usuaris_view_aa6f203363d5f240562c4fe62a5180bcf}\index{interficie.GestionarUsuarisView@{interficie.GestionarUsuarisView}!mostrarConfirmacio@{mostrarConfirmacio}}
+\index{mostrarConfirmacio@{mostrarConfirmacio}!interficie.GestionarUsuarisView@{interficie.GestionarUsuarisView}}
+\doxysubsubsection{\texorpdfstring{mostrarConfirmacio()}{mostrarConfirmacio()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_gestionar_usuaris_view_aa6f203363d5f240562c4fe62a5180bcf} 
+boolean interficie.\+Gestionar\+Usuaris\+View.\+mostrar\+Confirmacio (\begin{DoxyParamCaption}\item[{String}]{username}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Mostra un diàleg de confirmació 
+
+\begin{DoxyReturn}{Retorna}
+true si l\textquotesingle{}usuari confirma, false altrament 
+\end{DoxyReturn}
+\Hypertarget{classinterficie_1_1_gestionar_usuaris_view_ad9d9a6ddc190b33c71dbc053e8e21d4c}\index{interficie.GestionarUsuarisView@{interficie.GestionarUsuarisView}!mostrarMissatge@{mostrarMissatge}}
+\index{mostrarMissatge@{mostrarMissatge}!interficie.GestionarUsuarisView@{interficie.GestionarUsuarisView}}
+\doxysubsubsection{\texorpdfstring{mostrarMissatge()}{mostrarMissatge()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_gestionar_usuaris_view_ad9d9a6ddc190b33c71dbc053e8e21d4c} 
+void interficie.\+Gestionar\+Usuaris\+View.\+mostrar\+Missatge (\begin{DoxyParamCaption}\item[{String}]{missatge}{, }\item[{boolean}]{is\+Error}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Mostra un missatge a l\textquotesingle{}usuari. 
+
+\Hypertarget{classinterficie_1_1_gestionar_usuaris_view_adddfcf1adc65d9ff0d9fd67b27df6fab}\index{interficie.GestionarUsuarisView@{interficie.GestionarUsuarisView}!mostrarUsuaris@{mostrarUsuaris}}
+\index{mostrarUsuaris@{mostrarUsuaris}!interficie.GestionarUsuarisView@{interficie.GestionarUsuarisView}}
+\doxysubsubsection{\texorpdfstring{mostrarUsuaris()}{mostrarUsuaris()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_gestionar_usuaris_view_adddfcf1adc65d9ff0d9fd67b27df6fab} 
+void interficie.\+Gestionar\+Usuaris\+View.\+mostrar\+Usuaris (\begin{DoxyParamCaption}\item[{Array\+List$<$ String $>$}]{usuaris}{, }\item[{int}]{limit}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Mostra una llista d\textquotesingle{}usuaris amb un límit opcional. 
+
+\Hypertarget{classinterficie_1_1_gestionar_usuaris_view_a50bc03972b24a897ea1e9109688ed52e}\index{interficie.GestionarUsuarisView@{interficie.GestionarUsuarisView}!navigateToAnalisiView@{navigateToAnalisiView}}
+\index{navigateToAnalisiView@{navigateToAnalisiView}!interficie.GestionarUsuarisView@{interficie.GestionarUsuarisView}}
+\doxysubsubsection{\texorpdfstring{navigateToAnalisiView()}{navigateToAnalisiView()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_gestionar_usuaris_view_a50bc03972b24a897ea1e9109688ed52e} 
+void interficie.\+Gestionar\+Usuaris\+View.\+navigate\+To\+Analisi\+View (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Navega a la vista d\textquotesingle{}anàlisi. 
+
+\Hypertarget{classinterficie_1_1_gestionar_usuaris_view_ac1657d33fad4956b803cd379e43e5c39}\index{interficie.GestionarUsuarisView@{interficie.GestionarUsuarisView}!navigateToGestioRespostesView@{navigateToGestioRespostesView}}
+\index{navigateToGestioRespostesView@{navigateToGestioRespostesView}!interficie.GestionarUsuarisView@{interficie.GestionarUsuarisView}}
+\doxysubsubsection{\texorpdfstring{navigateToGestioRespostesView()}{navigateToGestioRespostesView()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_gestionar_usuaris_view_ac1657d33fad4956b803cd379e43e5c39} 
+void interficie.\+Gestionar\+Usuaris\+View.\+navigate\+To\+Gestio\+Respostes\+View (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Navega a la vista de gestió de respostes. 
+
+\Hypertarget{classinterficie_1_1_gestionar_usuaris_view_a7d887cfeb28e61ea2d2149d997da2f81}\index{interficie.GestionarUsuarisView@{interficie.GestionarUsuarisView}!navigateToLogin@{navigateToLogin}}
+\index{navigateToLogin@{navigateToLogin}!interficie.GestionarUsuarisView@{interficie.GestionarUsuarisView}}
+\doxysubsubsection{\texorpdfstring{navigateToLogin()}{navigateToLogin()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_gestionar_usuaris_view_a7d887cfeb28e61ea2d2149d997da2f81} 
+void interficie.\+Gestionar\+Usuaris\+View.\+navigate\+To\+Login (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Navega a la vista de login. 
+
+\Hypertarget{classinterficie_1_1_gestionar_usuaris_view_a4e08421d4de5b914e76c08efbdaa414a}\index{interficie.GestionarUsuarisView@{interficie.GestionarUsuarisView}!navigateToMainPage@{navigateToMainPage}}
+\index{navigateToMainPage@{navigateToMainPage}!interficie.GestionarUsuarisView@{interficie.GestionarUsuarisView}}
+\doxysubsubsection{\texorpdfstring{navigateToMainPage()}{navigateToMainPage()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_gestionar_usuaris_view_a4e08421d4de5b914e76c08efbdaa414a} 
+void interficie.\+Gestionar\+Usuaris\+View.\+navigate\+To\+Main\+Page (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Navega de tornada a la pàgina principal. 
+
+
+
+\doxysubsection{Documentació de les Dades Membre}
+\Hypertarget{classinterficie_1_1_gestionar_usuaris_view_a120ac5889a8854c4738ee281178849a4}\index{interficie.GestionarUsuarisView@{interficie.GestionarUsuarisView}!allUsers@{allUsers}}
+\index{allUsers@{allUsers}!interficie.GestionarUsuarisView@{interficie.GestionarUsuarisView}}
+\doxysubsubsection{\texorpdfstring{allUsers}{allUsers}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_gestionar_usuaris_view_a120ac5889a8854c4738ee281178849a4} 
+Array\+List$<$String$>$ interficie.\+Gestionar\+Usuaris\+View.\+all\+Users\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classinterficie_1_1_gestionar_usuaris_view_a6a7475ad2c73630ebc5098feb296db40}\index{interficie.GestionarUsuarisView@{interficie.GestionarUsuarisView}!controladorPresentacio@{controladorPresentacio}}
+\index{controladorPresentacio@{controladorPresentacio}!interficie.GestionarUsuarisView@{interficie.GestionarUsuarisView}}
+\doxysubsubsection{\texorpdfstring{controladorPresentacio}{controladorPresentacio}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_gestionar_usuaris_view_a6a7475ad2c73630ebc5098feb296db40} 
+\mbox{\hyperlink{classcontroladors_1_1_controlador_presentacio}{Controlador\+Presentacio}} interficie.\+Gestionar\+Usuaris\+View.\+controlador\+Presentacio\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classinterficie_1_1_gestionar_usuaris_view_a721b77b36c121fd1ae3897082d444daf}\index{interficie.GestionarUsuarisView@{interficie.GestionarUsuarisView}!messageLabel@{messageLabel}}
+\index{messageLabel@{messageLabel}!interficie.GestionarUsuarisView@{interficie.GestionarUsuarisView}}
+\doxysubsubsection{\texorpdfstring{messageLabel}{messageLabel}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_gestionar_usuaris_view_a721b77b36c121fd1ae3897082d444daf} 
+Label interficie.\+Gestionar\+Usuaris\+View.\+message\+Label\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classinterficie_1_1_gestionar_usuaris_view_a1df44a34628b88a0050cb3e1648fa9cf}\index{interficie.GestionarUsuarisView@{interficie.GestionarUsuarisView}!PREVIEW\_LIMIT@{PREVIEW\_LIMIT}}
+\index{PREVIEW\_LIMIT@{PREVIEW\_LIMIT}!interficie.GestionarUsuarisView@{interficie.GestionarUsuarisView}}
+\doxysubsubsection{\texorpdfstring{PREVIEW\_LIMIT}{PREVIEW\_LIMIT}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_gestionar_usuaris_view_a1df44a34628b88a0050cb3e1648fa9cf} 
+final int interficie.\+Gestionar\+Usuaris\+View.\+PREVIEW\+\_\+\+LIMIT = 20\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [private]}}
+
+\Hypertarget{classinterficie_1_1_gestionar_usuaris_view_a9a269cadbf5b36f101343036c3f732e2}\index{interficie.GestionarUsuarisView@{interficie.GestionarUsuarisView}!searchField@{searchField}}
+\index{searchField@{searchField}!interficie.GestionarUsuarisView@{interficie.GestionarUsuarisView}}
+\doxysubsubsection{\texorpdfstring{searchField}{searchField}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_gestionar_usuaris_view_a9a269cadbf5b36f101343036c3f732e2} 
+Text\+Field interficie.\+Gestionar\+Usuaris\+View.\+search\+Field\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classinterficie_1_1_gestionar_usuaris_view_a41a05d1c144fc03b256fac3351129399}\index{interficie.GestionarUsuarisView@{interficie.GestionarUsuarisView}!sessionManager@{sessionManager}}
+\index{sessionManager@{sessionManager}!interficie.GestionarUsuarisView@{interficie.GestionarUsuarisView}}
+\doxysubsubsection{\texorpdfstring{sessionManager}{sessionManager}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_gestionar_usuaris_view_a41a05d1c144fc03b256fac3351129399} 
+\mbox{\hyperlink{classinterficie_1_1_session_manager}{Session\+Manager}} interficie.\+Gestionar\+Usuaris\+View.\+session\+Manager\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classinterficie_1_1_gestionar_usuaris_view_a4d1bc79cf8a9b8b2196c9ace345ade11}\index{interficie.GestionarUsuarisView@{interficie.GestionarUsuarisView}!userListContainer@{userListContainer}}
+\index{userListContainer@{userListContainer}!interficie.GestionarUsuarisView@{interficie.GestionarUsuarisView}}
+\doxysubsubsection{\texorpdfstring{userListContainer}{userListContainer}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_gestionar_usuaris_view_a4d1bc79cf8a9b8b2196c9ace345ade11} 
+VBox interficie.\+Gestionar\+Usuaris\+View.\+user\+List\+Container\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+La documentació d\textquotesingle{}aquesta classe es va generar a partir del següent fitxer\+:\begin{DoxyCompactItemize}
+\item 
+C\+:/\+Users/mario/\+Documents/uni/prop/subgrup-\/prop33.\+2/\+FONTS/main/interficie/\mbox{\hyperlink{_gestionar_usuaris_view_8java}{Gestionar\+Usuaris\+View.\+java}}\end{DoxyCompactItemize}

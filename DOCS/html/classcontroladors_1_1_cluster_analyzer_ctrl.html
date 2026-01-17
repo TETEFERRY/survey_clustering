@@ -1,0 +1,978 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ca">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.11.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>CLUSTERING D&#39;ENQUESTES-GRUP33.2: Referència de la Classe controladors.ClusterAnalyzerCtrl</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">CLUSTERING D&#39;ENQUESTES-GRUP33.2
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generat per Doxygen 1.11.0 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() { codefold.init(0); });
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Cerca',false);
+  $(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function(){ initResizable(false); });
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregant...</div>
+<div class="SRStatus" id="Searching">Cercant...</div>
+<div class="SRStatus" id="NoMatches">Cap coincidència</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="namespacecontroladors.html">controladors</a></li><li class="navelem"><a class="el" href="classcontroladors_1_1_cluster_analyzer_ctrl.html">ClusterAnalyzerCtrl</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Mètodes públics</a> &#124;
+<a href="#pub-static-methods">Mètodes Públics Estàtics</a> &#124;
+<a href="#pri-methods">Mètodes Privats</a> &#124;
+<a href="#pri-attribs">Atributs Privats</a> &#124;
+<a href="#pri-static-attribs">Atributs Privats Estàtics</a> &#124;
+<a href="classcontroladors_1_1_cluster_analyzer_ctrl-members.html">Llista de tots els membres</a>  </div>
+  <div class="headertitle"><div class="title">Referència de la Classe controladors.ClusterAnalyzerCtrl</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Controlador principal per a l'anàlisi de clustering d'enquestes (Singleton).  
+ <a href="#details">Més...</a></p>
+<div class="dynheader">
+Diagrama de col·laboració per a controladors.ClusterAnalyzerCtrl:</div>
+<div class="dyncontent">
+<div class="center"><img src="classcontroladors_1_1_cluster_analyzer_ctrl__coll__graph.png" border="0" usemap="#acontroladors_8_cluster_analyzer_ctrl_coll__map" alt="Collaboration graph"/></div>
+<map name="acontroladors_8_cluster_analyzer_ctrl_coll__map" id="acontroladors_8_cluster_analyzer_ctrl_coll__map">
+<area shape="rect" title="Controlador principal per a l&#39;anàlisi de clustering d&#39;enquestes (Singleton)." alt="" coords="987,138,1198,165"/>
+<area shape="rect" href="classcontroladors_1_1_cluster_analyzer_ctrl.html" title="Controlador principal per a l&#39;anàlisi de clustering d&#39;enquestes (Singleton)." alt="" coords="673,239,883,266"/>
+<area shape="poly" title=" " alt="" coords="836,231,1046,166,1051,164,837,237"/>
+<area shape="poly" title=" " alt="" coords="749,221,759,215,778,213,796,215,807,221,810,230,805,241,802,237,805,230,803,224,794,220,778,218,761,220,751,226"/>
+<area shape="rect" href="classclasses_1_1enquesta_1_1_enquesta.html" title="Representació d&#39;una enquesta. Guarda preguntes i respostes." alt="" coords="328,298,510,325"/>
+<area shape="poly" title=" " alt="" coords="525,321,605,325,696,324,791,313,882,291,943,264,998,228,1044,192,1075,166,1080,164,1048,196,1002,232,946,269,884,296,792,319,696,329,605,330,525,326"/>
+<area shape="poly" title=" " alt="" coords="520,292,695,266,689,267,521,297"/>
+<area shape="rect" href="classclasses_1_1persona_1_1_persona.html" title=" " alt="" coords="30,301,199,327"/>
+<area shape="poly" title=" " alt="" coords="214,311,295,310,330,312,325,313,295,315,215,316"/>
+<area shape="rect" title=" " alt="" coords="20,210,209,253"/>
+<area shape="poly" title=" " alt="" coords="140,196,172,160,213,120,263,83,318,55,370,39,424,28,479,21,534,19,645,24,751,40,850,63,937,89,1062,137,1057,137,936,94,849,68,750,45,644,29,534,24,479,27,425,33,371,44,320,60,265,88,217,124,175,164,144,199"/>
+<area shape="poly" title=" " alt="" coords="224,232,674,247,672,252,224,237"/>
+<area shape="poly" title=" " alt="" coords="213,254,367,296,362,298,213,260"/>
+<area shape="rect" title=" " alt="" coords="5,351,224,410"/>
+<area shape="poly" title=" " alt="" coords="239,350,359,324,354,326,240,355"/>
+<area shape="rect" title=" " alt="" coords="327,70,511,113"/>
+<area shape="poly" title=" " alt="" coords="526,96,730,111,964,133,990,138,984,138,963,138,729,116,527,101"/>
+<area shape="poly" title=" " alt="" coords="511,115,580,139,650,169,711,204,761,239,756,238,708,208,648,174,578,144,511,120"/>
+<area shape="rect" title=" " alt="" coords="319,151,519,178"/>
+<area shape="poly" title=" " alt="" coords="534,160,989,152,985,155,535,165"/>
+<area shape="poly" title=" " alt="" coords="500,179,650,214,732,238,727,239,648,219,500,184"/>
+</map>
+<center><span class="legend">[<a href="graph_legend.html">llegenda</a>]</span></center></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Mètodes públics</h2></td></tr>
+<tr class="memitem:a282dfc4ca617f878216f1ce8d2d6260b" id="r_a282dfc4ca617f878216f1ce8d2d6260b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a282dfc4ca617f878216f1ce8d2d6260b">setEnquesta</a> (<a class="el" href="classclasses_1_1enquesta_1_1_enquesta.html">Enquesta</a> <a class="el" href="#af5c9b3f144f3a2c9ba7b62c95482e074">enquesta</a>)</td></tr>
+<tr class="separator:a282dfc4ca617f878216f1ce8d2d6260b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aed71fc158e1ce79168de7db48381b6fc" id="r_aed71fc158e1ce79168de7db48381b6fc"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aed71fc158e1ce79168de7db48381b6fc">ejecutarClustering</a> (<a class="el" href="interfacealgoritme_1_1_algoritmo.html">Algoritmo</a> algoritmo, int k)</td></tr>
+<tr class="separator:aed71fc158e1ce79168de7db48381b6fc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab3e13dc59399ef19fe49f12066ef9d11" id="r_ab3e13dc59399ef19fe49f12066ef9d11"><td class="memItemLeft" align="right" valign="top">List&lt; <a class="el" href="classclasses_1_1cluster_1_1_cluster.html">Cluster</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab3e13dc59399ef19fe49f12066ef9d11">getResultatClustering</a> ()</td></tr>
+<tr class="separator:ab3e13dc59399ef19fe49f12066ef9d11"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afa092bad215b50e336497e0ac619ae77" id="r_afa092bad215b50e336497e0ac619ae77"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classclasses_1_1enquesta_1_1_enquesta.html">Enquesta</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afa092bad215b50e336497e0ac619ae77">getEnquesta</a> ()</td></tr>
+<tr class="separator:afa092bad215b50e336497e0ac619ae77"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a05abc5795a772211b2b5a08e1fefa93d" id="r_a05abc5795a772211b2b5a08e1fefa93d"><td class="memItemLeft" align="right" valign="top">ArrayList&lt; <a class="el" href="classclasses_1_1resposta_usuari_1_1_resposta_usuari.html">RespostaUsuari</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a05abc5795a772211b2b5a08e1fefa93d">getDataset</a> ()</td></tr>
+<tr class="separator:a05abc5795a772211b2b5a08e1fefa93d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9ec36f741197498ad8bb4132702f48bb" id="r_a9ec36f741197498ad8bb4132702f48bb"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9ec36f741197498ad8bb4132702f48bb">calcularKOptimo</a> ()</td></tr>
+<tr class="separator:a9ec36f741197498ad8bb4132702f48bb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a97b9b777b669506e3fd97ee5a83b24cb" id="r_a97b9b777b669506e3fd97ee5a83b24cb"><td class="memItemLeft" align="right" valign="top">String&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a97b9b777b669506e3fd97ee5a83b24cb">consultarPerfilsAgrupats</a> ()</td></tr>
+<tr class="separator:a97b9b777b669506e3fd97ee5a83b24cb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abfd310c363e3d4df8205f415a459b736" id="r_abfd310c363e3d4df8205f415a459b736"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abfd310c363e3d4df8205f415a459b736">obtenirSilhouetteIndex</a> ()</td></tr>
+<tr class="separator:abfd310c363e3d4df8205f415a459b736"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a41e4e5c7b74aa1713442a9bc5ccfc0dc" id="r_a41e4e5c7b74aa1713442a9bc5ccfc0dc"><td class="memItemLeft" align="right" valign="top">String&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a41e4e5c7b74aa1713442a9bc5ccfc0dc">interpretarSilhouette</a> (double silhouette)</td></tr>
+<tr class="separator:a41e4e5c7b74aa1713442a9bc5ccfc0dc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+Mètodes Públics Estàtics</h2></td></tr>
+<tr class="memitem:ae49360e8c3c0a7c593c0c28533a44ac0" id="r_ae49360e8c3c0a7c593c0c28533a44ac0"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classcontroladors_1_1_cluster_analyzer_ctrl.html">ClusterAnalyzerCtrl</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae49360e8c3c0a7c593c0c28533a44ac0">getInstancia</a> ()</td></tr>
+<tr class="separator:ae49360e8c3c0a7c593c0c28533a44ac0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9fb2f6b63e928d716d7f20d1d23a21ec" id="r_a9fb2f6b63e928d716d7f20d1d23a21ec"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9fb2f6b63e928d716d7f20d1d23a21ec">reiniciar</a> ()</td></tr>
+<tr class="separator:a9fb2f6b63e928d716d7f20d1d23a21ec"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Mètodes Privats</h2></td></tr>
+<tr class="memitem:aa59e7cfcb9417a0506ade9074872e4eb" id="r_aa59e7cfcb9417a0506ade9074872e4eb"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa59e7cfcb9417a0506ade9074872e4eb">ClusterAnalyzerCtrl</a> ()</td></tr>
+<tr class="separator:aa59e7cfcb9417a0506ade9074872e4eb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3811ca03aa5a449e92ad97063a70e7ea" id="r_a3811ca03aa5a449e92ad97063a70e7ea"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3811ca03aa5a449e92ad97063a70e7ea">inicialitzarDataset</a> ()</td></tr>
+<tr class="separator:a3811ca03aa5a449e92ad97063a70e7ea"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad0a1387f8b381feb417be1f42d43eefd" id="r_ad0a1387f8b381feb417be1f42d43eefd"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad0a1387f8b381feb417be1f42d43eefd">calcularWCSS</a> (List&lt; <a class="el" href="classclasses_1_1cluster_1_1_cluster.html">Cluster</a> &gt; clusters)</td></tr>
+<tr class="separator:ad0a1387f8b381feb417be1f42d43eefd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aff29ddf1b37de95084b3f7acee9e502f" id="r_aff29ddf1b37de95084b3f7acee9e502f"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aff29ddf1b37de95084b3f7acee9e502f">trobarColzeCurvatura</a> (ArrayList&lt; Double &gt; wcssValues, int kMin)</td></tr>
+<tr class="separator:aff29ddf1b37de95084b3f7acee9e502f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae7dacc77859519e954cadece219bf563" id="r_ae7dacc77859519e954cadece219bf563"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae7dacc77859519e954cadece219bf563">trobarMaximSilhouette</a> (ArrayList&lt; Double &gt; silhouetteValues, int kMin)</td></tr>
+<tr class="separator:ae7dacc77859519e954cadece219bf563"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab46223dfdd6edcbaec102442cf64480d" id="r_ab46223dfdd6edcbaec102442cf64480d"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab46223dfdd6edcbaec102442cf64480d">trobarColze</a> (ArrayList&lt; Double &gt; wcssValues, int kMin)</td></tr>
+<tr class="separator:ab46223dfdd6edcbaec102442cf64480d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a672bff5373b0e2c34707e020519463f6" id="r_a672bff5373b0e2c34707e020519463f6"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a672bff5373b0e2c34707e020519463f6">calcularSilhouetteGlobal</a> ()</td></tr>
+<tr class="separator:a672bff5373b0e2c34707e020519463f6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab6c6195c4b1827c4a665869c5dc33182" id="r_ab6c6195c4b1827c4a665869c5dc33182"><td class="memItemLeft" align="right" valign="top">Double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab6c6195c4b1827c4a665869c5dc33182">calcularSilhouettePunt</a> (<a class="el" href="classclasses_1_1resposta_usuari_1_1_resposta_usuari.html">RespostaUsuari</a> punt)</td></tr>
+<tr class="separator:ab6c6195c4b1827c4a665869c5dc33182"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a00cf66f4824b9036efc43d4cec73cf2f" id="r_a00cf66f4824b9036efc43d4cec73cf2f"><td class="memItemLeft" align="right" valign="top">Double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a00cf66f4824b9036efc43d4cec73cf2f">calcularCohesio</a> (<a class="el" href="classclasses_1_1resposta_usuari_1_1_resposta_usuari.html">RespostaUsuari</a> punt)</td></tr>
+<tr class="separator:a00cf66f4824b9036efc43d4cec73cf2f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a29058f5bb9046f1f0146a18cb3b0bb0f" id="r_a29058f5bb9046f1f0146a18cb3b0bb0f"><td class="memItemLeft" align="right" valign="top">Double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a29058f5bb9046f1f0146a18cb3b0bb0f">calcularSeparacio</a> (<a class="el" href="classclasses_1_1resposta_usuari_1_1_resposta_usuari.html">RespostaUsuari</a> punt)</td></tr>
+<tr class="separator:a29058f5bb9046f1f0146a18cb3b0bb0f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a12a9e376f2edecbf1837e859c8452220" id="r_a12a9e376f2edecbf1837e859c8452220"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classclasses_1_1cluster_1_1_cluster.html">Cluster</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a12a9e376f2edecbf1837e859c8452220">trobarClusterDePunt</a> (<a class="el" href="classclasses_1_1resposta_usuari_1_1_resposta_usuari.html">RespostaUsuari</a> punt)</td></tr>
+<tr class="separator:a12a9e376f2edecbf1837e859c8452220"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Atributs Privats</h2></td></tr>
+<tr class="memitem:af5c9b3f144f3a2c9ba7b62c95482e074" id="r_af5c9b3f144f3a2c9ba7b62c95482e074"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classclasses_1_1enquesta_1_1_enquesta.html">Enquesta</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af5c9b3f144f3a2c9ba7b62c95482e074">enquesta</a></td></tr>
+<tr class="separator:af5c9b3f144f3a2c9ba7b62c95482e074"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a001aa93a5826738192d67cb9ac697bcf" id="r_a001aa93a5826738192d67cb9ac697bcf"><td class="memItemLeft" align="right" valign="top">ArrayList&lt; <a class="el" href="classclasses_1_1resposta_usuari_1_1_resposta_usuari.html">RespostaUsuari</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a001aa93a5826738192d67cb9ac697bcf">dataset</a></td></tr>
+<tr class="separator:a001aa93a5826738192d67cb9ac697bcf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2e353c1800ff8ab1cf5cc78b65f29e93" id="r_a2e353c1800ff8ab1cf5cc78b65f29e93"><td class="memItemLeft" align="right" valign="top">ArrayList&lt; <a class="el" href="classclasses_1_1pregunta_1_1_pregunta.html">Pregunta</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2e353c1800ff8ab1cf5cc78b65f29e93">preguntes</a></td></tr>
+<tr class="separator:a2e353c1800ff8ab1cf5cc78b65f29e93"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6e055f086aae31d1b038d7ee47f780d2" id="r_a6e055f086aae31d1b038d7ee47f780d2"><td class="memItemLeft" align="right" valign="top">List&lt; <a class="el" href="classclasses_1_1cluster_1_1_cluster.html">Cluster</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6e055f086aae31d1b038d7ee47f780d2">resultatClustering</a></td></tr>
+<tr class="separator:a6e055f086aae31d1b038d7ee47f780d2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-static-attribs" name="pri-static-attribs"></a>
+Atributs Privats Estàtics</h2></td></tr>
+<tr class="memitem:a9c6fc2ef71d342785ab42f557680a3f8" id="r_a9c6fc2ef71d342785ab42f557680a3f8"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classcontroladors_1_1_cluster_analyzer_ctrl.html">ClusterAnalyzerCtrl</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9c6fc2ef71d342785ab42f557680a3f8">instancia</a> = null</td></tr>
+<tr class="separator:a9c6fc2ef71d342785ab42f557680a3f8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">Descripció Detallada</h2>
+<div class="textblock"><p>Controlador principal per a l'anàlisi de clustering d'enquestes (Singleton). </p>
+<p>Gestiona el conjunt de respostes, executa els algoritmes de clustering i proporciona accés als resultats. </p><dl class="section author"><dt>Autor</dt><dd>Ferran C </dd></dl>
+</div><h2 class="groupheader">Documentació del Constructor i el Destructor</h2>
+<a id="aa59e7cfcb9417a0506ade9074872e4eb" name="aa59e7cfcb9417a0506ade9074872e4eb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa59e7cfcb9417a0506ade9074872e4eb">&#9670;&#160;</a></span>ClusterAnalyzerCtrl()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">controladors.ClusterAnalyzerCtrl.ClusterAnalyzerCtrl </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Constructor privat per evitar instanciació externa.</p>
+<dl class="section pre"><dt>Precondició</dt><dd>Cert. </dd></dl>
+<dl class="section post"><dt>Postcondició</dt><dd>Es crea una instància amb dataset i resultatClustering inicialitzats com a llistes buides. </dd></dl>
+
+</div>
+</div>
+<h2 class="groupheader">Documentació de les Funcions Membre</h2>
+<a id="a00cf66f4824b9036efc43d4cec73cf2f" name="a00cf66f4824b9036efc43d4cec73cf2f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a00cf66f4824b9036efc43d4cec73cf2f">&#9670;&#160;</a></span>calcularCohesio()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">Double controladors.ClusterAnalyzerCtrl.calcularCohesio </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classclasses_1_1resposta_usuari_1_1_resposta_usuari.html">RespostaUsuari</a></td>          <td class="paramname"><span class="paramname"><em>punt</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Calcula cohesió: distància mitjana als altres punts DEL MATEIX cluster.</p>
+<dl class="section return"><dt>Retorna</dt><dd>Cohesió o null si el punt no està a cap cluster. </dd></dl>
+
+</div>
+</div>
+<a id="a9ec36f741197498ad8bb4132702f48bb" name="a9ec36f741197498ad8bb4132702f48bb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9ec36f741197498ad8bb4132702f48bb">&#9670;&#160;</a></span>calcularKOptimo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int controladors.ClusterAnalyzerCtrl.calcularKOptimo </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Calcula el valor òptim de K utilitzant el Mètode del Colze (Elbow Method).</p>
+<p>Aquest mètode analitza el dataset actual i determina automàticament el nombre òptim de clústers basant-se en la variància intra-cluster (WCSS).</p>
+<p>Algoritme:</p><ol type="1">
+<li>Executa K-means per a valors de K entre 2 i min(10, dataset.size()-1)</li>
+<li>Calcula la inèrcia (WCSS) per a cada valor de K</li>
+<li>Troba el "colze" utilitzant la distància perpendicular màxima a la línia que connecta el primer i últim punt de la corba</li>
+</ol>
+<dl class="section pre"><dt>Precondició</dt><dd>El dataset ha d'estar inicialitzat amb almenys 2 respostes. </dd></dl>
+<dl class="section post"><dt>Postcondició</dt><dd>Retorna un valor de K òptim entre 2 i min(10, dataset.size()-1).</dd></dl>
+<dl class="section return"><dt>Retorna</dt><dd>Valor òptim de K calculat amb el Mètode del Colze.</dd></dl>
+<dl class="exception"><dt>Excepcions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">IllegalStateException</td><td>si el dataset està buit o té menys de 2 elements. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a29058f5bb9046f1f0146a18cb3b0bb0f" name="a29058f5bb9046f1f0146a18cb3b0bb0f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a29058f5bb9046f1f0146a18cb3b0bb0f">&#9670;&#160;</a></span>calcularSeparacio()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">Double controladors.ClusterAnalyzerCtrl.calcularSeparacio </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classclasses_1_1resposta_usuari_1_1_resposta_usuari.html">RespostaUsuari</a></td>          <td class="paramname"><span class="paramname"><em>punt</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Calcula separació: distància mitjana AL CLUSTER MÉS PROPER diferent.</p>
+<dl class="section return"><dt>Retorna</dt><dd>Separació o null si només hi ha 1 cluster. </dd></dl>
+
+</div>
+</div>
+<a id="a672bff5373b0e2c34707e020519463f6" name="a672bff5373b0e2c34707e020519463f6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a672bff5373b0e2c34707e020519463f6">&#9670;&#160;</a></span>calcularSilhouetteGlobal()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double controladors.ClusterAnalyzerCtrl.calcularSilhouetteGlobal </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ab6c6195c4b1827c4a665869c5dc33182" name="ab6c6195c4b1827c4a665869c5dc33182"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab6c6195c4b1827c4a665869c5dc33182">&#9670;&#160;</a></span>calcularSilhouettePunt()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">Double controladors.ClusterAnalyzerCtrl.calcularSilhouettePunt </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classclasses_1_1resposta_usuari_1_1_resposta_usuari.html">RespostaUsuari</a></td>          <td class="paramname"><span class="paramname"><em>punt</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Calcula Silhouette per a un punt individual.</p>
+<dl class="section return"><dt>Retorna</dt><dd>Silhouette del punt o null si no pertany a cap cluster. </dd></dl>
+
+</div>
+</div>
+<a id="ad0a1387f8b381feb417be1f42d43eefd" name="ad0a1387f8b381feb417be1f42d43eefd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad0a1387f8b381feb417be1f42d43eefd">&#9670;&#160;</a></span>calcularWCSS()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double controladors.ClusterAnalyzerCtrl.calcularWCSS </td>
+          <td>(</td>
+          <td class="paramtype">List&lt; <a class="el" href="classclasses_1_1cluster_1_1_cluster.html">Cluster</a> &gt;</td>          <td class="paramname"><span class="paramname"><em>clusters</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Calcula el WCSS (Within-Cluster Sum of Squares) per a un conjunt de clústers.</p>
+<p>El WCSS és la suma de les distàncies al quadrat de cada punt al centroide del seu clúster. Valors més baixos indiquen millor compacitat dels clústers.</p>
+<dl class="params"><dt>Paràmetres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">clusters</td><td>Llista de clústers a avaluar.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondició</dt><dd>clusters no és null. </dd></dl>
+<dl class="section post"><dt>Postcondició</dt><dd>Retorna un valor &gt;= 0 que representa la inèrcia total.</dd></dl>
+<dl class="section return"><dt>Retorna</dt><dd>WCSS total del clustering. </dd></dl>
+
+</div>
+</div>
+<a id="a97b9b777b669506e3fd97ee5a83b24cb" name="a97b9b777b669506e3fd97ee5a83b24cb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a97b9b777b669506e3fd97ee5a83b24cb">&#9670;&#160;</a></span>consultarPerfilsAgrupats()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">String controladors.ClusterAnalyzerCtrl.consultarPerfilsAgrupats </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Genera un resum textual dels clústers obtinguts, incloent:</p><ul>
+<li>Número de clústers</li>
+<li>Membres de cada clúster (fins a 10 identificadors)</li>
+<li>Mostra del centroide de cada clúster</li>
+</ul>
+<dl class="section pre"><dt>Precondició</dt><dd>resultatClustering no és null (pot estar buit). </dd></dl>
+<dl class="section post"><dt>Postcondició</dt><dd>Retorna una cadena sempre (text de resum o missatge d'avís).</dd></dl>
+<dl class="section return"><dt>Retorna</dt><dd>cadena amb la informació dels perfils agrupats. </dd></dl>
+
+</div>
+</div>
+<a id="aed71fc158e1ce79168de7db48381b6fc" name="aed71fc158e1ce79168de7db48381b6fc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aed71fc158e1ce79168de7db48381b6fc">&#9670;&#160;</a></span>ejecutarClustering()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void controladors.ClusterAnalyzerCtrl.ejecutarClustering </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="interfacealgoritme_1_1_algoritmo.html">Algoritmo</a></td>          <td class="paramname"><span class="paramname"><em>algoritmo</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>k</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Executa l'algorisme de clustering proporcionat sobre el dataset intern.</p>
+<dl class="params"><dt>Paràmetres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">algoritmo</td><td>instància de l'algorisme que s'ha d'executar. </td></tr>
+    <tr><td class="paramname">k</td><td>nombre de clústers desitjats.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondició</dt><dd>algoritmo no és null. dataset està inicialitzat. k &gt; 0 si kmanual, k == -1 si colze. </dd></dl>
+<dl class="section post"><dt>Postcondició</dt><dd>resultatClustering conté els clústers generats per l'algorisme.</dd></dl>
+<dl class="exception"><dt>Excepcions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">NullPointerException</td><td>si l'algoritme és null. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a05abc5795a772211b2b5a08e1fefa93d" name="a05abc5795a772211b2b5a08e1fefa93d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a05abc5795a772211b2b5a08e1fefa93d">&#9670;&#160;</a></span>getDataset()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">ArrayList&lt; <a class="el" href="classclasses_1_1resposta_usuari_1_1_resposta_usuari.html">RespostaUsuari</a> &gt; controladors.ClusterAnalyzerCtrl.getDataset </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Retorna el dataset intern amb totes les respostes d'usuari.</p>
+<dl class="section pre"><dt>Precondició</dt><dd>Cert. </dd></dl>
+<dl class="section post"><dt>Postcondició</dt><dd>Cap.</dd></dl>
+<dl class="section return"><dt>Retorna</dt><dd>llista de respostes carregades. </dd></dl>
+
+</div>
+</div>
+<a id="afa092bad215b50e336497e0ac619ae77" name="afa092bad215b50e336497e0ac619ae77"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afa092bad215b50e336497e0ac619ae77">&#9670;&#160;</a></span>getEnquesta()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classclasses_1_1enquesta_1_1_enquesta.html">Enquesta</a> controladors.ClusterAnalyzerCtrl.getEnquesta </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Retorna l'enquesta actual associada al controlador.</p>
+<dl class="section pre"><dt>Precondició</dt><dd>Cert. </dd></dl>
+<dl class="section post"><dt>Postcondició</dt><dd>Cap.</dd></dl>
+<dl class="section return"><dt>Retorna</dt><dd>enquesta utilitzada. </dd></dl>
+
+</div>
+</div>
+<a id="ae49360e8c3c0a7c593c0c28533a44ac0" name="ae49360e8c3c0a7c593c0c28533a44ac0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae49360e8c3c0a7c593c0c28533a44ac0">&#9670;&#160;</a></span>getInstancia()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static <a class="el" href="classcontroladors_1_1_cluster_analyzer_ctrl.html">ClusterAnalyzerCtrl</a> controladors.ClusterAnalyzerCtrl.getInstancia </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Retorna la instància única del controlador (patró Singleton).</p>
+<dl class="section pre"><dt>Precondició</dt><dd>Cert. </dd></dl>
+<dl class="section post"><dt>Postcondició</dt><dd>Si no existia instància, se'n crea una. En cas contrari, retorna la ja existent.</dd></dl>
+<dl class="section return"><dt>Retorna</dt><dd>instància única de <a class="el" href="classcontroladors_1_1_cluster_analyzer_ctrl.html" title="Controlador principal per a l&#39;anàlisi de clustering d&#39;enquestes (Singleton).">ClusterAnalyzerCtrl</a>. </dd></dl>
+
+</div>
+</div>
+<a id="ab3e13dc59399ef19fe49f12066ef9d11" name="ab3e13dc59399ef19fe49f12066ef9d11"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab3e13dc59399ef19fe49f12066ef9d11">&#9670;&#160;</a></span>getResultatClustering()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">List&lt; <a class="el" href="classclasses_1_1cluster_1_1_cluster.html">Cluster</a> &gt; controladors.ClusterAnalyzerCtrl.getResultatClustering </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Accedeix al resultat del clustering.</p>
+<dl class="section pre"><dt>Precondició</dt><dd>Cert. </dd></dl>
+<dl class="section post"><dt>Postcondició</dt><dd>Cap.</dd></dl>
+<dl class="section return"><dt>Retorna</dt><dd>llista de clústers generats. </dd></dl>
+
+</div>
+</div>
+<a id="a3811ca03aa5a449e92ad97063a70e7ea" name="a3811ca03aa5a449e92ad97063a70e7ea"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3811ca03aa5a449e92ad97063a70e7ea">&#9670;&#160;</a></span>inicialitzarDataset()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void controladors.ClusterAnalyzerCtrl.inicialitzarDataset </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Inicialitza el dataset intern amb totes les respostes registrades a l’enquesta.</p>
+<dl class="section pre"><dt>Precondició</dt><dd>enquesta no és null i conté un mapa de respostes vàlid. </dd></dl>
+<dl class="section post"><dt>Postcondició</dt><dd>dataset conté totes les RespostaUsuari de l’enquesta. </dd></dl>
+
+</div>
+</div>
+<a id="a41e4e5c7b74aa1713442a9bc5ccfc0dc" name="a41e4e5c7b74aa1713442a9bc5ccfc0dc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a41e4e5c7b74aa1713442a9bc5ccfc0dc">&#9670;&#160;</a></span>interpretarSilhouette()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">String controladors.ClusterAnalyzerCtrl.interpretarSilhouette </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>silhouette</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Retorna la interpretació textual del Silhouette Index.</p>
+<dl class="params"><dt>Paràmetres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">silhouette</td><td>Valor del Silhouette Index.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondició</dt><dd>silhouette és un valor vàlid (entre -1 i 1). </dd></dl>
+<dl class="section post"><dt>Postcondició</dt><dd>Cap.</dd></dl>
+<dl class="section return"><dt>Retorna</dt><dd>Text descriptiu de la qualitat del clustering. </dd></dl>
+
+</div>
+</div>
+<a id="abfd310c363e3d4df8205f415a459b736" name="abfd310c363e3d4df8205f415a459b736"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abfd310c363e3d4df8205f415a459b736">&#9670;&#160;</a></span>obtenirSilhouetteIndex()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">double controladors.ClusterAnalyzerCtrl.obtenirSilhouetteIndex </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Retorna el Silhouette Index global del clustering actual.</p>
+<dl class="section pre"><dt>Precondició</dt><dd>resultatClustering no és null. </dd></dl>
+<dl class="section post"><dt>Postcondició</dt><dd>Cap.</dd></dl>
+<dl class="section return"><dt>Retorna</dt><dd>Valor del Silhouette Index (entre -1 i 1). </dd></dl>
+
+</div>
+</div>
+<a id="a9fb2f6b63e928d716d7f20d1d23a21ec" name="a9fb2f6b63e928d716d7f20d1d23a21ec"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9fb2f6b63e928d716d7f20d1d23a21ec">&#9670;&#160;</a></span>reiniciar()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void controladors.ClusterAnalyzerCtrl.reiniciar </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Reinicia l'estat del Singleton, eliminant l'instància actual.</p>
+<dl class="section pre"><dt>Precondició</dt><dd>Cert. </dd></dl>
+<dl class="section post"><dt>Postcondició</dt><dd>La propera crida a <a class="el" href="#ae49360e8c3c0a7c593c0c28533a44ac0">getInstancia()</a> crearà una nova instància. </dd></dl>
+
+</div>
+</div>
+<a id="a282dfc4ca617f878216f1ce8d2d6260b" name="a282dfc4ca617f878216f1ce8d2d6260b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a282dfc4ca617f878216f1ce8d2d6260b">&#9670;&#160;</a></span>setEnquesta()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void controladors.ClusterAnalyzerCtrl.setEnquesta </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classclasses_1_1enquesta_1_1_enquesta.html">Enquesta</a></td>          <td class="paramname"><span class="paramname"><em>enquesta</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Assigna una enquesta al controlador i inicialitza el dataset amb les respostes associades.</p>
+<dl class="params"><dt>Paràmetres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">enquesta</td><td>l'enquesta que es vol analitzar.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondició</dt><dd>enquesta no és null. </dd></dl>
+<dl class="section post"><dt>Postcondició</dt><dd>El dataset queda carregat amb totes les respostes de l'enquesta. </dd></dl>
+
+</div>
+</div>
+<a id="a12a9e376f2edecbf1837e859c8452220" name="a12a9e376f2edecbf1837e859c8452220"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a12a9e376f2edecbf1837e859c8452220">&#9670;&#160;</a></span>trobarClusterDePunt()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classclasses_1_1cluster_1_1_cluster.html">Cluster</a> controladors.ClusterAnalyzerCtrl.trobarClusterDePunt </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classclasses_1_1resposta_usuari_1_1_resposta_usuari.html">RespostaUsuari</a></td>          <td class="paramname"><span class="paramname"><em>punt</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Troba a quin cluster pertany un punt.</p>
+<dl class="section return"><dt>Retorna</dt><dd>Cluster que conté el punt o null si no el troba. </dd></dl>
+
+</div>
+</div>
+<a id="ab46223dfdd6edcbaec102442cf64480d" name="ab46223dfdd6edcbaec102442cf64480d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab46223dfdd6edcbaec102442cf64480d">&#9670;&#160;</a></span>trobarColze()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int controladors.ClusterAnalyzerCtrl.trobarColze </td>
+          <td>(</td>
+          <td class="paramtype">ArrayList&lt; Double &gt;</td>          <td class="paramname"><span class="paramname"><em>wcssValues</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>kMin</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Troba el punt de "colze" en la corba WCSS vs K utilitzant la segona derivada discreta.</p>
+<p>Aquest mètode calcula la segona derivada (acceleració del canvi) de la corba WCSS. El punt amb la màxima segona derivada indica on la millora es ralentitza més bruscament, que és el "colze" òptim.</p>
+<p>Aquest mètode és més robust que la distància perpendicular perquè:</p><ol type="1">
+<li>No depèn de la geometria de la línia</li>
+<li>Detecta canvis locals en la taxa de millora</li>
+<li>És menys sensible a outliers</li>
+</ol>
+<dl class="params"><dt>Paràmetres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">wcssValues</td><td>Llista de valors WCSS per a cada K. </td></tr>
+    <tr><td class="paramname">kMin</td><td>Valor mínim de K utilitzat.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondició</dt><dd>wcssValues té almenys 3 elements. kMin &gt;= 2. </dd></dl>
+<dl class="section post"><dt>Postcondició</dt><dd>Retorna un índex vàlid dins del rang [kMin, kMin + wcssValues.size()-1].</dd></dl>
+<dl class="section return"><dt>Retorna</dt><dd>Valor òptim de K (el punt del colze). </dd></dl>
+
+</div>
+</div>
+<a id="aff29ddf1b37de95084b3f7acee9e502f" name="aff29ddf1b37de95084b3f7acee9e502f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aff29ddf1b37de95084b3f7acee9e502f">&#9670;&#160;</a></span>trobarColzeCurvatura()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int controladors.ClusterAnalyzerCtrl.trobarColzeCurvatura </td>
+          <td>(</td>
+          <td class="paramtype">ArrayList&lt; Double &gt;</td>          <td class="paramname"><span class="paramname"><em>wcssValues</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>kMin</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Troba el punt de "colze" utilitzant el mètode de màxima curvatura (distància perpendicular).</p>
+<p>Aquest mètode és més robust que la segona derivada perquè:</p><ul>
+<li>Considera la geometria global de la corba</li>
+<li>Menys sensible al ruido en punts individuals</li>
+<li>Funciona bé amb corbes suaus</li>
+</ul>
+<dl class="params"><dt>Paràmetres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">wcssValues</td><td>Llista de valors WCSS normalitzats. </td></tr>
+    <tr><td class="paramname">kMin</td><td>Valor mínim de K utilitzat.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondició</dt><dd>wcssValues té almenys 3 elements. </dd></dl>
+<dl class="section post"><dt>Postcondició</dt><dd>Retorna el K amb màxima curvatura.</dd></dl>
+<dl class="section return"><dt>Retorna</dt><dd>Valor òptim de K segons curvatura. </dd></dl>
+
+</div>
+</div>
+<a id="ae7dacc77859519e954cadece219bf563" name="ae7dacc77859519e954cadece219bf563"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae7dacc77859519e954cadece219bf563">&#9670;&#160;</a></span>trobarMaximSilhouette()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int controladors.ClusterAnalyzerCtrl.trobarMaximSilhouette </td>
+          <td>(</td>
+          <td class="paramtype">ArrayList&lt; Double &gt;</td>          <td class="paramname"><span class="paramname"><em>silhouetteValues</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>kMin</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Troba el valor de K que maximitza el Silhouette Index.</p>
+<p>El Silhouette Index mesura la qualitat del clustering:</p><ul>
+<li>Valors propers a 1: clusters ben definits</li>
+<li>Valors propers a 0: clusters solapats</li>
+<li>Valors negatius: punts mal assignats</li>
+</ul>
+<dl class="params"><dt>Paràmetres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">silhouetteValues</td><td>Llista de valors Silhouette per a cada K. </td></tr>
+    <tr><td class="paramname">kMin</td><td>Valor mínim de K utilitzat.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondició</dt><dd>silhouetteValues té almenys 1 element. </dd></dl>
+<dl class="section post"><dt>Postcondició</dt><dd>Retorna el K amb màxim Silhouette.</dd></dl>
+<dl class="section return"><dt>Retorna</dt><dd>Valor de K amb millor Silhouette Index. </dd></dl>
+
+</div>
+</div>
+<h2 class="groupheader">Documentació de les Dades Membre</h2>
+<a id="a001aa93a5826738192d67cb9ac697bcf" name="a001aa93a5826738192d67cb9ac697bcf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a001aa93a5826738192d67cb9ac697bcf">&#9670;&#160;</a></span>dataset</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">ArrayList&lt;<a class="el" href="classclasses_1_1resposta_usuari_1_1_resposta_usuari.html">RespostaUsuari</a>&gt; controladors.ClusterAnalyzerCtrl.dataset</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="af5c9b3f144f3a2c9ba7b62c95482e074" name="af5c9b3f144f3a2c9ba7b62c95482e074"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af5c9b3f144f3a2c9ba7b62c95482e074">&#9670;&#160;</a></span>enquesta</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classclasses_1_1enquesta_1_1_enquesta.html">Enquesta</a> controladors.ClusterAnalyzerCtrl.enquesta</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a9c6fc2ef71d342785ab42f557680a3f8" name="a9c6fc2ef71d342785ab42f557680a3f8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9c6fc2ef71d342785ab42f557680a3f8">&#9670;&#160;</a></span>instancia</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classcontroladors_1_1_cluster_analyzer_ctrl.html">ClusterAnalyzerCtrl</a> controladors.ClusterAnalyzerCtrl.instancia = null</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a2e353c1800ff8ab1cf5cc78b65f29e93" name="a2e353c1800ff8ab1cf5cc78b65f29e93"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2e353c1800ff8ab1cf5cc78b65f29e93">&#9670;&#160;</a></span>preguntes</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">ArrayList&lt;<a class="el" href="classclasses_1_1pregunta_1_1_pregunta.html">Pregunta</a>&gt; controladors.ClusterAnalyzerCtrl.preguntes</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a6e055f086aae31d1b038d7ee47f780d2" name="a6e055f086aae31d1b038d7ee47f780d2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6e055f086aae31d1b038d7ee47f780d2">&#9670;&#160;</a></span>resultatClustering</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">List&lt;<a class="el" href="classclasses_1_1cluster_1_1_cluster.html">Cluster</a>&gt; controladors.ClusterAnalyzerCtrl.resultatClustering</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<hr/>La documentació d'aquesta classe es va generar a partir del següent fitxer:<ul>
+<li>C:/Users/mario/Documents/uni/prop/subgrup-prop33.2/FONTS/main/controladors/<a class="el" href="_cluster_analyzer_ctrl_8java.html">ClusterAnalyzerCtrl.java</a></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Generat per&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.11.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

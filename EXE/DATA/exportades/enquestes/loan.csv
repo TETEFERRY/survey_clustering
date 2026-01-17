@@ -1,0 +1,11 @@
+QualitativaNoOrdenada;Gender;opcional;Male;Female
+QualitativaNoOrdenada;Married;opcional;Yes;No
+QualitativaOrdenada;Dependents;opcional;0;1;2;3+
+QualitativaNoOrdenada;Education;opcional;Graduate;Not Graduate
+QualitativaNoOrdenada;Self_Employed;opcional;Yes;No
+Numerica;ApplicantIncome;opcional
+Numerica;CoapplicantIncome;opcional
+Numerica;LoanAmount;opcional
+Numerica;Loan_Amount_Term;opcional
+QualitativaNoOrdenada;Credit_History;opcional;0;1
+QualitativaNoOrdenada;Property_Area;opcional;Urban;Semiurban;Rural

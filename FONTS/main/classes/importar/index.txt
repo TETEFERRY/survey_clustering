@@ -1,0 +1,36 @@
+================================================================================
+DIRECTORI IMPORTAR
+================================================================================
+
+Aquest directori conte la classe que gestiona la importacio de dades des de
+fitxers CSV.
+
+FITXER:
+
+  Importar.java
+    Classe encarregada d'importar enquestes i respostes des de fitxers CSV.
+    
+    Funcionalitats:
+    - Importar enquestes des de fitxers CSV (format: titol.csv)
+    - Importar respostes des de fitxers CSV (format: titol_respostes.csv)
+    - Parsejar diferents tipus de preguntes i respostes
+    - Validar format dels fitxers CSV
+    - Gestionar errors d'importacio
+    
+    Format CSV:
+    - Separador de columnes: ';'
+    - NO utilitzar capceleres
+    - Cada fila representa una pregunta o resposta
+    
+    Enquestes:
+      Columnes: TipusPregunta;Enunciat;Obligatoria;[Opcions...]
+      
+    Respostes:
+      Columnes: IdUsuari;Resposta1;Resposta2;...
+
+NOTES:
+  - Els fitxers CSV es troben a EXE/DATA/
+  - Consulteu EXE/DATA/index.txt per mes detalls sobre el format
+  - Per importar, nomes cal especificar el titol, mai '.csv'
+
+================================================================================

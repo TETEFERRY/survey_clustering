@@ -1,0 +1,19 @@
+El format del csv ha de ser el següent:
+El nom del archiu ha de ser el nomEnquesta.csv
+Cada línia és una pregunta, el format és el següent: tipus;enunciat;opc;info. Si no te info cal posar ;info
+- tipus és alguna de les seguents opcions dintre de {Numerica,Lliure,MultipleChoice,QualitativaOrdenada,QualitativaNoOrdenada}
+- enunciat és l'enunciat de la pregunta.
+- opc és igual a opcional si la pregunta és opcional o obligatoria si no ho és.
+info depen del tipus de pregunta:
+- Numerica-> no te
+- Lliure-> no te
+- MultipleChoice->diferents opcions de tria, cada opcio separada per ';' sense espais
+- QualitativaNoOrdenada->diferents opcions de tria, cada opcio separada per ';' sense espais
+- QualitativaOrdenada->diferents opcions de tria, cada opcio separada per ';' sense espais
+
+exemple:
+Numerica;Cuantos años tienes?;obligatoria
+Lliure;Donde vives;obligatoria
+MultipleChoice;Que assignaturas haces;obligatoria;Mates;Catalan;Caste;Geografia;PutaFib
+QualitativaOrdenada;Que año de la ESO estas?;obligatoria;primero;segundo;tercero;cuarto
+QualitativaNoOrdenada;Color de ojos;obligatoria;rojo;azul;verde;negro;marron

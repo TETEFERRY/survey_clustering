@@ -1,0 +1,15 @@
+<map id="Jerarquia Gràfica de la Classe" name="Jerarquia Gràfica de la Classe">
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,132,95,159"/>
+<area shape="rect" id="Node000001" href="$classinterficie_1_1_analisis_view.html" title="Vista per a la gestió i execució d&#39;anàlisis de clustering." alt="" coords="170,5,320,32"/>
+<area shape="poly" id="edge4_Node000000_Node000001" title=" " alt="" coords="66,118,98,78,118,58,141,42,172,30,168,34,144,46,122,62,102,82,70,121"/>
+<area shape="rect" id="Node000002" href="$classinterficie_1_1_creacio_view.html" title="Vista de la creació d&#39;enquestes." alt="" coords="171,56,319,83"/>
+<area shape="poly" id="edge5_Node000000_Node000002" title=" " alt="" coords="84,121,142,92,180,82,176,85,144,97,87,126"/>
+<area shape="rect" id="Node000003" href="$classinterficie_1_1_gestio_respostes_view.html" title="Vista de la gestió de respostes." alt="" coords="143,107,347,133"/>
+<area shape="poly" id="edge6_Node000000_Node000003" title=" " alt="" coords="109,135,144,132,140,135,111,140"/>
+<area shape="rect" id="Node000004" href="$classinterficie_1_1_gestionar_usuaris_view.html" title="Vista per gestionar usuaris (només accessible per Admins)" alt="" coords="143,157,347,184"/>
+<area shape="poly" id="edge7_Node000000_Node000004" title=" " alt="" coords="109,150,144,156,140,159,111,156"/>
+<area shape="rect" id="Node000005" href="$classinterficie_1_1_main_page.html" title="Vista de la pàgina principal." alt="" coords="179,208,311,235"/>
+<area shape="poly" id="edge8_Node000000_Node000005" title=" " alt="" coords="86,165,144,194,181,207,176,208,142,198,85,170"/>
+<area shape="rect" id="Node000006" href="$classinterficie_1_1_respondre_view.html" title="Vista per respondre enquestes. Permet a l&#39;usuari respondre una enquesta. Es mostren totes les pregunt..." alt="" coords="162,259,328,285"/>
+<area shape="poly" id="edge9_Node000000_Node000006" title=" " alt="" coords="69,169,102,209,122,228,144,244,170,258,165,258,141,249,118,232,98,213,67,174"/>
+</map>

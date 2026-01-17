@@ -1,0 +1,29 @@
+================================================================================
+DIRECTORI ENQUESTA
+================================================================================
+
+Aquest directori conte la classe que representa una enquesta.
+
+FITXER:
+
+  Enquesta.java
+    Representacio d'una enquesta completa amb preguntes.
+    
+    Atributs principals:
+    - Titol de l'enquesta
+    - Llista de preguntes
+    - Llista de respostes d'usuaris (opcional)
+    
+    Funcionalitats:
+    - Afegir/eliminar preguntes
+    - Gestionar respostes d'usuaris
+    - Validar respostes
+    - Exportar/importar enquestes des de CSV
+    - Consultar estadistiques de respostes
+
+NOTES:
+  - Una enquesta pot tenir diferents tipus de preguntes
+  - Les preguntes poden ser obligatories o opcionals
+  - Suporta importacio/exportacio en format CSV
+
+================================================================================

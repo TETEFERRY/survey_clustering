@@ -1,0 +1,6 @@
+var searchData=
+[
+  ['borrarenquesta_0',['borrarEnquesta',['../classclasses_1_1persistencia_1_1_persistencia.html#ae8c066bf858288ce2ff057e2954263e9',1,'classes.persistencia.Persistencia.borrarEnquesta()'],['../classcontroladors_1_1_controlador_domini.html#a8086874ebafaea9436e7991dc3feb5aa',1,'controladors.ControladorDomini.borrarEnquesta()'],['../classcontroladors_1_1_controlador_persistencia.html#a1afadd54eef01679c984f381dbafb32d',1,'controladors.ControladorPersistencia.borrarEnquesta()'],['../classcontroladors_1_1_controlador_presentacio.html#a6a0f27873a4c39a9c642971acfa834f6',1,'controladors.ControladorPresentacio.borrarEnquesta()']]],
+  ['borrarresposta_1',['borrarResposta',['../classcontroladors_1_1_controlador_domini.html#a5c190dc04d5a41b5849fd8486992ee20',1,'controladors.ControladorDomini.borrarResposta()'],['../classcontroladors_1_1_controlador_presentacio.html#a38713f1e8ff2bddc49156d62fd6e3552',1,'controladors.ControladorPresentacio.borrarResposta()']]],
+  ['borrarusuari_2',['borrarUsuari',['../classclasses_1_1persistencia_1_1_persistencia.html#af6e1d3f6789774ff1e2ef987e9d5045c',1,'classes.persistencia.Persistencia.borrarUsuari()'],['../classcontroladors_1_1_controlador_persistencia.html#ab77aa598dd1c0e62f2ae5475c16fa0c6',1,'controladors.ControladorPersistencia.borrarUsuari()']]]
+];

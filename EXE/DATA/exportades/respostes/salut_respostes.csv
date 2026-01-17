@@ -1,0 +1,50 @@
+persona01;22;Dona;165;58;7-8h;3-4;Ioga;8;No;Mai;Vegetariana;1 cop;Sí;6;Moderat;Sí, diàriament;1;No;Bona;Sí, sempre
+persona02;45;Home;178;82;6-7h;1-2;Cardio;5;Ocasionalment;3-5 cops;Omnívora;2-3 cops;No;9;Alt;No;3;Sí;Regular;Sovint
+persona03;31;Dona;162;55;Més de 8h;5-6;Ioga;10;No;Mai;Vegana;Mai;Sí;4;Baix;Sí, diàriament;0;No;Molt bona;Sí, sempre
+persona04;28;Home;175;75;5-6h;3-4;Peses;6;No;1-2 cops;Omnívora;2-3 cops;Sí;8;Moderat;Sí, ocasionalment;2;No;Bona;Sovint
+persona05;52;Dona;158;68;6-7h;0;Cap;4;No;Mai;Omnívora;4-5 cops;No;7;Alt;No;5;Sí;Dolenta;Rarament
+persona06;19;Altre;170;62;Menys de 5h;1-2;Esports d'equip;7;No;3-5 cops;Omnívora;Cada dia;No;12;Molt alt;No;1;No;Molt dolenta;Mai
+persona07;38;Home;182;88;7-8h;5-6;Cardio;9;No;1-2 cops;Pescetariana;1 cop;Sí;5;Baix;Sí, ocasionalment;1;No;Molt bona;Sí, sempre
+persona08;26;Dona;168;60;6-7h;3-4;Ioga;8;No;Mai;Vegetariana;Mai;Sí;6;Moderat;Sí, diàriament;2;No;Bona;Sí, sempre
+persona09;41;Home;176;79;5-6h;1-2;Peses;5;Sí;6+ cops;Omnívora;4-5 cops;No;10;Molt alt;No;4;No;Dolenta;Sovint
+persona10;33;Dona;160;52;Més de 8h;7;Cardio;12;No;Mai;Vegana;Mai;Sí;3;Molt baix;Sí, diàriament;0;No;Molt bona;Sí, sempre
+persona11;29;Home;180;77;7-8h;3-4;Esports d'equip;7;No;1-2 cops;Omnívora;2-3 cops;No;7;Moderat;Sí, ocasionalment;1;No;Bona;Sí, sempre
+persona12;47;Dona;165;70;6-7h;1-2;Ioga;6;Ocasionalment;3-5 cops;Omnívora;2-3 cops;Sí;8;Alt;No;6;Sí;Regular;Sovint
+persona13;24;Home;172;68;5-6h;5-6;Peses;8;No;1-2 cops;Omnívora;1 cop;Sí;9;Moderat;No;1;No;Bona;Sí, sempre
+persona14;36;Dona;163;58;7-8h;3-4;Ioga;9;No;Mai;Vegetariana;Mai;Sí;5;Baix;Sí, diàriament;1;No;Molt bona;Sí, sempre
+persona15;50;Home;177;85;6-7h;0;Cap;4;Sí;6+ cops;Omnívora;4-5 cops;No;11;Molt alt;No;7;Sí;Dolenta;Rarament
+persona16;21;Dona;167;56;Menys de 5h;1-2;Cardio;6;No;3-5 cops;Omnívora;Cada dia;No;13;Alt;No;0;No;Molt dolenta;Mai
+persona17;39;Home;181;80;7-8h;5-6;Esports d'equip;8;No;1-2 cops;Omnívora;1 cop;Sí;6;Moderat;Sí, ocasionalment;2;No;Bona;Sí, sempre
+persona18;27;Dona;161;54;Més de 8h;3-4;Ioga;10;No;Mai;Vegana;Mai;Sí;4;Baix;Sí, diàriament;1;No;Molt bona;Sí, sempre
+persona19;44;Home;179;83;5-6h;1-2;Peses;5;Ocasionalment;3-5 cops;Omnívora;2-3 cops;No;9;Alt;No;4;No;Regular;Sovint
+persona20;32;Dona;164;59;7-8h;5-6;Cardio;9;No;Mai;Pescetariana;1 cop;Sí;5;Baix;Sí, ocasionalment;1;No;Molt bona;Sí, sempre
+persona21;25;Home;174;72;6-7h;3-4;Esports d'equip;7;No;1-2 cops;Omnívora;2-3 cops;No;8;Moderat;No;2;No;Bona;Sovint
+persona22;48;Dona;159;67;6-7h;0;Cap;5;No;Mai;Omnívora;4-5 cops;Sí;7;Alt;No;5;Sí;Dolenta;Rarament
+persona23;23;Altre;171;64;Menys de 5h;1-2;Cardio;6;No;3-5 cops;Omnívora;Cada dia;No;12;Molt alt;No;1;No;Molt dolenta;Mai
+persona24;37;Home;183;87;7-8h;5-6;Peses;8;No;1-2 cops;Omnívora;1 cop;Sí;6;Moderat;Sí, ocasionalment;2;No;Bona;Sí, sempre
+persona25;30;Dona;166;57;Més de 8h;7;Ioga;11;No;Mai;Vegana;Mai;Sí;3;Molt baix;Sí, diàriament;0;No;Molt bona;Sí, sempre
+persona26;42;Home;178;81;5-6h;1-2;Cardio;5;Sí;6+ cops;Omnívora;4-5 cops;No;10;Molt alt;No;6;Sí;Dolenta;Sovint
+persona27;28;Dona;162;55;7-8h;3-4;Ioga;8;No;Mai;Vegetariana;1 cop;Sí;6;Moderat;Sí, diàriament;1;No;Bona;Sí, sempre
+persona28;51;Home;176;84;6-7h;0;Cap;4;Ocasionalment;3-5 cops;Omnívora;2-3 cops;No;8;Alt;No;4;Sí;Regular;Rarament
+persona29;20;Dona;169;60;Menys de 5h;1-2;Esports d'equip;7;No;3-5 cops;Omnívora;Cada dia;No;14;Alt;No;1;No;Molt dolenta;Mai
+persona30;35;Home;180;78;7-8h;5-6;Cardio;9;No;1-2 cops;Pescetariana;1 cop;Sí;5;Baix;Sí, ocasionalment;2;No;Molt bona;Sí, sempre
+persona31;26;Dona;163;56;6-7h;3-4;Ioga;8;No;Mai;Vegetariana;Mai;Sí;6;Moderat;Sí, diàriament;1;No;Bona;Sí, sempre
+persona32;46;Home;177;82;5-6h;1-2;Peses;5;Sí;6+ cops;Omnívora;4-5 cops;No;9;Molt alt;No;5;No;Dolenta;Sovint
+persona33;34;Dona;161;53;Més de 8h;7;Cardio;12;No;Mai;Vegana;Mai;Sí;3;Molt baix;Sí, diàriament;0;No;Molt bona;Sí, sempre
+persona34;29;Home;175;74;7-8h;3-4;Esports d'equip;7;No;1-2 cops;Omnívora;2-3 cops;No;7;Moderat;Sí, ocasionalment;2;No;Bona;Sí, sempre
+persona35;49;Dona;164;69;6-7h;0;Cap;5;No;Mai;Omnívora;4-5 cops;Sí;8;Alt;No;6;Sí;Dolenta;Rarament
+persona36;22;Home;173;70;Menys de 5h;1-2;Peses;6;No;3-5 cops;Omnívora;Cada dia;No;11;Alt;No;1;No;Molt dolenta;Mai
+persona37;40;Dona;167;61;7-8h;5-6;Ioga;9;No;Mai;Vegetariana;1 cop;Sí;5;Baix;Sí, diàriament;1;No;Molt bona;Sí, sempre
+persona38;31;Home;181;79;6-7h;3-4;Cardio;8;No;1-2 cops;Omnívora;2-3 cops;Sí;7;Moderat;No;2;No;Bona;Sovint
+persona39;53;Dona;160;68;5-6h;0;Cap;4;Ocasionalment;3-5 cops;Omnívora;4-5 cops;No;9;Alt;No;7;Sí;Regular;Rarament
+persona40;24;Altre;170;63;Més de 8h;3-4;Ioga;10;No;Mai;Vegana;Mai;Sí;4;Baix;Sí, diàriament;1;No;Molt bona;Sí, sempre
+persona41;38;Home;179;80;7-8h;5-6;Esports d'equip;8;No;1-2 cops;Omnívora;1 cop;Sí;6;Moderat;Sí, ocasionalment;2;No;Bona;Sí, sempre
+persona42;27;Dona;165;58;6-7h;3-4;Ioga;8;No;Mai;Vegetariana;Mai;Sí;6;Moderat;Sí, diàriament;1;No;Bona;Sí, sempre
+persona43;45;Home;178;83;5-6h;1-2;Peses;5;Sí;6+ cops;Omnívora;4-5 cops;No;10;Molt alt;No;5;Sí;Dolenta;Sovint
+persona44;33;Dona;162;55;Més de 8h;7;Cardio;11;No;Mai;Vegana;Mai;Sí;3;Molt baix;Sí, diàriament;0;No;Molt bona;Sí, sempre
+persona45;28;Home;176;75;7-8h;3-4;Esports d'equip;7;No;1-2 cops;Omnívora;2-3 cops;No;8;Moderat;Sí, ocasionalment;2;No;Bona;Sí, sempre
+persona46;50;Dona;163;70;6-7h;0;Cap;5;No;Mai;Omnívora;4-5 cops;Sí;7;Alt;No;6;Sí;Dolenta;Rarament
+persona47;21;Home;172;68;Menys de 5h;1-2;Cardio;6;No;3-5 cops;Omnívora;Cada dia;No;13;Alt;No;1;No;Molt dolenta;Mai
+persona48;39;Dona;166;60;7-8h;5-6;Ioga;9;No;Mai;Pescetariana;1 cop;Sí;5;Baix;Sí, diàriament;1;No;Molt bona;Sí, sempre
+persona49;32;Home;180;78;6-7h;3-4;Peses;8;No;1-2 cops;Omnívora;2-3 cops;Sí;7;Moderat;No;2;No;Bona;Sovint
+persona50;47;Dona;161;67;5-6h;0;Cap;4;Ocasionalment;3-5 cops;Omnívora;4-5 cops;No;9;Alt;No;5;Sí;Regular;Rarament

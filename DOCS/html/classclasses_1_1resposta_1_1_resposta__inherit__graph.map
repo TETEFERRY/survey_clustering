@@ -1,0 +1,13 @@
+<map id="classes.resposta.Resposta" name="classes.resposta.Resposta">
+<area shape="rect" id="Node000001" title="Classe abstracta que representa una resposta genèrica." alt="" coords="5,147,186,173"/>
+<area shape="rect" id="Node000002" href="$classclasses_1_1resposta_1_1_resposta_lliure.html" title="Resposta Lliure." alt="" coords="234,5,414,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="123,134,172,96,232,58,260,47,256,50,235,62,175,100,126,138"/>
+<area shape="rect" id="Node000003" href="$classclasses_1_1resposta_1_1_resposta_multiple_choice.html" title="Resposta Multiple Choice." alt="" coords="234,72,414,115"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="157,139,250,114,246,117,160,144"/>
+<area shape="rect" id="Node000004" href="$classclasses_1_1resposta_1_1_resposta_numerica.html" title="Resposta Numerica." alt="" coords="234,139,414,181"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="200,157,236,159,231,161,202,163"/>
+<area shape="rect" id="Node000005" href="$classclasses_1_1resposta_1_1_resposta_qualitativa_no_ordenada.html" title="Resposta Qualitativa No Ordenada." alt="" coords="234,205,414,248"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="159,176,251,204,246,206,158,181"/>
+<area shape="rect" id="Node000006" href="$classclasses_1_1resposta_1_1_resposta_qualitativa_ordenada.html" title="Resposta Qualitativa Ordenada." alt="" coords="234,272,414,315"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="125,181,175,220,235,258,261,272,255,271,232,262,172,224,124,186"/>
+</map>

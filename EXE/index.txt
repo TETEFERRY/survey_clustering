@@ -1,0 +1,40 @@
+================================================================================
+DIRECTORI EXE
+================================================================================
+
+Aquest directori conte els executables i les dades del projecte.
+
+ESTRUCTURA:
+
+  DATA/
+    Fitxers de dades en format CSV per importar al programa:
+    - Enquestes: fitxers amb nom "titol.csv"
+    - Respostes: fitxers amb nom "titol_respostes.csv"
+
+    Jocs de prova inclosos a exportades:
+    - facil.csv / facil_respostes.csv
+    - loan.csv / loan_respostes.csv
+    - estudi / estudi_respostes.csv
+    - salut / salut_respostes.csv
+    - xarxes / xarxes_respostes.csv
+
+    Arxius:
+    - usuaris.csv (base de dades d'usuaris)
+
+    Carpeta admin:
+    - Carpeta personal de l'administrador.
+    
+    Consulteu DATA/index.txt per mes informacio sobre el format dels fitxers.
+  
+  main/
+    Fitxers binaris del programa principal.
+  
+  test/
+    Fitxers binaris dels tests. 
+
+NOTES:
+  - Els fitxers CSV utilitzen ';' com a separador de columnes
+  - NO utilitzeu capceleres als fitxers CSV
+  - Per importar, nomes cal especificar el titol, mai l'extensio '.csv'
+
+================================================================================

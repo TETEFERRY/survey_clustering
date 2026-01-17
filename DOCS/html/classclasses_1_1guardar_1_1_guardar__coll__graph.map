@@ -1,0 +1,13 @@
+<map id="classes.guardar.Guardar" name="classes.guardar.Guardar">
+<area shape="rect" id="Node000001" title="Transformador a Strings guardables en el format .csv (Singleton)" alt="" coords="32,293,195,320"/>
+<area shape="rect" id="Node000002" href="$classclasses_1_1guardar_1_1_guardar.html" title="Transformador a Strings guardables en el format .csv (Singleton)" alt="" coords="256,203,419,229"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="294,237,146,295,145,290,289,234"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="435,208,446,216,438,224,420,227,419,221,435,219,441,216,434,213"/>
+<area shape="rect" id="Node000003" href="$classcontroladors_1_1_controlador_persistencia.html" title="ControladorPersistencia (Singleton)" alt="" coords="32,96,195,139"/>
+<area shape="poly" id="edge7_Node000001_Node000003" title=" " alt="" coords="109,152,107,191,107,229,114,294,109,292,102,229,102,190,107,157"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="175,142,310,201,306,203,175,148"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="210,108,222,117,214,126,197,129,194,124,211,121,217,117,211,113"/>
+<area shape="rect" id="Node000004" href="$classclasses_1_1persistencia_1_1_persistencia.html" title="Persistencia (Singleton)" alt="" coords="5,5,222,32"/>
+<area shape="poly" id="edge5_Node000003_Node000004" title=" " alt="" coords="114,45,116,96,111,95,113,50"/>
+<area shape="poly" id="edge6_Node000004_Node000004" title=" " alt="" coords="237,11,248,19,240,26,223,28,221,24,238,21,243,19,237,16"/>
+</map>

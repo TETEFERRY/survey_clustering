@@ -1,0 +1,287 @@
+\doxysection{Referència de la Classe algoritme.\+KMeans}
+\hypertarget{classalgoritme_1_1_k_means}{}\label{classalgoritme_1_1_k_means}\index{algoritme.KMeans@{algoritme.KMeans}}
+
+
+Implementació de K-\/means amb multi-\/start per a objectes de tipus Resposta\+Usuari.  
+
+
+
+
+Diagrama d\textquotesingle{}Herència per a algoritme.\+KMeans\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=180pt]{classalgoritme_1_1_k_means__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Diagrama de col·laboració per a algoritme.\+KMeans\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=250pt]{classalgoritme_1_1_k_means__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Mètodes públics}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classalgoritme_1_1_k_means_a1a6bd7e29ed6afbcca8547f7fb354de4}{KMeans}} ()
+\item 
+\mbox{\hyperlink{classalgoritme_1_1_k_means_aa8f16a9a9eb4135b263ac238eb7cceb1}{KMeans}} (long seed)
+\item 
+List$<$ \mbox{\hyperlink{classclasses_1_1cluster_1_1_cluster}{Cluster}} $>$ \mbox{\hyperlink{classalgoritme_1_1_k_means_a19e3f13183f01091719688c993a7bd5e}{ejecutar}} (Array\+List$<$ \mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} $>$ dataset, int k, Array\+List$<$ \mbox{\hyperlink{classclasses_1_1pregunta_1_1_pregunta}{Pregunta}} $>$ preguntes)
+\item 
+List$<$ \mbox{\hyperlink{classclasses_1_1cluster_1_1_cluster}{Cluster}} $>$ \mbox{\hyperlink{classalgoritme_1_1_k_means_a3c9c3e4afafd23b157bb54829156b14d}{ejecutar\+Millor}} (Array\+List$<$ \mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} $>$ dataset, int k, Array\+List$<$ \mbox{\hyperlink{classclasses_1_1pregunta_1_1_pregunta}{Pregunta}} $>$ preguntes, int num\+Intents)
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Mètodes Privats}
+\begin{DoxyCompactItemize}
+\item 
+List$<$ \mbox{\hyperlink{classclasses_1_1cluster_1_1_cluster}{Cluster}} $>$ \mbox{\hyperlink{classalgoritme_1_1_k_means_a3b62e61c768d91ac026dff75629b8ed4}{executar\+Una\+Vegada}} (Array\+List$<$ \mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} $>$ dataset, int k, Array\+List$<$ \mbox{\hyperlink{classclasses_1_1pregunta_1_1_pregunta}{Pregunta}} $>$ preguntes)
+\item 
+Array\+List$<$ \mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} $>$ \mbox{\hyperlink{classalgoritme_1_1_k_means_ab2626dfcf996e89292dac15605ade162}{inicialitzar\+Centroides\+Aleatoris}} (Array\+List$<$ \mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} $>$ dataset, int k)
+\item 
+int \mbox{\hyperlink{classalgoritme_1_1_k_means_a4d985fef06dcc7e4a7e0f99d811bb60f}{trobar\+Cluster\+Mes\+Proper}} (\mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} resposta, Array\+List$<$ \mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} $>$ centroides)
+\item 
+double \mbox{\hyperlink{classalgoritme_1_1_k_means_a63c776ad52cbc3154bf5088b7146f1fa}{calcular\+Inercia}} (List$<$ \mbox{\hyperlink{classclasses_1_1cluster_1_1_cluster}{Cluster}} $>$ clusters)
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Atributs Privats}
+\begin{DoxyCompactItemize}
+\item 
+final Random \mbox{\hyperlink{classalgoritme_1_1_k_means_addd4fa96abb3f2d1ec9bd63cb79a9e34}{random}}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Atributs Privats Estàtics}
+\begin{DoxyCompactItemize}
+\item 
+static final int \mbox{\hyperlink{classalgoritme_1_1_k_means_acc9381a2595b4269745159d404a50ea0}{MAX\+\_\+\+ITERACIONS}} = 100
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Descripció Detallada}
+Implementació de K-\/means amb multi-\/start per a objectes de tipus Resposta\+Usuari. 
+
+Agrupa les respostes en k clústers\+:
+\begin{DoxyEnumerate}
+\item Inicialitza centroides aleatoris.
+\item Assigna cada resposta al centroide més proper.
+\item Recalcula els centroides com la resposta mitjana o representativa.
+\item Repeteix fins a convergència o fins al màxim d\textquotesingle{}iteracions.
+\item Executa múltiples vegades (multi-\/start) i retorna la millor solució per inèrcia.
+\end{DoxyEnumerate}
+
+\begin{DoxyAuthor}{Autor}
+Ferran C 
+\end{DoxyAuthor}
+
+
+\doxysubsection{Documentació del Constructor i el Destructor}
+\Hypertarget{classalgoritme_1_1_k_means_a1a6bd7e29ed6afbcca8547f7fb354de4}\index{algoritme.KMeans@{algoritme.KMeans}!KMeans@{KMeans}}
+\index{KMeans@{KMeans}!algoritme.KMeans@{algoritme.KMeans}}
+\doxysubsubsection{\texorpdfstring{KMeans()}{KMeans()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{classalgoritme_1_1_k_means_a1a6bd7e29ed6afbcca8547f7fb354de4} 
+algoritme.\+KMeans.\+KMeans (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+\begin{DoxyPrecond}{Precondició}
+Cert. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+Crea una instància de \doxylink{classalgoritme_1_1_k_means}{KMeans} amb generador aleatori per defecte. 
+\end{DoxyPostcond}
+\Hypertarget{classalgoritme_1_1_k_means_aa8f16a9a9eb4135b263ac238eb7cceb1}\index{algoritme.KMeans@{algoritme.KMeans}!KMeans@{KMeans}}
+\index{KMeans@{KMeans}!algoritme.KMeans@{algoritme.KMeans}}
+\doxysubsubsection{\texorpdfstring{KMeans()}{KMeans()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{classalgoritme_1_1_k_means_aa8f16a9a9eb4135b263ac238eb7cceb1} 
+algoritme.\+KMeans.\+KMeans (\begin{DoxyParamCaption}\item[{long}]{seed}{}\end{DoxyParamCaption})}
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em seed} & llavor per inicialitzar el generador aleatori. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+Cert. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+Crea una instància de \doxylink{classalgoritme_1_1_k_means}{KMeans} utilitzant la llavor indicada, garantint reproduïbilitat en la inicialització dels centroides. 
+\end{DoxyPostcond}
+
+
+\doxysubsection{Documentació de les Funcions Membre}
+\Hypertarget{classalgoritme_1_1_k_means_a63c776ad52cbc3154bf5088b7146f1fa}\index{algoritme.KMeans@{algoritme.KMeans}!calcularInercia@{calcularInercia}}
+\index{calcularInercia@{calcularInercia}!algoritme.KMeans@{algoritme.KMeans}}
+\doxysubsubsection{\texorpdfstring{calcularInercia()}{calcularInercia()}}
+{\footnotesize\ttfamily \label{classalgoritme_1_1_k_means_a63c776ad52cbc3154bf5088b7146f1fa} 
+double algoritme.\+KMeans.\+calcular\+Inercia (\begin{DoxyParamCaption}\item[{List$<$ \mbox{\hyperlink{classclasses_1_1cluster_1_1_cluster}{Cluster}} $>$}]{clusters}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+Calcula la inèrcia total del clustering.
+
+La inèrcia és la suma de les distàncies quadràtiques de cada punt al centroide del seu clúster. Valor més baix indica millor clustering.
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em clusters} & llista de clústers a avaluar.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+clusters no és null. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+Retorna un valor \texorpdfstring{$>$}{>}= 0 que representa la inèrcia total.
+\end{DoxyPostcond}
+\begin{DoxyReturn}{Retorna}
+inèrcia total del clustering. 
+\end{DoxyReturn}
+\Hypertarget{classalgoritme_1_1_k_means_a19e3f13183f01091719688c993a7bd5e}\index{algoritme.KMeans@{algoritme.KMeans}!ejecutar@{ejecutar}}
+\index{ejecutar@{ejecutar}!algoritme.KMeans@{algoritme.KMeans}}
+\doxysubsubsection{\texorpdfstring{ejecutar()}{ejecutar()}}
+{\footnotesize\ttfamily \label{classalgoritme_1_1_k_means_a19e3f13183f01091719688c993a7bd5e} 
+List$<$ \mbox{\hyperlink{classclasses_1_1cluster_1_1_cluster}{Cluster}} $>$ algoritme.\+KMeans.\+ejecutar (\begin{DoxyParamCaption}\item[{Array\+List$<$ \mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} $>$}]{dataset}{, }\item[{int}]{k}{, }\item[{Array\+List$<$ \mbox{\hyperlink{classclasses_1_1pregunta_1_1_pregunta}{Pregunta}} $>$}]{preguntes}{}\end{DoxyParamCaption})}
+
+Executa l\textquotesingle{}algorisme k-\/means amb multi-\/start sobre un conjunt de respostes. Executa 5 intents amb diferents inicialitzacions aleatòries i retorna el clustering amb menor inèrcia.
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em dataset} & conjunt de respostes dels usuaris. \\
+\hline
+{\em k} & nombre de clústers que es volen crear. \\
+\hline
+{\em preguntes} & llista de preguntes associades a les respostes.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+dataset no és null. preguntes no és null. 0 \texorpdfstring{$<$}{<} k ≤ dataset.\+size(). 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+Retorna una llista de k clústers amb les respostes assignades i els centroides calculats. Si k és invàlid o dataset és buit, retorna una llista buida.
+\end{DoxyPostcond}
+\begin{DoxyReturn}{Retorna}
+llista de clústers resultants amb la millor inèrcia. 
+\end{DoxyReturn}
+
+
+Implementa \mbox{\hyperlink{interfacealgoritme_1_1_algoritmo_a128954f9b6df498e6acca91df11dd9d5}{algoritme.\+Algoritmo}}.
+
+\Hypertarget{classalgoritme_1_1_k_means_a3c9c3e4afafd23b157bb54829156b14d}\index{algoritme.KMeans@{algoritme.KMeans}!ejecutarMillor@{ejecutarMillor}}
+\index{ejecutarMillor@{ejecutarMillor}!algoritme.KMeans@{algoritme.KMeans}}
+\doxysubsubsection{\texorpdfstring{ejecutarMillor()}{ejecutarMillor()}}
+{\footnotesize\ttfamily \label{classalgoritme_1_1_k_means_a3c9c3e4afafd23b157bb54829156b14d} 
+List$<$ \mbox{\hyperlink{classclasses_1_1cluster_1_1_cluster}{Cluster}} $>$ algoritme.\+KMeans.\+ejecutar\+Millor (\begin{DoxyParamCaption}\item[{Array\+List$<$ \mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} $>$}]{dataset}{, }\item[{int}]{k}{, }\item[{Array\+List$<$ \mbox{\hyperlink{classclasses_1_1pregunta_1_1_pregunta}{Pregunta}} $>$}]{preguntes}{, }\item[{int}]{num\+Intents}{}\end{DoxyParamCaption})}
+
+Executa K-\/\+Means múltiples vegades i retorna la millor solució segons inèrcia.
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em dataset} & conjunt de respostes dels usuaris. \\
+\hline
+{\em k} & nombre de clústers desitjat. \\
+\hline
+{\em preguntes} & llista de preguntes associades. \\
+\hline
+{\em num\+Intents} & nombre d\textquotesingle{}execucions a realitzar.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+dataset no és null. k \texorpdfstring{$>$}{>} 0. num\+Intents \texorpdfstring{$>$}{>} 0. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+Retorna el clustering amb menor inèrcia de tots els intents.
+\end{DoxyPostcond}
+\begin{DoxyReturn}{Retorna}
+millor solució de clustering trobada. 
+\end{DoxyReturn}
+\Hypertarget{classalgoritme_1_1_k_means_a3b62e61c768d91ac026dff75629b8ed4}\index{algoritme.KMeans@{algoritme.KMeans}!executarUnaVegada@{executarUnaVegada}}
+\index{executarUnaVegada@{executarUnaVegada}!algoritme.KMeans@{algoritme.KMeans}}
+\doxysubsubsection{\texorpdfstring{executarUnaVegada()}{executarUnaVegada()}}
+{\footnotesize\ttfamily \label{classalgoritme_1_1_k_means_a3b62e61c768d91ac026dff75629b8ed4} 
+List$<$ \mbox{\hyperlink{classclasses_1_1cluster_1_1_cluster}{Cluster}} $>$ algoritme.\+KMeans.\+executar\+Una\+Vegada (\begin{DoxyParamCaption}\item[{Array\+List$<$ \mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} $>$}]{dataset}{, }\item[{int}]{k}{, }\item[{Array\+List$<$ \mbox{\hyperlink{classclasses_1_1pregunta_1_1_pregunta}{Pregunta}} $>$}]{preguntes}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+Executa una única vegada l\textquotesingle{}algorisme K-\/\+Means (lògica original sense modificar).
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em dataset} & conjunt de respostes dels usuaris. \\
+\hline
+{\em k} & nombre de clústers. \\
+\hline
+{\em preguntes} & llista de preguntes associades.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+dataset no és buit. 0 \texorpdfstring{$<$}{<} k ≤ dataset.\+size(). 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+Retorna una llista de k clústers amb les respostes assignades i els centroides calculats.
+\end{DoxyPostcond}
+\begin{DoxyReturn}{Retorna}
+llista de clústers resultants d\textquotesingle{}una execució. 
+\end{DoxyReturn}
+\Hypertarget{classalgoritme_1_1_k_means_ab2626dfcf996e89292dac15605ade162}\index{algoritme.KMeans@{algoritme.KMeans}!inicialitzarCentroidesAleatoris@{inicialitzarCentroidesAleatoris}}
+\index{inicialitzarCentroidesAleatoris@{inicialitzarCentroidesAleatoris}!algoritme.KMeans@{algoritme.KMeans}}
+\doxysubsubsection{\texorpdfstring{inicialitzarCentroidesAleatoris()}{inicialitzarCentroidesAleatoris()}}
+{\footnotesize\ttfamily \label{classalgoritme_1_1_k_means_ab2626dfcf996e89292dac15605ade162} 
+Array\+List$<$ \mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} $>$ algoritme.\+KMeans.\+inicialitzar\+Centroides\+Aleatoris (\begin{DoxyParamCaption}\item[{Array\+List$<$ \mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} $>$}]{dataset}{, }\item[{int}]{k}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+Inicialitza k centroides aleatoris escollint respostes del dataset sense repetició.
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em dataset} & conjunt de respostes disponibles. \\
+\hline
+{\em k} & nombre de centroides a inicialitzar.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+dataset no és buit. 0 \texorpdfstring{$<$}{<} k ≤ dataset.\+size(). 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+Retorna una llista de k respostes seleccionades aleatòriament com a centroides, sense duplicats i copiades profundament.
+\end{DoxyPostcond}
+\begin{DoxyReturn}{Retorna}
+llista de centroides inicials. 
+\end{DoxyReturn}
+\Hypertarget{classalgoritme_1_1_k_means_a4d985fef06dcc7e4a7e0f99d811bb60f}\index{algoritme.KMeans@{algoritme.KMeans}!trobarClusterMesProper@{trobarClusterMesProper}}
+\index{trobarClusterMesProper@{trobarClusterMesProper}!algoritme.KMeans@{algoritme.KMeans}}
+\doxysubsubsection{\texorpdfstring{trobarClusterMesProper()}{trobarClusterMesProper()}}
+{\footnotesize\ttfamily \label{classalgoritme_1_1_k_means_a4d985fef06dcc7e4a7e0f99d811bb60f} 
+int algoritme.\+KMeans.\+trobar\+Cluster\+Mes\+Proper (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}}}]{resposta}{, }\item[{Array\+List$<$ \mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} $>$}]{centroides}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+Troba el clúster (centroide) més proper a una resposta.
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em resposta} & resposta de l\textquotesingle{}usuari a avaluar. \\
+\hline
+{\em centroides} & llista de centroides actuals.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+resposta no és null. centroides no és buit. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+Retorna l\textquotesingle{}índex del centroide amb distància mínima respecte la resposta.
+\end{DoxyPostcond}
+\begin{DoxyReturn}{Retorna}
+índex del millor clúster. 
+\end{DoxyReturn}
+
+
+\doxysubsection{Documentació de les Dades Membre}
+\Hypertarget{classalgoritme_1_1_k_means_acc9381a2595b4269745159d404a50ea0}\index{algoritme.KMeans@{algoritme.KMeans}!MAX\_ITERACIONS@{MAX\_ITERACIONS}}
+\index{MAX\_ITERACIONS@{MAX\_ITERACIONS}!algoritme.KMeans@{algoritme.KMeans}}
+\doxysubsubsection{\texorpdfstring{MAX\_ITERACIONS}{MAX\_ITERACIONS}}
+{\footnotesize\ttfamily \label{classalgoritme_1_1_k_means_acc9381a2595b4269745159d404a50ea0} 
+final int algoritme.\+KMeans.\+MAX\+\_\+\+ITERACIONS = 100\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [private]}}
+
+\Hypertarget{classalgoritme_1_1_k_means_addd4fa96abb3f2d1ec9bd63cb79a9e34}\index{algoritme.KMeans@{algoritme.KMeans}!random@{random}}
+\index{random@{random}!algoritme.KMeans@{algoritme.KMeans}}
+\doxysubsubsection{\texorpdfstring{random}{random}}
+{\footnotesize\ttfamily \label{classalgoritme_1_1_k_means_addd4fa96abb3f2d1ec9bd63cb79a9e34} 
+final Random algoritme.\+KMeans.\+random\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+La documentació d\textquotesingle{}aquesta classe es va generar a partir del següent fitxer\+:\begin{DoxyCompactItemize}
+\item 
+C\+:/\+Users/mario/\+Documents/uni/prop/subgrup-\/prop33.\+2/\+FONTS/main/algoritme/\mbox{\hyperlink{_k_means_8java}{KMeans.\+java}}\end{DoxyCompactItemize}

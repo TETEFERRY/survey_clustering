@@ -1,0 +1,44 @@
+================================================================================
+DIRECTORI PREGUNTA
+================================================================================
+
+Aquest directori conte les classes que representen els diferents tipus de
+preguntes disponibles en una enquesta.
+
+FITXERS:
+
+  Pregunta.java
+    Classe base abstracta per a totes les preguntes.
+    
+    Atributs comuns:
+    - Enunciat de la pregunta
+    - Si es obligatoria o opcional
+    
+  PreguntaNumerica.java
+    Pregunta amb resposta numerica.
+    Exemple: "Quants anys tens?"
+
+  PreguntaLliure.java
+    Pregunta de text lliure (accepta qualsevol string).
+    Exemple: "Quina es la teva opinio sobre...?"
+
+  PreguntaMultipleChoice.java
+    Pregunta de seleccio multiple (es poden escollir varies opcions).
+    Exemple: "Quins idiomes parles? (Catala, Castella, Angles, Frances)"
+
+  PreguntaQualitativaOrdenada.java
+    Pregunta amb opcions ordenades numericamente.
+    Exemple: "Nivell de satisfaccio: (Molt dolent, Dolent, Regular, Bo, Excel·lent)"
+    Les opcions tenen una relacio numerica entre elles.
+
+  PreguntaQualitativaNoOrdenada.java
+    Pregunta amb opcions sense ordre numeric.
+    Exemple: "Color preferit: (Vermell, Blau, Verd, Groc)"
+    Les opcions NO tenen relacio numerica.
+
+NOTES:
+  - Totes les classes hereten de Pregunta
+  - Cada tipus de pregunta te la seva resposta corresponent
+  - Les preguntes poden ser obligatories o opcionals
+
+================================================================================

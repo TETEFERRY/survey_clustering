@@ -1,0 +1,12 @@
+<map id="test.enquesta.EnquestaTest" name="test.enquesta.EnquestaTest">
+<area shape="rect" id="Node000001" title=" " alt="" coords="700,131,884,157"/>
+<area shape="rect" id="Node000002" href="$classclasses_1_1persona_1_1_persona.html" title=" " alt="" coords="15,75,184,101"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="198,75,299,69,419,67,549,73,677,92,726,108,769,130,764,130,724,113,675,97,548,79,419,72,299,74,200,80"/>
+<area shape="rect" id="Node000004" href="$classclasses_1_1resposta_usuari_1_1_resposta_usuari.html" title="Representació d&#39;un conjunt de respostes d&#39;una Persona d&#39;una enquesta." alt="" coords="303,124,521,167"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="187,102,218,108,305,125,300,127,217,113,187,108"/>
+<area shape="rect" id="Node000003" href="$classclasses_1_1pregunta_1_1_pregunta.html" title="Representació abstracta d&#39;una pregunta qualsevol." alt="" coords="324,209,500,236"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="515,219,594,212,675,196,725,177,765,159,771,157,727,182,677,201,595,217,515,224"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="536,142,702,144,697,145,537,148"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="5,137,194,180"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="209,157,279,155,305,156,300,156,279,160,209,162"/>
+</map>

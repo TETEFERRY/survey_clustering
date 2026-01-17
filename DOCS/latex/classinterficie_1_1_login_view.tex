@@ -1,0 +1,236 @@
+\doxysection{Referència de la Classe interficie.\+Login\+View}
+\hypertarget{classinterficie_1_1_login_view}{}\label{classinterficie_1_1_login_view}\index{interficie.LoginView@{interficie.LoginView}}
+
+
+Vista de login de l\textquotesingle{}aplicació  
+
+
+
+
+Diagrama d\textquotesingle{}Herència per a interficie.\+Login\+View\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=181pt]{classinterficie_1_1_login_view__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Diagrama de col·laboració per a interficie.\+Login\+View\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classinterficie_1_1_login_view__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Mètodes públics}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classinterficie_1_1_login_view_ad38f24245438495a5ab70f0ed1118c45}{Login\+View}} ()
+\begin{DoxyCompactList}\small\item\em Constructora de la vista de login. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Mètodes Privats}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classinterficie_1_1_login_view_a7c63c9a07fcfe0af8ca67b29d905d970}{initialize\+UI}} ()
+\begin{DoxyCompactList}\small\item\em Inicialitza tots els components de la interfície. \end{DoxyCompactList}\item 
+HBox \mbox{\hyperlink{classinterficie_1_1_login_view_a76ec3022d2e10a5b82e6e7b416f13052}{create\+Password\+Field}} ()
+\begin{DoxyCompactList}\small\item\em Crea el camp de contrasenya amb botó de mostrar/ocultar. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_login_view_ac7a076812ec1c2784bf6cec635739b6c}{toggle\+Password\+Visibility}} ()
+\begin{DoxyCompactList}\small\item\em Alterna la visibilitat de la contrasenya. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_login_view_a51ea2a5899ddd6003f691750d468df2c}{handle\+Login}} ()
+\begin{DoxyCompactList}\small\item\em Gestiona l\textquotesingle{}event del botó Login. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_login_view_a806fe00e2e253f872a1624ef9a4657e3}{show\+Message}} (String message, boolean success)
+\begin{DoxyCompactList}\small\item\em Mostra un missatge a l\textquotesingle{}usuari. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_login_view_acd35799c2c52a1ae88d14ba9f52c1b2a}{navigate\+To\+Main\+Page}} ()
+\begin{DoxyCompactList}\small\item\em Navega a la vista principal (\doxylink{classinterficie_1_1_main_page}{Main\+Page}) \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_login_view_a6f0384522e4a105ad29b69a6b583cadb}{navigate\+To\+Sign\+Up}} ()
+\begin{DoxyCompactList}\small\item\em Navega a la vista de registre (\doxylink{classinterficie_1_1_sign_up_view}{Sign\+Up\+View}) \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Atributs Privats}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classcontroladors_1_1_controlador_presentacio}{Controlador\+Presentacio}} \mbox{\hyperlink{classinterficie_1_1_login_view_a6508ca0a650ddd8af1370874e2f8d9ea}{controlador\+Presentacio}}
+\item 
+\mbox{\hyperlink{classinterficie_1_1_session_manager}{Session\+Manager}} \mbox{\hyperlink{classinterficie_1_1_login_view_ae6d671a36b5b1e7e0b8ec576729eca34}{session\+Manager}}
+\item 
+Text\+Field \mbox{\hyperlink{classinterficie_1_1_login_view_a7624324c7c83f498c0a3fe3911ce6f7a}{username\+Field}}
+\item 
+Password\+Field \mbox{\hyperlink{classinterficie_1_1_login_view_a01912552d4389efd2404e5f3986bcdc6}{password\+Field}}
+\item 
+Text\+Field \mbox{\hyperlink{classinterficie_1_1_login_view_ac1ee3c9e96df12ce9431c96138433634}{password\+Field\+Visible}}
+\item 
+Button \mbox{\hyperlink{classinterficie_1_1_login_view_a8d367e80c2458c5527923d5aaaf5d3d3}{toggle\+Password\+Button}}
+\item 
+boolean \mbox{\hyperlink{classinterficie_1_1_login_view_aaf0ee5a02b023209b6204ba479ba563d}{password\+Visible}} = false
+\item 
+Button \mbox{\hyperlink{classinterficie_1_1_login_view_afd517b291c5344f116ff3bc53f7d7bf0}{login\+Button}}
+\item 
+Label \mbox{\hyperlink{classinterficie_1_1_login_view_acf7af99d30717f441414f53f0d9664e9}{message\+Label}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Descripció Detallada}
+Vista de login de l\textquotesingle{}aplicació 
+
+\begin{DoxyVerb}   Permet a l'usuari introduir el seu nom d'usuari i contrasenya.
+   Crea una instància de Persona i la guarda a la sessió.
+\end{DoxyVerb}
+ \begin{DoxyAuthor}{Autor}
+FerranC 
+\end{DoxyAuthor}
+
+
+\doxysubsection{Documentació del Constructor i el Destructor}
+\Hypertarget{classinterficie_1_1_login_view_ad38f24245438495a5ab70f0ed1118c45}\index{interficie.LoginView@{interficie.LoginView}!LoginView@{LoginView}}
+\index{LoginView@{LoginView}!interficie.LoginView@{interficie.LoginView}}
+\doxysubsubsection{\texorpdfstring{LoginView()}{LoginView()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_login_view_ad38f24245438495a5ab70f0ed1118c45} 
+interficie.\+Login\+View.\+Login\+View (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Constructora de la vista de login. 
+
+
+
+\doxysubsection{Documentació de les Funcions Membre}
+\Hypertarget{classinterficie_1_1_login_view_a76ec3022d2e10a5b82e6e7b416f13052}\index{interficie.LoginView@{interficie.LoginView}!createPasswordField@{createPasswordField}}
+\index{createPasswordField@{createPasswordField}!interficie.LoginView@{interficie.LoginView}}
+\doxysubsubsection{\texorpdfstring{createPasswordField()}{createPasswordField()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_login_view_a76ec3022d2e10a5b82e6e7b416f13052} 
+HBox interficie.\+Login\+View.\+create\+Password\+Field (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Crea el camp de contrasenya amb botó de mostrar/ocultar. 
+
+\Hypertarget{classinterficie_1_1_login_view_a51ea2a5899ddd6003f691750d468df2c}\index{interficie.LoginView@{interficie.LoginView}!handleLogin@{handleLogin}}
+\index{handleLogin@{handleLogin}!interficie.LoginView@{interficie.LoginView}}
+\doxysubsubsection{\texorpdfstring{handleLogin()}{handleLogin()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_login_view_a51ea2a5899ddd6003f691750d468df2c} 
+void interficie.\+Login\+View.\+handle\+Login (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Gestiona l\textquotesingle{}event del botó Login. 
+
+\Hypertarget{classinterficie_1_1_login_view_a7c63c9a07fcfe0af8ca67b29d905d970}\index{interficie.LoginView@{interficie.LoginView}!initializeUI@{initializeUI}}
+\index{initializeUI@{initializeUI}!interficie.LoginView@{interficie.LoginView}}
+\doxysubsubsection{\texorpdfstring{initializeUI()}{initializeUI()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_login_view_a7c63c9a07fcfe0af8ca67b29d905d970} 
+void interficie.\+Login\+View.\+initialize\+UI (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Inicialitza tots els components de la interfície. 
+
+\Hypertarget{classinterficie_1_1_login_view_acd35799c2c52a1ae88d14ba9f52c1b2a}\index{interficie.LoginView@{interficie.LoginView}!navigateToMainPage@{navigateToMainPage}}
+\index{navigateToMainPage@{navigateToMainPage}!interficie.LoginView@{interficie.LoginView}}
+\doxysubsubsection{\texorpdfstring{navigateToMainPage()}{navigateToMainPage()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_login_view_acd35799c2c52a1ae88d14ba9f52c1b2a} 
+void interficie.\+Login\+View.\+navigate\+To\+Main\+Page (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Navega a la vista principal (\doxylink{classinterficie_1_1_main_page}{Main\+Page}) 
+
+\Hypertarget{classinterficie_1_1_login_view_a6f0384522e4a105ad29b69a6b583cadb}\index{interficie.LoginView@{interficie.LoginView}!navigateToSignUp@{navigateToSignUp}}
+\index{navigateToSignUp@{navigateToSignUp}!interficie.LoginView@{interficie.LoginView}}
+\doxysubsubsection{\texorpdfstring{navigateToSignUp()}{navigateToSignUp()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_login_view_a6f0384522e4a105ad29b69a6b583cadb} 
+void interficie.\+Login\+View.\+navigate\+To\+Sign\+Up (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Navega a la vista de registre (\doxylink{classinterficie_1_1_sign_up_view}{Sign\+Up\+View}) 
+
+\Hypertarget{classinterficie_1_1_login_view_a806fe00e2e253f872a1624ef9a4657e3}\index{interficie.LoginView@{interficie.LoginView}!showMessage@{showMessage}}
+\index{showMessage@{showMessage}!interficie.LoginView@{interficie.LoginView}}
+\doxysubsubsection{\texorpdfstring{showMessage()}{showMessage()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_login_view_a806fe00e2e253f872a1624ef9a4657e3} 
+void interficie.\+Login\+View.\+show\+Message (\begin{DoxyParamCaption}\item[{String}]{message}{, }\item[{boolean}]{success}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Mostra un missatge a l\textquotesingle{}usuari. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em message} & El missatge a mostrar \\
+\hline
+{\em success} & Si és un missatge d\textquotesingle{}èxit (true) o error (false) \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classinterficie_1_1_login_view_ac7a076812ec1c2784bf6cec635739b6c}\index{interficie.LoginView@{interficie.LoginView}!togglePasswordVisibility@{togglePasswordVisibility}}
+\index{togglePasswordVisibility@{togglePasswordVisibility}!interficie.LoginView@{interficie.LoginView}}
+\doxysubsubsection{\texorpdfstring{togglePasswordVisibility()}{togglePasswordVisibility()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_login_view_ac7a076812ec1c2784bf6cec635739b6c} 
+void interficie.\+Login\+View.\+toggle\+Password\+Visibility (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Alterna la visibilitat de la contrasenya. 
+
+
+
+\doxysubsection{Documentació de les Dades Membre}
+\Hypertarget{classinterficie_1_1_login_view_a6508ca0a650ddd8af1370874e2f8d9ea}\index{interficie.LoginView@{interficie.LoginView}!controladorPresentacio@{controladorPresentacio}}
+\index{controladorPresentacio@{controladorPresentacio}!interficie.LoginView@{interficie.LoginView}}
+\doxysubsubsection{\texorpdfstring{controladorPresentacio}{controladorPresentacio}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_login_view_a6508ca0a650ddd8af1370874e2f8d9ea} 
+\mbox{\hyperlink{classcontroladors_1_1_controlador_presentacio}{Controlador\+Presentacio}} interficie.\+Login\+View.\+controlador\+Presentacio\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classinterficie_1_1_login_view_afd517b291c5344f116ff3bc53f7d7bf0}\index{interficie.LoginView@{interficie.LoginView}!loginButton@{loginButton}}
+\index{loginButton@{loginButton}!interficie.LoginView@{interficie.LoginView}}
+\doxysubsubsection{\texorpdfstring{loginButton}{loginButton}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_login_view_afd517b291c5344f116ff3bc53f7d7bf0} 
+Button interficie.\+Login\+View.\+login\+Button\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classinterficie_1_1_login_view_acf7af99d30717f441414f53f0d9664e9}\index{interficie.LoginView@{interficie.LoginView}!messageLabel@{messageLabel}}
+\index{messageLabel@{messageLabel}!interficie.LoginView@{interficie.LoginView}}
+\doxysubsubsection{\texorpdfstring{messageLabel}{messageLabel}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_login_view_acf7af99d30717f441414f53f0d9664e9} 
+Label interficie.\+Login\+View.\+message\+Label\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classinterficie_1_1_login_view_a01912552d4389efd2404e5f3986bcdc6}\index{interficie.LoginView@{interficie.LoginView}!passwordField@{passwordField}}
+\index{passwordField@{passwordField}!interficie.LoginView@{interficie.LoginView}}
+\doxysubsubsection{\texorpdfstring{passwordField}{passwordField}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_login_view_a01912552d4389efd2404e5f3986bcdc6} 
+Password\+Field interficie.\+Login\+View.\+password\+Field\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classinterficie_1_1_login_view_ac1ee3c9e96df12ce9431c96138433634}\index{interficie.LoginView@{interficie.LoginView}!passwordFieldVisible@{passwordFieldVisible}}
+\index{passwordFieldVisible@{passwordFieldVisible}!interficie.LoginView@{interficie.LoginView}}
+\doxysubsubsection{\texorpdfstring{passwordFieldVisible}{passwordFieldVisible}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_login_view_ac1ee3c9e96df12ce9431c96138433634} 
+Text\+Field interficie.\+Login\+View.\+password\+Field\+Visible\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classinterficie_1_1_login_view_aaf0ee5a02b023209b6204ba479ba563d}\index{interficie.LoginView@{interficie.LoginView}!passwordVisible@{passwordVisible}}
+\index{passwordVisible@{passwordVisible}!interficie.LoginView@{interficie.LoginView}}
+\doxysubsubsection{\texorpdfstring{passwordVisible}{passwordVisible}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_login_view_aaf0ee5a02b023209b6204ba479ba563d} 
+boolean interficie.\+Login\+View.\+password\+Visible = false\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classinterficie_1_1_login_view_ae6d671a36b5b1e7e0b8ec576729eca34}\index{interficie.LoginView@{interficie.LoginView}!sessionManager@{sessionManager}}
+\index{sessionManager@{sessionManager}!interficie.LoginView@{interficie.LoginView}}
+\doxysubsubsection{\texorpdfstring{sessionManager}{sessionManager}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_login_view_ae6d671a36b5b1e7e0b8ec576729eca34} 
+\mbox{\hyperlink{classinterficie_1_1_session_manager}{Session\+Manager}} interficie.\+Login\+View.\+session\+Manager\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classinterficie_1_1_login_view_a8d367e80c2458c5527923d5aaaf5d3d3}\index{interficie.LoginView@{interficie.LoginView}!togglePasswordButton@{togglePasswordButton}}
+\index{togglePasswordButton@{togglePasswordButton}!interficie.LoginView@{interficie.LoginView}}
+\doxysubsubsection{\texorpdfstring{togglePasswordButton}{togglePasswordButton}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_login_view_a8d367e80c2458c5527923d5aaaf5d3d3} 
+Button interficie.\+Login\+View.\+toggle\+Password\+Button\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classinterficie_1_1_login_view_a7624324c7c83f498c0a3fe3911ce6f7a}\index{interficie.LoginView@{interficie.LoginView}!usernameField@{usernameField}}
+\index{usernameField@{usernameField}!interficie.LoginView@{interficie.LoginView}}
+\doxysubsubsection{\texorpdfstring{usernameField}{usernameField}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_login_view_a7624324c7c83f498c0a3fe3911ce6f7a} 
+Text\+Field interficie.\+Login\+View.\+username\+Field\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+La documentació d\textquotesingle{}aquesta classe es va generar a partir del següent fitxer\+:\begin{DoxyCompactItemize}
+\item 
+C\+:/\+Users/mario/\+Documents/uni/prop/subgrup-\/prop33.\+2/\+FONTS/main/interficie/\mbox{\hyperlink{_login_view_8java}{Login\+View.\+java}}\end{DoxyCompactItemize}

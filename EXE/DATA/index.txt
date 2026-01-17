@@ -1,0 +1,50 @@
+================================================================================
+DIRECTORI DATA:
+================================================================================
+
+Fitxers de dades en format CSV per importar al programa:
+    - Enquestes: fitxers amb nom "titol.csv"
+    - Respostes: fitxers amb nom "titol_respostes.csv"
+
+    Jocs de prova inclosos a exportades:
+    - facil.csv / facil_respostes.csv
+    - loan.csv / loan_respostes.csv
+    - estudi / estudi_respostes.csv
+    - salut / salut_respostes.csv
+    - xarxes / xarxes_respostes.csv
+
+    Arxius:
+    - usuaris.csv (base de dades d'usuaris)
+
+    Carpeta admin:
+    - Carpeta personal de l'administrador.
+
+================================================================================
+COM FER UN CSV PERSONAL
+================================================================================
+
+S'HAURAN DE CREAR USUARIS NOUS SI NO EXISTEIXEN O ES DONARA ERROR
+
+Aquest directori conte les dades importables, sempre en format .csv, amb la diferencia de que les columnes es separen amb ';' en comtes de ','
+
+Podeu trobar un exemple i informacio a DOCS/UsageImportEnquesta.txt i DOCS/UsageImportRespostes.txt
+
+Per afegir les preguntes d'una enquesta:
+1. Creeu un fitxer amb el nom *titol*.csv on titol es el titol de l'enquesta.
+2. Cada fila sera una pregunta que necessita un minim de 3 columnes (SEPARADES PER ';') en el següent ordre:
+   - De quin tipus es la pregunta (Numerica, Lliure, MultipleChoice, QualitativaOrdenada o QualitativaNoOrdenada)
+   - Enunciat de la pregunta
+   - Si voleu que la pregunta sigui opcional, s'escriu 'opcional' sense les ''. En cas contrari escriviu qualsevol altra cosa o res.
+   - Si la pregunta es de tipus Multiple Choice o alguna de les dues Qualitatives, una columna per cada possibilitat (també separades per ';')
+   IMPORTANT! NO UTILITZAR CAPCELERES I AL DRIVER NOMES S'HA DE DONAR EL TITOL A IMPORTAR, MAI '.csv'
+
+Per afegir les respostes a una enquesta:
+1. Creeu un fitxer amb el nom *titol*_resposta.csv on titol es el titol de l'enquesta.
+2. Cada fila sera una resposta que necessita:
+  - Una columna amb l'identificador de la persona que respon (un numero qualsevol i pot ser repetit, pero recomanem que no ho sigui per diferenciar entre ells).
+  - Tantes columnes com preguntes tingui l'enquesta.
+  - Si la resposta es a una pregunta Multiple Choice, cada eleccio a la resposta anira separada per ',' en el format ';eleccio1,eleccio2,eleccio3;'
+  - Si es vol deixar una resposta opcional en blanc, es pot de la seguent manera: 'resposta1;;resposta3'
+  IMPORTANT! QUAN ES DEMANI EL NOM PER IMPORTAR LES RESPOSTES, NOMES CAL DONAR EL TITOL, MAI '_resposta.csv'
+
+================================================================================

@@ -1,0 +1,52 @@
+================================================================================
+DIRECTORI DOCS
+================================================================================
+
+Aquest directori conte la documentacio del projecte.
+
+CONTINGUT:
+
+  Doxyfile
+    Fitxer de configuracio per generar documentacio amb Doxygen.
+    Aquest fitxer defineix com es genera la documentacio automatica del codi.
+    
+    Configuracio actual:
+    - INPUT: ../FONTS (escaneja tot el codi font)
+    - OUTPUT_LANGUAGE: Catalan
+    - OPTIMIZE_OUTPUT_JAVA: YES
+    - GENERATE_HTML: YES (genera documentacio HTML)
+    - GENERATE_LATEX: YES (genera documentacio LaTeX)
+    - HAVE_DOT: YES (genera diagrames de classes amb Graphviz)
+
+  html/
+    Documentacio generada en format HTML.
+    Obriu html/index.html amb un navegador per visualitzar la documentacio.
+    
+    Contingut:
+    - Jerarquia de classes
+    - Documentacio de tots els metodes i atributs
+    - Diagrames de collaboracio i herencia
+    - Index alfabetic de classes
+
+  latex/
+    Documentacio generada en format LaTeX.
+    Es pot compilar per generar un PDF de la documentacio.
+
+GENERAR LA DOCUMENTACIO:
+
+  Per regenerar la documentacio, executeu des d'aquest directori:
+  
+    doxygen Doxyfile
+  
+  Requisits:
+    - Doxygen instal·lat
+    - Graphviz instal·lat (opcional, per generar diagrames)
+  
+  Per mes informacio, consulteu INSTRUCCIONS_COMPILACIO.txt a l'arrel.
+
+NOTES:
+  - La documentacio es genera automaticament dels comentaris Javadoc del codi
+  - Els diagrames de classes mostren les relacions d'herencia i collaboracio
+  - La documentacio esta en catala segons la configuracio del Doxyfile
+
+================================================================================

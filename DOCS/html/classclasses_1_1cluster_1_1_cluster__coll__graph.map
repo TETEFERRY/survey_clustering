@@ -1,0 +1,13 @@
+<map id="classes.cluster.Cluster" name="classes.cluster.Cluster">
+<area shape="rect" id="Node000001" title="Representació d&#39;un cluster." alt="" coords="630,101,785,128"/>
+<area shape="rect" id="Node000002" href="$classclasses_1_1resposta_usuari_1_1_resposta_usuari.html" title="Representació d&#39;un conjunt de respostes d&#39;una Persona d&#39;una enquesta." alt="" coords="303,27,521,69"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="525,71,648,100,642,101,524,76"/>
+<area shape="rect" id="Node000003" href="$classclasses_1_1persona_1_1_persona.html" title=" " alt="" coords="15,5,184,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="199,25,305,36,300,39,200,31"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="5,56,194,99"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="209,64,305,57,300,59,210,70"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="320,93,504,136"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="520,112,632,114,627,115,520,117"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="318,160,506,203"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="520,154,642,129,648,128,521,159"/>
+</map>

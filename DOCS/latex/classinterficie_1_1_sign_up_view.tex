@@ -1,0 +1,265 @@
+\doxysection{Referència de la Classe interficie.\+Sign\+Up\+View}
+\hypertarget{classinterficie_1_1_sign_up_view}{}\label{classinterficie_1_1_sign_up_view}\index{interficie.SignUpView@{interficie.SignUpView}}
+
+
+Vista de registre de l\textquotesingle{}aplicació  
+
+
+
+
+Diagrama d\textquotesingle{}Herència per a interficie.\+Sign\+Up\+View\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=190pt]{classinterficie_1_1_sign_up_view__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Diagrama de col·laboració per a interficie.\+Sign\+Up\+View\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classinterficie_1_1_sign_up_view__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Mètodes públics}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classinterficie_1_1_sign_up_view_a0582c76a95dafbb3da06f85543695b35}{Sign\+Up\+View}} ()
+\begin{DoxyCompactList}\small\item\em Constructora de la vista de registre. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Mètodes Privats}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classinterficie_1_1_sign_up_view_a572fa2add6305bd85bd6dcff8280ae91}{initialize\+UI}} ()
+\begin{DoxyCompactList}\small\item\em Inicialitza tots els components de la interfície. \end{DoxyCompactList}\item 
+VBox \mbox{\hyperlink{classinterficie_1_1_sign_up_view_a1853b857104d9b456faf8dde846189d5}{create\+Password\+Fields}} ()
+\begin{DoxyCompactList}\small\item\em Crea els camps de contrasenya sense botons individuals. \end{DoxyCompactList}\item 
+HBox \mbox{\hyperlink{classinterficie_1_1_sign_up_view_a87dec7feb719afd3a3d17d923996258a}{create\+Toggle\+Button}} ()
+\begin{DoxyCompactList}\small\item\em Crea el botó únic per mostrar/ocultar ambdues contrasenyes. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_sign_up_view_a2c34ed5cc85239840a07146b98045fee}{toggle\+Password\+Visibility}} ()
+\begin{DoxyCompactList}\small\item\em Alterna la visibilitat d\textquotesingle{}ambdues contrasenyes simultàniament. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_sign_up_view_a28077357ce6c0906c1facdaf916de1c1}{handle\+Sign\+Up}} ()
+\begin{DoxyCompactList}\small\item\em Gestiona l\textquotesingle{}event del botó Sign Up. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_sign_up_view_a6e1457a83d284fbf12ee7ccab84a9541}{show\+Message}} (String message, boolean success)
+\begin{DoxyCompactList}\small\item\em Mostra un missatge a l\textquotesingle{}usuari. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_sign_up_view_abef0c3df1beb14db4c11c0be53bf9041}{navigate\+To\+Main\+Page}} ()
+\begin{DoxyCompactList}\small\item\em Navega a la vista principal (\doxylink{classinterficie_1_1_main_page}{Main\+Page}) \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_sign_up_view_a372ff85d6735b1a22ed18119c64fd535}{navigate\+To\+Login}} ()
+\begin{DoxyCompactList}\small\item\em Navega a la vista de login. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Atributs Privats}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classcontroladors_1_1_controlador_presentacio}{Controlador\+Presentacio}} \mbox{\hyperlink{classinterficie_1_1_sign_up_view_ae8f18a3a477e201c6deb82c7554069e2}{controlador\+Presentacio}}
+\item 
+\mbox{\hyperlink{classinterficie_1_1_session_manager}{Session\+Manager}} \mbox{\hyperlink{classinterficie_1_1_sign_up_view_a3829dd3771c32611b9c8ffc56c30a634}{session\+Manager}}
+\item 
+Text\+Field \mbox{\hyperlink{classinterficie_1_1_sign_up_view_abb18a9226e3c0335cf6fb3ce8cbadf28}{username\+Field}}
+\item 
+Password\+Field \mbox{\hyperlink{classinterficie_1_1_sign_up_view_ae8750ecdcc1004c59da8c011d95d856b}{password\+Field}}
+\item 
+Text\+Field \mbox{\hyperlink{classinterficie_1_1_sign_up_view_a970cf046910721c45c96d1f4cf213807}{password\+Field\+Visible}}
+\item 
+Password\+Field \mbox{\hyperlink{classinterficie_1_1_sign_up_view_afc222f55d7ca308959cd8a7ac2a202f6}{confirm\+Password\+Field}}
+\item 
+Text\+Field \mbox{\hyperlink{classinterficie_1_1_sign_up_view_a6dc53c45e6c462c5d59cf0e21bde997d}{confirm\+Password\+Field\+Visible}}
+\item 
+Button \mbox{\hyperlink{classinterficie_1_1_sign_up_view_aec30f53e57a76be87c77b8f1a4f43d5f}{toggle\+Password\+Button}}
+\item 
+boolean \mbox{\hyperlink{classinterficie_1_1_sign_up_view_a4574fe3952444c36dd45088695189c8c}{password\+Visible}} = false
+\item 
+Button \mbox{\hyperlink{classinterficie_1_1_sign_up_view_ada79495f134008b230eadb45384bbf5c}{sign\+Up\+Button}}
+\item 
+Label \mbox{\hyperlink{classinterficie_1_1_sign_up_view_ae9fe88dfd4877cd9cec6183ba55536ca}{message\+Label}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Descripció Detallada}
+Vista de registre de l\textquotesingle{}aplicació 
+
+\begin{DoxyVerb}   Permet a l'usuari crear un nou compte amb nom d'usuari i contrasenya.
+   Utilitza el ControladorPresentacio per respectar l'arquitectura de 3
+   capes.
+\end{DoxyVerb}
+ \begin{DoxyAuthor}{Autor}
+FerranC 
+\end{DoxyAuthor}
+
+
+\doxysubsection{Documentació del Constructor i el Destructor}
+\Hypertarget{classinterficie_1_1_sign_up_view_a0582c76a95dafbb3da06f85543695b35}\index{interficie.SignUpView@{interficie.SignUpView}!SignUpView@{SignUpView}}
+\index{SignUpView@{SignUpView}!interficie.SignUpView@{interficie.SignUpView}}
+\doxysubsubsection{\texorpdfstring{SignUpView()}{SignUpView()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_sign_up_view_a0582c76a95dafbb3da06f85543695b35} 
+interficie.\+Sign\+Up\+View.\+Sign\+Up\+View (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Constructora de la vista de registre. 
+
+
+
+\doxysubsection{Documentació de les Funcions Membre}
+\Hypertarget{classinterficie_1_1_sign_up_view_a1853b857104d9b456faf8dde846189d5}\index{interficie.SignUpView@{interficie.SignUpView}!createPasswordFields@{createPasswordFields}}
+\index{createPasswordFields@{createPasswordFields}!interficie.SignUpView@{interficie.SignUpView}}
+\doxysubsubsection{\texorpdfstring{createPasswordFields()}{createPasswordFields()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_sign_up_view_a1853b857104d9b456faf8dde846189d5} 
+VBox interficie.\+Sign\+Up\+View.\+create\+Password\+Fields (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Crea els camps de contrasenya sense botons individuals. 
+
+\Hypertarget{classinterficie_1_1_sign_up_view_a87dec7feb719afd3a3d17d923996258a}\index{interficie.SignUpView@{interficie.SignUpView}!createToggleButton@{createToggleButton}}
+\index{createToggleButton@{createToggleButton}!interficie.SignUpView@{interficie.SignUpView}}
+\doxysubsubsection{\texorpdfstring{createToggleButton()}{createToggleButton()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_sign_up_view_a87dec7feb719afd3a3d17d923996258a} 
+HBox interficie.\+Sign\+Up\+View.\+create\+Toggle\+Button (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Crea el botó únic per mostrar/ocultar ambdues contrasenyes. 
+
+\Hypertarget{classinterficie_1_1_sign_up_view_a28077357ce6c0906c1facdaf916de1c1}\index{interficie.SignUpView@{interficie.SignUpView}!handleSignUp@{handleSignUp}}
+\index{handleSignUp@{handleSignUp}!interficie.SignUpView@{interficie.SignUpView}}
+\doxysubsubsection{\texorpdfstring{handleSignUp()}{handleSignUp()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_sign_up_view_a28077357ce6c0906c1facdaf916de1c1} 
+void interficie.\+Sign\+Up\+View.\+handle\+Sign\+Up (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Gestiona l\textquotesingle{}event del botó Sign Up. 
+
+\Hypertarget{classinterficie_1_1_sign_up_view_a572fa2add6305bd85bd6dcff8280ae91}\index{interficie.SignUpView@{interficie.SignUpView}!initializeUI@{initializeUI}}
+\index{initializeUI@{initializeUI}!interficie.SignUpView@{interficie.SignUpView}}
+\doxysubsubsection{\texorpdfstring{initializeUI()}{initializeUI()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_sign_up_view_a572fa2add6305bd85bd6dcff8280ae91} 
+void interficie.\+Sign\+Up\+View.\+initialize\+UI (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Inicialitza tots els components de la interfície. 
+
+\Hypertarget{classinterficie_1_1_sign_up_view_a372ff85d6735b1a22ed18119c64fd535}\index{interficie.SignUpView@{interficie.SignUpView}!navigateToLogin@{navigateToLogin}}
+\index{navigateToLogin@{navigateToLogin}!interficie.SignUpView@{interficie.SignUpView}}
+\doxysubsubsection{\texorpdfstring{navigateToLogin()}{navigateToLogin()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_sign_up_view_a372ff85d6735b1a22ed18119c64fd535} 
+void interficie.\+Sign\+Up\+View.\+navigate\+To\+Login (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Navega a la vista de login. 
+
+\Hypertarget{classinterficie_1_1_sign_up_view_abef0c3df1beb14db4c11c0be53bf9041}\index{interficie.SignUpView@{interficie.SignUpView}!navigateToMainPage@{navigateToMainPage}}
+\index{navigateToMainPage@{navigateToMainPage}!interficie.SignUpView@{interficie.SignUpView}}
+\doxysubsubsection{\texorpdfstring{navigateToMainPage()}{navigateToMainPage()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_sign_up_view_abef0c3df1beb14db4c11c0be53bf9041} 
+void interficie.\+Sign\+Up\+View.\+navigate\+To\+Main\+Page (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Navega a la vista principal (\doxylink{classinterficie_1_1_main_page}{Main\+Page}) 
+
+\Hypertarget{classinterficie_1_1_sign_up_view_a6e1457a83d284fbf12ee7ccab84a9541}\index{interficie.SignUpView@{interficie.SignUpView}!showMessage@{showMessage}}
+\index{showMessage@{showMessage}!interficie.SignUpView@{interficie.SignUpView}}
+\doxysubsubsection{\texorpdfstring{showMessage()}{showMessage()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_sign_up_view_a6e1457a83d284fbf12ee7ccab84a9541} 
+void interficie.\+Sign\+Up\+View.\+show\+Message (\begin{DoxyParamCaption}\item[{String}]{message}{, }\item[{boolean}]{success}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Mostra un missatge a l\textquotesingle{}usuari. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em message} & El missatge a mostrar \\
+\hline
+{\em success} & Si és un missatge d\textquotesingle{}èxit (true) o error (false) \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classinterficie_1_1_sign_up_view_a2c34ed5cc85239840a07146b98045fee}\index{interficie.SignUpView@{interficie.SignUpView}!togglePasswordVisibility@{togglePasswordVisibility}}
+\index{togglePasswordVisibility@{togglePasswordVisibility}!interficie.SignUpView@{interficie.SignUpView}}
+\doxysubsubsection{\texorpdfstring{togglePasswordVisibility()}{togglePasswordVisibility()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_sign_up_view_a2c34ed5cc85239840a07146b98045fee} 
+void interficie.\+Sign\+Up\+View.\+toggle\+Password\+Visibility (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Alterna la visibilitat d\textquotesingle{}ambdues contrasenyes simultàniament. 
+
+
+
+\doxysubsection{Documentació de les Dades Membre}
+\Hypertarget{classinterficie_1_1_sign_up_view_afc222f55d7ca308959cd8a7ac2a202f6}\index{interficie.SignUpView@{interficie.SignUpView}!confirmPasswordField@{confirmPasswordField}}
+\index{confirmPasswordField@{confirmPasswordField}!interficie.SignUpView@{interficie.SignUpView}}
+\doxysubsubsection{\texorpdfstring{confirmPasswordField}{confirmPasswordField}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_sign_up_view_afc222f55d7ca308959cd8a7ac2a202f6} 
+Password\+Field interficie.\+Sign\+Up\+View.\+confirm\+Password\+Field\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classinterficie_1_1_sign_up_view_a6dc53c45e6c462c5d59cf0e21bde997d}\index{interficie.SignUpView@{interficie.SignUpView}!confirmPasswordFieldVisible@{confirmPasswordFieldVisible}}
+\index{confirmPasswordFieldVisible@{confirmPasswordFieldVisible}!interficie.SignUpView@{interficie.SignUpView}}
+\doxysubsubsection{\texorpdfstring{confirmPasswordFieldVisible}{confirmPasswordFieldVisible}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_sign_up_view_a6dc53c45e6c462c5d59cf0e21bde997d} 
+Text\+Field interficie.\+Sign\+Up\+View.\+confirm\+Password\+Field\+Visible\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classinterficie_1_1_sign_up_view_ae8f18a3a477e201c6deb82c7554069e2}\index{interficie.SignUpView@{interficie.SignUpView}!controladorPresentacio@{controladorPresentacio}}
+\index{controladorPresentacio@{controladorPresentacio}!interficie.SignUpView@{interficie.SignUpView}}
+\doxysubsubsection{\texorpdfstring{controladorPresentacio}{controladorPresentacio}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_sign_up_view_ae8f18a3a477e201c6deb82c7554069e2} 
+\mbox{\hyperlink{classcontroladors_1_1_controlador_presentacio}{Controlador\+Presentacio}} interficie.\+Sign\+Up\+View.\+controlador\+Presentacio\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classinterficie_1_1_sign_up_view_ae9fe88dfd4877cd9cec6183ba55536ca}\index{interficie.SignUpView@{interficie.SignUpView}!messageLabel@{messageLabel}}
+\index{messageLabel@{messageLabel}!interficie.SignUpView@{interficie.SignUpView}}
+\doxysubsubsection{\texorpdfstring{messageLabel}{messageLabel}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_sign_up_view_ae9fe88dfd4877cd9cec6183ba55536ca} 
+Label interficie.\+Sign\+Up\+View.\+message\+Label\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classinterficie_1_1_sign_up_view_ae8750ecdcc1004c59da8c011d95d856b}\index{interficie.SignUpView@{interficie.SignUpView}!passwordField@{passwordField}}
+\index{passwordField@{passwordField}!interficie.SignUpView@{interficie.SignUpView}}
+\doxysubsubsection{\texorpdfstring{passwordField}{passwordField}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_sign_up_view_ae8750ecdcc1004c59da8c011d95d856b} 
+Password\+Field interficie.\+Sign\+Up\+View.\+password\+Field\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classinterficie_1_1_sign_up_view_a970cf046910721c45c96d1f4cf213807}\index{interficie.SignUpView@{interficie.SignUpView}!passwordFieldVisible@{passwordFieldVisible}}
+\index{passwordFieldVisible@{passwordFieldVisible}!interficie.SignUpView@{interficie.SignUpView}}
+\doxysubsubsection{\texorpdfstring{passwordFieldVisible}{passwordFieldVisible}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_sign_up_view_a970cf046910721c45c96d1f4cf213807} 
+Text\+Field interficie.\+Sign\+Up\+View.\+password\+Field\+Visible\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classinterficie_1_1_sign_up_view_a4574fe3952444c36dd45088695189c8c}\index{interficie.SignUpView@{interficie.SignUpView}!passwordVisible@{passwordVisible}}
+\index{passwordVisible@{passwordVisible}!interficie.SignUpView@{interficie.SignUpView}}
+\doxysubsubsection{\texorpdfstring{passwordVisible}{passwordVisible}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_sign_up_view_a4574fe3952444c36dd45088695189c8c} 
+boolean interficie.\+Sign\+Up\+View.\+password\+Visible = false\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classinterficie_1_1_sign_up_view_a3829dd3771c32611b9c8ffc56c30a634}\index{interficie.SignUpView@{interficie.SignUpView}!sessionManager@{sessionManager}}
+\index{sessionManager@{sessionManager}!interficie.SignUpView@{interficie.SignUpView}}
+\doxysubsubsection{\texorpdfstring{sessionManager}{sessionManager}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_sign_up_view_a3829dd3771c32611b9c8ffc56c30a634} 
+\mbox{\hyperlink{classinterficie_1_1_session_manager}{Session\+Manager}} interficie.\+Sign\+Up\+View.\+session\+Manager\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classinterficie_1_1_sign_up_view_ada79495f134008b230eadb45384bbf5c}\index{interficie.SignUpView@{interficie.SignUpView}!signUpButton@{signUpButton}}
+\index{signUpButton@{signUpButton}!interficie.SignUpView@{interficie.SignUpView}}
+\doxysubsubsection{\texorpdfstring{signUpButton}{signUpButton}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_sign_up_view_ada79495f134008b230eadb45384bbf5c} 
+Button interficie.\+Sign\+Up\+View.\+sign\+Up\+Button\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classinterficie_1_1_sign_up_view_aec30f53e57a76be87c77b8f1a4f43d5f}\index{interficie.SignUpView@{interficie.SignUpView}!togglePasswordButton@{togglePasswordButton}}
+\index{togglePasswordButton@{togglePasswordButton}!interficie.SignUpView@{interficie.SignUpView}}
+\doxysubsubsection{\texorpdfstring{togglePasswordButton}{togglePasswordButton}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_sign_up_view_aec30f53e57a76be87c77b8f1a4f43d5f} 
+Button interficie.\+Sign\+Up\+View.\+toggle\+Password\+Button\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classinterficie_1_1_sign_up_view_abb18a9226e3c0335cf6fb3ce8cbadf28}\index{interficie.SignUpView@{interficie.SignUpView}!usernameField@{usernameField}}
+\index{usernameField@{usernameField}!interficie.SignUpView@{interficie.SignUpView}}
+\doxysubsubsection{\texorpdfstring{usernameField}{usernameField}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_sign_up_view_abb18a9226e3c0335cf6fb3ce8cbadf28} 
+Text\+Field interficie.\+Sign\+Up\+View.\+username\+Field\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+La documentació d\textquotesingle{}aquesta classe es va generar a partir del següent fitxer\+:\begin{DoxyCompactItemize}
+\item 
+C\+:/\+Users/mario/\+Documents/uni/prop/subgrup-\/prop33.\+2/\+FONTS/main/interficie/\mbox{\hyperlink{_sign_up_view_8java}{Sign\+Up\+View.\+java}}\end{DoxyCompactItemize}

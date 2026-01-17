@@ -1,0 +1,22 @@
+================================================================================
+DIRECTORI GUARDAR
+================================================================================
+
+Aquest directori conte la classe per guardar dades del sistema.
+
+FITXER:
+
+  Guardar.java
+    Utilitats per guardar dades de forma persistent.
+    
+    Funcionalitats:
+    - Guardar enquestes en fitxers
+    - Guardar respostes d'usuaris
+    - Gestio de fitxers de dades
+    - Serialitzacio de dades
+
+NOTES:
+  - Treballa conjuntament amb Persistencia.java
+  - Gestiona l'escriptura de dades al sistema de fitxers
+
+================================================================================

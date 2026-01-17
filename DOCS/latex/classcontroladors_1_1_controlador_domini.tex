@@ -1,0 +1,976 @@
+\doxysection{Referència de la Classe controladors.\+Controlador\+Domini}
+\hypertarget{classcontroladors_1_1_controlador_domini}{}\label{classcontroladors_1_1_controlador_domini}\index{controladors.ControladorDomini@{controladors.ControladorDomini}}
+
+
+Controlador del domini (Singleton)  
+
+
+
+
+Diagrama de col·laboració per a controladors.\+Controlador\+Domini\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classcontroladors_1_1_controlador_domini__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Mètodes públics}
+\begin{DoxyCompactItemize}
+\item 
+String \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_a1c6a82b1ad9ded0fc0a725b606a48f2b}{nova\+Enquesta}} (String titol)
+\begin{DoxyCompactList}\small\item\em Crea una nova enquesta sense preguntes ni respostes. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_aa3b6b970c7553e48193506ceaccec44f}{afegir\+Pregunta\+Lliure}} (String enunciat, String opcional)
+\begin{DoxyCompactList}\small\item\em Afegeix una pregunta de tipus lliure. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_ac7b25545eb8141917ea7aebf8c3b0565}{afegir\+Pregunta\+Numerica}} (String enunciat, String opcional)
+\begin{DoxyCompactList}\small\item\em Afegeix una pregunta de tipus numèrica. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_a5f64d78686be8d0d15889695c0605baa}{afegir\+Pregunta\+Ordenada}} (String enunciat, String opcional, Array\+List$<$ String $>$ possibilitats)
+\begin{DoxyCompactList}\small\item\em Afegeix una pregunta de tipus qualitativa ordenada. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_a42e362a1fe8704a568c2ae5cb7eedf3f}{afegir\+Pregunta\+No\+Ordenada}} (String enunciat, String opcional, Array\+List$<$ String $>$ possibilitats)
+\begin{DoxyCompactList}\small\item\em Afegeix una pregunta de tipus qualitativa NO ordenada. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_a5e653b249f897b6305a6ab95c5a70fab}{afegir\+Pregunta\+Multiple}} (String enunciat, String opcional, Array\+List$<$ String $>$ possibilitats)
+\begin{DoxyCompactList}\small\item\em Afegeix una pregunta de tipus resposta multiple (multiple choice). \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_a70f71ce51dc5b567dd25e9c4538cbec8}{guardar\+Enquesta}} ()
+\begin{DoxyCompactList}\small\item\em Guarda els canvis a l\textquotesingle{}enquesta que un usuari està creant. \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_a2fd98bad268955b1b891c17b7468b38a}{exportar\+Enquesta}} (String titol)
+\begin{DoxyCompactList}\small\item\em Exporta l\textquotesingle{}enquesta d\textquotesingle{}un usuari per fer-\/la accessible a tothom. \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_a8086874ebafaea9436e7991dc3feb5aa}{borrar\+Enquesta}} (String titol)
+\begin{DoxyCompactList}\small\item\em Esborra una enquesta d\textquotesingle{}un usuari (també de la seva carpeta personal). Tots els canvis es perdran i no es podran recuperar. \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_ae412d60fa71b2704f68e957a38438ead}{importar\+Enquesta}} (String titol)
+\begin{DoxyCompactList}\small\item\em Importa les preguntes d\textquotesingle{}una enquesta externa. \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_ab9f152d5c2f18340e025fcbb9c25be77}{carregar\+Enquesta}} ()
+\begin{DoxyCompactList}\small\item\em Carrega les enquestes que un usuari hagi anat guardant. \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_ad846620499d6d2f2a48a32f3750b4b50}{importar\+Respostes}} (String titol)
+\begin{DoxyCompactList}\small\item\em Importa les respotes externes d\textquotesingle{}una enquesta ja existent. \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_a9c9d8381f97be5c8a137ee1aaca74d34}{executa\+Analisi\+Enquesta}} (String titol, String algorisme\+Escollit, String k\+Manual)
+\begin{DoxyCompactList}\small\item\em Executa l\textquotesingle{}analisi de clustering d\textquotesingle{}una enquesta. \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_a65a59ca20cbffffbca3ae6013866b238}{obtenir\+Num\+Preguntes\+Enquesta}} (String titol)
+\begin{DoxyCompactList}\small\item\em Obté el número de preguntes d\textquotesingle{}una enquesta modificable. \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_a9b60530da0ce7fe34ee9115b16e46c01}{obtenir\+Num\+Preguntes\+Enquesta\+Resp}} (String titol)
+\begin{DoxyCompactList}\small\item\em Obté el número de preguntes d\textquotesingle{}una enquesta responible. \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_a7c0194fa27c3740d216f140b8b8aa470}{obtenir\+Pregunta\+Enquesta}} (String titol, String index)
+\begin{DoxyCompactList}\small\item\em Obté l\textquotesingle{}énunciat d\textquotesingle{}una pregunta d\textquotesingle{}una enquesta modificable. \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_acf69265f1aed4143426512d3bbb287f8}{obtenir\+Pregunta\+Enquesta\+Resp}} (String titol, String index)
+\begin{DoxyCompactList}\small\item\em Obté l\textquotesingle{}énunciat d\textquotesingle{}una pregunta d\textquotesingle{}una enquesta responible. \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_a26eee052cbe6df445b43a909fb44c2c6}{obtenir\+Tipus\+Pregunta\+Enquesta}} (String titol, String index)
+\begin{DoxyCompactList}\small\item\em Obté un String amb el tipus de pregunta que s\textquotesingle{}està responent. \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_a77bfef6dc35c502dc9c86640d19b9592}{obtenir\+Tipus\+Pregunta\+Enquesta\+Resp}} (String titol, String index)
+\begin{DoxyCompactList}\small\item\em Obté un String amb el tipus de pregunta que s\textquotesingle{}està responent. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_aaa14a502ed0a187b7dbe83b78ec185cb}{inicialitzar\+Nova\+Resposta}} (String titol)
+\begin{DoxyCompactList}\small\item\em Inicialitza una nova resposta d\textquotesingle{}usuari a l\textquotesingle{}enquesta demanda. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_a32e519c9fdf1ebe79917abba5b7f6a0d}{respondre\+Pregunta\+Normal}} (String index, String resp)
+\begin{DoxyCompactList}\small\item\em Respon una pregunta de l\textquotesingle{}enquesta actual (excepte Multiple Choice). \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_a698a6d094dff2a283cc1550d1bf72fde}{respondre\+Pregunta\+Array}} (String index, Array\+List$<$ String $>$ resp)
+\begin{DoxyCompactList}\small\item\em Respon una pregunta de l\textquotesingle{}enquesta actual de tipus Multiple Choice.\texorpdfstring{$\ast$}{*}. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_ac3b60222901a10fae10f25acfc14ed5c}{finalitzar\+Resposta}} ()
+\begin{DoxyCompactList}\small\item\em Finalitza una resposta d\textquotesingle{}usuari. \end{DoxyCompactList}\item 
+Array\+List$<$ String $>$ \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_a064e0463827dec6085eb9ef773f5c083}{consultar\+Possibilitats\+Pregunta\+Multiple\+Choice}} (String index)
+\begin{DoxyCompactList}\small\item\em Consulta les possibilitats d\textquotesingle{}una pregunta multiple choice. \end{DoxyCompactList}\item 
+Array\+List$<$ String $>$ \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_a504d2a122ff828f79162b2faef02ece0}{consultar\+Possibilitats\+Pregunta\+Qualitativa\+Ordenada}} (String index)
+\begin{DoxyCompactList}\small\item\em Consulta les possibilitats d\textquotesingle{}una pregunta qualitativa ordenada. \end{DoxyCompactList}\item 
+Array\+List$<$ String $>$ \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_a354bd99d3245c534e17ede005fa2cbd4}{consultar\+Possibilitats\+Pregunta\+Qualitativa\+No\+Ordenada}} (String index)
+\begin{DoxyCompactList}\small\item\em Consulta les possibilitats d\textquotesingle{}una pregunta qualitativa NO ordenada. \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_a66569ce14b4bae07e9893714d791d526}{es\+Opcional}} (String index)
+\begin{DoxyCompactList}\small\item\em Retorna si la pregunta de l\textquotesingle{}índex és opcional. \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_a83634d31f9c2fa1989188687d622a4d9}{es\+Admin}} ()
+\begin{DoxyCompactList}\small\item\em Retorna si l\textquotesingle{}usuari és admin. \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_a059049409c811f0d5c1cf861a0415fe8}{registrar\+Usuari}} (String nom, String contrasenya)
+\begin{DoxyCompactList}\small\item\em Registra usuaris a la app. \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_a88cf6bd7274b9cb60ec4ea4bfe4cc9ce}{log\+In\+Usuari}} (String nom, String contrasenya)
+\begin{DoxyCompactList}\small\item\em Inicia la sessió d\textquotesingle{}un usuari de l\textquotesingle{}app. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_ac5911d9a06da3cce6b32490cf1d85568}{log\+Out\+Usuari}} ()
+\begin{DoxyCompactList}\small\item\em Tanca la sessió de l\textquotesingle{}usuari. \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_afcaf54591c503ca6c78dfa02d43c4ba2}{eliminar\+Usuari}} (String nom)
+\begin{DoxyCompactList}\small\item\em Elimina un usuari. \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_acf7d651c974201aadd70f29210460018}{modificar\+Enquesta}} (String titol)
+\begin{DoxyCompactList}\small\item\em Selecciona l\textquotesingle{}enquesta a modificar. \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_a5c190dc04d5a41b5849fd8486992ee20}{borrar\+Resposta}} (String titol)
+\begin{DoxyCompactList}\small\item\em Borra la resposta d\textquotesingle{}un usuari a una enquesta. \end{DoxyCompactList}\item 
+Array\+List$<$ String $>$ \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_ab9c7590456b5deecc643e6301b24fac6}{consultar\+Enquestes\+Per\+Modificar}} ()
+\begin{DoxyCompactList}\small\item\em Obté una llista amb els títols de les enquestes que es poden modificar/esborrar/exportar. \end{DoxyCompactList}\item 
+Array\+List$<$ String $>$ \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_abe053962a17939d8068a097c6f2a7014}{consultar\+Enquestes\+Per\+Respondre}} ()
+\begin{DoxyCompactList}\small\item\em Obté una llista amb els títols de les enquestes que es poden respondre i si s\textquotesingle{}han respost ja o no. \end{DoxyCompactList}\item 
+Array\+List$<$ String $>$ \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_a1cb497f380bef4ff7dff3234314fc0e8}{consultar\+Enquestes\+Per\+Analisi}} ()
+\begin{DoxyCompactList}\small\item\em Obté una llista amb els títols de les enquestes analitzables. \end{DoxyCompactList}\item 
+Array\+List$<$ String $>$ \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_af739cd7147dbb8a5c5c20cc588014b9e}{consultar\+Enquestes\+Importables}} ()
+\begin{DoxyCompactList}\small\item\em Obté una llista amb els títols de les enquestes que es poden importar. \end{DoxyCompactList}\item 
+Array\+List$<$ String $>$ \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_a65ad22aef7801122e4436041b5077a9f}{consultar\+Respostes\+Importables}} ()
+\begin{DoxyCompactList}\small\item\em Obté una llista amb els títols de les enquestes amb respostes que es poden importar. \end{DoxyCompactList}\item 
+Array\+List$<$ String $>$ \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_a199860ee6dd1969f0fbeae5c799a99ff}{carregar\+BDUsuaris}} ()
+\begin{DoxyCompactList}\small\item\em Obté una llista amb els noms dels usuaris. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Mètodes Públics Estàtics}
+\begin{DoxyCompactItemize}
+\item 
+static \mbox{\hyperlink{classcontroladors_1_1_controlador_domini}{Controlador\+Domini}} \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_a7367c252a7d3b545c9397a44e40e402d}{get\+Instance}} ()
+\begin{DoxyCompactList}\small\item\em Obté l\textquotesingle{}única instància del controlador de domini. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Mètodes Privats}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classcontroladors_1_1_controlador_domini_ab7ff264d11804eb9d9bc685f10ac11c4}{Controlador\+Domini}} ()
+\begin{DoxyCompactList}\small\item\em Constructora privada per evitar instanciació externa. \end{DoxyCompactList}\item 
+boolean \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_a7d6ab67a20a447241e707a0ee40cec26}{is\+Int}} (String num)
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Atributs Privats}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classclasses_1_1importar_1_1_importar}{Importar}} \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_a3c88e207442345b002c438ba2305c5d7}{importar}}
+\item 
+\mbox{\hyperlink{classclasses_1_1guardar_1_1_guardar}{Guardar}} \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_aa34681c89a7b3547d566c0731915312b}{guardar}}
+\item 
+\mbox{\hyperlink{classcontroladors_1_1_cluster_analyzer_ctrl}{Cluster\+Analyzer\+Ctrl}} \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_ab6b57e3ccb9c8d9be3c054a351c81272}{cluster\+Controller}}
+\item 
+\mbox{\hyperlink{classcontroladors_1_1_controlador_persistencia}{Controlador\+Persistencia}} \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_acc0f61111a5207908f878a4f68581c4c}{controlador\+Persistencia}}
+\item 
+Hash\+Map$<$ String, \mbox{\hyperlink{classclasses_1_1enquesta_1_1_enquesta}{Enquesta}} $>$ \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_a48e43505900ff6b26db2183dcf41b563}{enquestes}}
+\item 
+Hash\+Map$<$ String, \mbox{\hyperlink{classclasses_1_1enquesta_1_1_enquesta}{Enquesta}} $>$ \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_af9d3c6324bbc6a7646b79f6922a58a9d}{enquestes\+Responibles}}
+\item 
+\mbox{\hyperlink{classclasses_1_1enquesta_1_1_enquesta}{Enquesta}} \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_a0392c25f29490e6bad4844a16ed798ae}{enquesta\+Actual}}
+\item 
+Hash\+Map$<$ String, \mbox{\hyperlink{classclasses_1_1enquesta_1_1_enquesta}{Enquesta}} $>$ \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_a80b783f1f0445826cb1d5238b895b659}{enquestes\+Analitzables}}
+\item 
+\mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_ac03408fa24fd27cbffaf994a5ea3a553}{resposta\+Usuari}}
+\item 
+Hash\+Map$<$ String, \mbox{\hyperlink{classclasses_1_1persona_1_1_persona}{Persona}} $>$ \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_a357d6d8af2d479020fd14ac6746b1d3e}{usuaris\+Registrats}}
+\item 
+\mbox{\hyperlink{classclasses_1_1persona_1_1_persona}{Persona}} \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_af03bf0d527334c520c1605f813baada6}{usuari\+Actual}}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Atributs Privats Estàtics}
+\begin{DoxyCompactItemize}
+\item 
+static \mbox{\hyperlink{classcontroladors_1_1_controlador_domini}{Controlador\+Domini}} \mbox{\hyperlink{classcontroladors_1_1_controlador_domini_aa4b1a40023c785f3104794b1210d47a7}{controlador}} = null
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Descripció Detallada}
+Controlador del domini (Singleton) 
+
+\begin{DoxyVerb}   Fa les crides per a obtenir els resultats que es demanen amb l'interfície.
+\end{DoxyVerb}
+ \begin{DoxyAuthor}{Autor}
+Pol Parera 
+\end{DoxyAuthor}
+
+
+\doxysubsection{Documentació del Constructor i el Destructor}
+\Hypertarget{classcontroladors_1_1_controlador_domini_ab7ff264d11804eb9d9bc685f10ac11c4}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!ControladorDomini@{ControladorDomini}}
+\index{ControladorDomini@{ControladorDomini}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{ControladorDomini()}{ControladorDomini()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_ab7ff264d11804eb9d9bc685f10ac11c4} 
+controladors.\+Controlador\+Domini.\+Controlador\+Domini (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Constructora privada per evitar instanciació externa. 
+
+
+
+\doxysubsection{Documentació de les Funcions Membre}
+\Hypertarget{classcontroladors_1_1_controlador_domini_aa3b6b970c7553e48193506ceaccec44f}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!afegirPreguntaLliure@{afegirPreguntaLliure}}
+\index{afegirPreguntaLliure@{afegirPreguntaLliure}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{afegirPreguntaLliure()}{afegirPreguntaLliure()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_aa3b6b970c7553e48193506ceaccec44f} 
+void controladors.\+Controlador\+Domini.\+afegir\+Pregunta\+Lliure (\begin{DoxyParamCaption}\item[{String}]{enunciat}{, }\item[{String}]{opcional}{}\end{DoxyParamCaption})}
+
+
+
+Afegeix una pregunta de tipus lliure. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em enunciat} & Enunciat de la pregunta. \\
+\hline
+{\em opcional} & Booleà per saber si és opcional.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPostcond}{Postcondició}
+S\textquotesingle{}ha afegit una pregunta de tipus lliure. 
+\end{DoxyPostcond}
+\Hypertarget{classcontroladors_1_1_controlador_domini_a5e653b249f897b6305a6ab95c5a70fab}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!afegirPreguntaMultiple@{afegirPreguntaMultiple}}
+\index{afegirPreguntaMultiple@{afegirPreguntaMultiple}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{afegirPreguntaMultiple()}{afegirPreguntaMultiple()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_a5e653b249f897b6305a6ab95c5a70fab} 
+void controladors.\+Controlador\+Domini.\+afegir\+Pregunta\+Multiple (\begin{DoxyParamCaption}\item[{String}]{enunciat}{, }\item[{String}]{opcional}{, }\item[{Array\+List$<$ String $>$}]{possibilitats}{}\end{DoxyParamCaption})}
+
+
+
+Afegeix una pregunta de tipus resposta multiple (multiple choice). 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em enunciat} & Enunciat de la pregunta. \\
+\hline
+{\em opcional} & Booleà per saber si és opcional \\
+\hline
+{\em possibilitats} & Llista amb les possibilitats a escollir.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPostcond}{Postcondició}
+S\textquotesingle{}ha afegit una pregunta de tipus resposta multiple. 
+\end{DoxyPostcond}
+\Hypertarget{classcontroladors_1_1_controlador_domini_a42e362a1fe8704a568c2ae5cb7eedf3f}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!afegirPreguntaNoOrdenada@{afegirPreguntaNoOrdenada}}
+\index{afegirPreguntaNoOrdenada@{afegirPreguntaNoOrdenada}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{afegirPreguntaNoOrdenada()}{afegirPreguntaNoOrdenada()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_a42e362a1fe8704a568c2ae5cb7eedf3f} 
+void controladors.\+Controlador\+Domini.\+afegir\+Pregunta\+No\+Ordenada (\begin{DoxyParamCaption}\item[{String}]{enunciat}{, }\item[{String}]{opcional}{, }\item[{Array\+List$<$ String $>$}]{possibilitats}{}\end{DoxyParamCaption})}
+
+
+
+Afegeix una pregunta de tipus qualitativa NO ordenada. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em enunciat} & Enunciat de la pregunta. \\
+\hline
+{\em opcional} & Booleà per saber si és opcional \\
+\hline
+{\em possibilitats} & Llista amb les possibilitats a escollir.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPostcond}{Postcondició}
+S\textquotesingle{}ha afegit una pregunta de tipus qualitativa NO ordenada. 
+\end{DoxyPostcond}
+\Hypertarget{classcontroladors_1_1_controlador_domini_ac7b25545eb8141917ea7aebf8c3b0565}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!afegirPreguntaNumerica@{afegirPreguntaNumerica}}
+\index{afegirPreguntaNumerica@{afegirPreguntaNumerica}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{afegirPreguntaNumerica()}{afegirPreguntaNumerica()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_ac7b25545eb8141917ea7aebf8c3b0565} 
+void controladors.\+Controlador\+Domini.\+afegir\+Pregunta\+Numerica (\begin{DoxyParamCaption}\item[{String}]{enunciat}{, }\item[{String}]{opcional}{}\end{DoxyParamCaption})}
+
+
+
+Afegeix una pregunta de tipus numèrica. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em enunciat} & Enunciat de la pregunta. \\
+\hline
+{\em opcional} & Booleà per saber si és opcional\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPostcond}{Postcondició}
+S\textquotesingle{}ha afegit una pregunta de tipus numèrica. 
+\end{DoxyPostcond}
+\Hypertarget{classcontroladors_1_1_controlador_domini_a5f64d78686be8d0d15889695c0605baa}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!afegirPreguntaOrdenada@{afegirPreguntaOrdenada}}
+\index{afegirPreguntaOrdenada@{afegirPreguntaOrdenada}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{afegirPreguntaOrdenada()}{afegirPreguntaOrdenada()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_a5f64d78686be8d0d15889695c0605baa} 
+void controladors.\+Controlador\+Domini.\+afegir\+Pregunta\+Ordenada (\begin{DoxyParamCaption}\item[{String}]{enunciat}{, }\item[{String}]{opcional}{, }\item[{Array\+List$<$ String $>$}]{possibilitats}{}\end{DoxyParamCaption})}
+
+
+
+Afegeix una pregunta de tipus qualitativa ordenada. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em enunciat} & Enunciat de la pregunta. \\
+\hline
+{\em opcional} & Booleà per saber si és opcional \\
+\hline
+{\em possibilitats} & Llista amb les possibilitats a escollir.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPostcond}{Postcondició}
+S\textquotesingle{}ha afegit una pregunta de tipus qualitativa ordenada. 
+\end{DoxyPostcond}
+\Hypertarget{classcontroladors_1_1_controlador_domini_a8086874ebafaea9436e7991dc3feb5aa}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!borrarEnquesta@{borrarEnquesta}}
+\index{borrarEnquesta@{borrarEnquesta}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{borrarEnquesta()}{borrarEnquesta()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_a8086874ebafaea9436e7991dc3feb5aa} 
+String controladors.\+Controlador\+Domini.\+borrar\+Enquesta (\begin{DoxyParamCaption}\item[{String}]{titol}{}\end{DoxyParamCaption})}
+
+
+
+Esborra una enquesta d\textquotesingle{}un usuari (també de la seva carpeta personal). Tots els canvis es perdran i no es podran recuperar. 
+
+No afecta a la versió exportada.
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em titol} & Títol de l\textquotesingle{}enquesta a borrar. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+true si s\textquotesingle{}ha afegit l\textquotesingle{}enquesta o un missatge d\textquotesingle{}error si no existia. 
+\end{DoxyReturn}
+\Hypertarget{classcontroladors_1_1_controlador_domini_a5c190dc04d5a41b5849fd8486992ee20}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!borrarResposta@{borrarResposta}}
+\index{borrarResposta@{borrarResposta}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{borrarResposta()}{borrarResposta()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_a5c190dc04d5a41b5849fd8486992ee20} 
+String controladors.\+Controlador\+Domini.\+borrar\+Resposta (\begin{DoxyParamCaption}\item[{String}]{titol}{}\end{DoxyParamCaption})}
+
+
+
+Borra la resposta d\textquotesingle{}un usuari a una enquesta. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em titol} & Títol de l\textquotesingle{}enquesta d\textquotesingle{}on borrar la resposta.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+"{}true"{} si la resposta s\textquotesingle{}ha esborrat de l\textquotesingle{}enquesta o un missatje d\textquotesingle{}error en cas contrari. 
+\end{DoxyReturn}
+\Hypertarget{classcontroladors_1_1_controlador_domini_a199860ee6dd1969f0fbeae5c799a99ff}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!carregarBDUsuaris@{carregarBDUsuaris}}
+\index{carregarBDUsuaris@{carregarBDUsuaris}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{carregarBDUsuaris()}{carregarBDUsuaris()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_a199860ee6dd1969f0fbeae5c799a99ff} 
+Array\+List$<$ String $>$ controladors.\+Controlador\+Domini.\+carregar\+BDUsuaris (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Obté una llista amb els noms dels usuaris. 
+
+\begin{DoxyReturn}{Retorna}
+Una llista amb els noms dels usuaris. 
+\end{DoxyReturn}
+\Hypertarget{classcontroladors_1_1_controlador_domini_ab9f152d5c2f18340e025fcbb9c25be77}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!carregarEnquesta@{carregarEnquesta}}
+\index{carregarEnquesta@{carregarEnquesta}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{carregarEnquesta()}{carregarEnquesta()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_ab9f152d5c2f18340e025fcbb9c25be77} 
+String controladors.\+Controlador\+Domini.\+carregar\+Enquesta (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Carrega les enquestes que un usuari hagi anat guardant. 
+
+\begin{DoxyReturn}{Retorna}
+true si s\textquotesingle{}ha afegit la nova enquesta sense errors. 
+\end{DoxyReturn}
+\Hypertarget{classcontroladors_1_1_controlador_domini_af739cd7147dbb8a5c5c20cc588014b9e}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!consultarEnquestesImportables@{consultarEnquestesImportables}}
+\index{consultarEnquestesImportables@{consultarEnquestesImportables}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{consultarEnquestesImportables()}{consultarEnquestesImportables()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_af739cd7147dbb8a5c5c20cc588014b9e} 
+Array\+List$<$ String $>$ controladors.\+Controlador\+Domini.\+consultar\+Enquestes\+Importables (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Obté una llista amb els títols de les enquestes que es poden importar. 
+
+\begin{DoxyReturn}{Retorna}
+Una llista amb els títols de les enquestes importables. 
+\end{DoxyReturn}
+\Hypertarget{classcontroladors_1_1_controlador_domini_a1cb497f380bef4ff7dff3234314fc0e8}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!consultarEnquestesPerAnalisi@{consultarEnquestesPerAnalisi}}
+\index{consultarEnquestesPerAnalisi@{consultarEnquestesPerAnalisi}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{consultarEnquestesPerAnalisi()}{consultarEnquestesPerAnalisi()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_a1cb497f380bef4ff7dff3234314fc0e8} 
+Array\+List$<$ String $>$ controladors.\+Controlador\+Domini.\+consultar\+Enquestes\+Per\+Analisi (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Obté una llista amb els títols de les enquestes analitzables. 
+
+\begin{DoxyReturn}{Retorna}
+Una llista amb els títols de les enquestes analitzables. 
+\end{DoxyReturn}
+\Hypertarget{classcontroladors_1_1_controlador_domini_ab9c7590456b5deecc643e6301b24fac6}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!consultarEnquestesPerModificar@{consultarEnquestesPerModificar}}
+\index{consultarEnquestesPerModificar@{consultarEnquestesPerModificar}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{consultarEnquestesPerModificar()}{consultarEnquestesPerModificar()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_ab9c7590456b5deecc643e6301b24fac6} 
+Array\+List$<$ String $>$ controladors.\+Controlador\+Domini.\+consultar\+Enquestes\+Per\+Modificar (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Obté una llista amb els títols de les enquestes que es poden modificar/esborrar/exportar. 
+
+\begin{DoxyReturn}{Retorna}
+Una llista amb els títols de les enquestes que es poden modificar/esborrar/exportar. 
+\end{DoxyReturn}
+\Hypertarget{classcontroladors_1_1_controlador_domini_abe053962a17939d8068a097c6f2a7014}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!consultarEnquestesPerRespondre@{consultarEnquestesPerRespondre}}
+\index{consultarEnquestesPerRespondre@{consultarEnquestesPerRespondre}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{consultarEnquestesPerRespondre()}{consultarEnquestesPerRespondre()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_abe053962a17939d8068a097c6f2a7014} 
+Array\+List$<$ String $>$ controladors.\+Controlador\+Domini.\+consultar\+Enquestes\+Per\+Respondre (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Obté una llista amb els títols de les enquestes que es poden respondre i si s\textquotesingle{}han respost ja o no. 
+
+\begin{DoxyReturn}{Retorna}
+Una llista amb els títols de les enquestes que es poden respondre i si s\textquotesingle{}han respost o no. 
+\end{DoxyReturn}
+\Hypertarget{classcontroladors_1_1_controlador_domini_a064e0463827dec6085eb9ef773f5c083}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!consultarPossibilitatsPreguntaMultipleChoice@{consultarPossibilitatsPreguntaMultipleChoice}}
+\index{consultarPossibilitatsPreguntaMultipleChoice@{consultarPossibilitatsPreguntaMultipleChoice}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{consultarPossibilitatsPreguntaMultipleChoice()}{consultarPossibilitatsPreguntaMultipleChoice()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_a064e0463827dec6085eb9ef773f5c083} 
+Array\+List$<$ String $>$ controladors.\+Controlador\+Domini.\+consultar\+Possibilitats\+Pregunta\+Multiple\+Choice (\begin{DoxyParamCaption}\item[{String}]{index}{}\end{DoxyParamCaption})}
+
+
+
+Consulta les possibilitats d\textquotesingle{}una pregunta multiple choice. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em index} & Índex de la llista de preguntes on es troba la pregunta.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Les possibilitats a respondre. 
+\end{DoxyReturn}
+\Hypertarget{classcontroladors_1_1_controlador_domini_a354bd99d3245c534e17ede005fa2cbd4}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!consultarPossibilitatsPreguntaQualitativaNoOrdenada@{consultarPossibilitatsPreguntaQualitativaNoOrdenada}}
+\index{consultarPossibilitatsPreguntaQualitativaNoOrdenada@{consultarPossibilitatsPreguntaQualitativaNoOrdenada}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{consultarPossibilitatsPreguntaQualitativaNoOrdenada()}{consultarPossibilitatsPreguntaQualitativaNoOrdenada()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_a354bd99d3245c534e17ede005fa2cbd4} 
+Array\+List$<$ String $>$ controladors.\+Controlador\+Domini.\+consultar\+Possibilitats\+Pregunta\+Qualitativa\+No\+Ordenada (\begin{DoxyParamCaption}\item[{String}]{index}{}\end{DoxyParamCaption})}
+
+
+
+Consulta les possibilitats d\textquotesingle{}una pregunta qualitativa NO ordenada. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em index} & Índex de la llista de preguntes on es troba la pregunta.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Les possibilitats a respondre. 
+\end{DoxyReturn}
+\Hypertarget{classcontroladors_1_1_controlador_domini_a504d2a122ff828f79162b2faef02ece0}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!consultarPossibilitatsPreguntaQualitativaOrdenada@{consultarPossibilitatsPreguntaQualitativaOrdenada}}
+\index{consultarPossibilitatsPreguntaQualitativaOrdenada@{consultarPossibilitatsPreguntaQualitativaOrdenada}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{consultarPossibilitatsPreguntaQualitativaOrdenada()}{consultarPossibilitatsPreguntaQualitativaOrdenada()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_a504d2a122ff828f79162b2faef02ece0} 
+Array\+List$<$ String $>$ controladors.\+Controlador\+Domini.\+consultar\+Possibilitats\+Pregunta\+Qualitativa\+Ordenada (\begin{DoxyParamCaption}\item[{String}]{index}{}\end{DoxyParamCaption})}
+
+
+
+Consulta les possibilitats d\textquotesingle{}una pregunta qualitativa ordenada. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em index} & Índex de la llista de preguntes on es troba la pregunta.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Les possibilitats a respondre. 
+\end{DoxyReturn}
+\Hypertarget{classcontroladors_1_1_controlador_domini_a65ad22aef7801122e4436041b5077a9f}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!consultarRespostesImportables@{consultarRespostesImportables}}
+\index{consultarRespostesImportables@{consultarRespostesImportables}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{consultarRespostesImportables()}{consultarRespostesImportables()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_a65ad22aef7801122e4436041b5077a9f} 
+Array\+List$<$ String $>$ controladors.\+Controlador\+Domini.\+consultar\+Respostes\+Importables (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Obté una llista amb els títols de les enquestes amb respostes que es poden importar. 
+
+\begin{DoxyReturn}{Retorna}
+Una llista amb els títols de les enquestes amb respostes importables. 
+\end{DoxyReturn}
+\Hypertarget{classcontroladors_1_1_controlador_domini_afcaf54591c503ca6c78dfa02d43c4ba2}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!eliminarUsuari@{eliminarUsuari}}
+\index{eliminarUsuari@{eliminarUsuari}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{eliminarUsuari()}{eliminarUsuari()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_afcaf54591c503ca6c78dfa02d43c4ba2} 
+String controladors.\+Controlador\+Domini.\+eliminar\+Usuari (\begin{DoxyParamCaption}\item[{String}]{nom}{}\end{DoxyParamCaption})}
+
+
+
+Elimina un usuari. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em nom} & Nom de l\textquotesingle{}usuari a borrar.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+"{}true"{} si la persona s\textquotesingle{}ha borrat o un missatje d\textquotesingle{}error en cas contrari. 
+\end{DoxyReturn}
+\Hypertarget{classcontroladors_1_1_controlador_domini_a83634d31f9c2fa1989188687d622a4d9}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!esAdmin@{esAdmin}}
+\index{esAdmin@{esAdmin}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{esAdmin()}{esAdmin()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_a83634d31f9c2fa1989188687d622a4d9} 
+String controladors.\+Controlador\+Domini.\+es\+Admin (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Retorna si l\textquotesingle{}usuari és admin. 
+
+\begin{DoxyReturn}{Retorna}
+True si l\textquotesingle{}usuari és admin o false si no ho és. 
+\end{DoxyReturn}
+\Hypertarget{classcontroladors_1_1_controlador_domini_a66569ce14b4bae07e9893714d791d526}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!esOpcional@{esOpcional}}
+\index{esOpcional@{esOpcional}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{esOpcional()}{esOpcional()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_a66569ce14b4bae07e9893714d791d526} 
+String controladors.\+Controlador\+Domini.\+es\+Opcional (\begin{DoxyParamCaption}\item[{String}]{index}{}\end{DoxyParamCaption})}
+
+
+
+Retorna si la pregunta de l\textquotesingle{}índex és opcional. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em index} & Índex de la pregunta. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+True si la pregunta és opcional o fals si no ho és. 
+\end{DoxyReturn}
+\Hypertarget{classcontroladors_1_1_controlador_domini_a9c9d8381f97be5c8a137ee1aaca74d34}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!executaAnalisiEnquesta@{executaAnalisiEnquesta}}
+\index{executaAnalisiEnquesta@{executaAnalisiEnquesta}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{executaAnalisiEnquesta()}{executaAnalisiEnquesta()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_a9c9d8381f97be5c8a137ee1aaca74d34} 
+String controladors.\+Controlador\+Domini.\+executa\+Analisi\+Enquesta (\begin{DoxyParamCaption}\item[{String}]{titol}{, }\item[{String}]{algorisme\+Escollit}{, }\item[{String}]{k\+Manual}{}\end{DoxyParamCaption})}
+
+
+
+Executa l\textquotesingle{}analisi de clustering d\textquotesingle{}una enquesta. 
+
+\begin{DoxyVerb}   Obté l'enquesta pertinent, en fa una copia, transforma els valors nuls
+   en la mitjana de les respotes i fa l'analisi.
+\end{DoxyVerb}
+ 
+\begin{DoxyParams}{Paràmetres}
+{\em titol} & Títol de l\textquotesingle{}enquesta. \\
+\hline
+{\em algorisme\+Escollit} & Enter per escollir l\textquotesingle{}enquesta. \\
+\hline
+{\em k\+Manual} & Enter per escollir la quantitat de clusters.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+El resultat de l\textquotesingle{}analisi en format String ja preparat per treure per pantalla. 
+\end{DoxyReturn}
+\Hypertarget{classcontroladors_1_1_controlador_domini_a2fd98bad268955b1b891c17b7468b38a}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!exportarEnquesta@{exportarEnquesta}}
+\index{exportarEnquesta@{exportarEnquesta}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{exportarEnquesta()}{exportarEnquesta()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_a2fd98bad268955b1b891c17b7468b38a} 
+String controladors.\+Controlador\+Domini.\+exportar\+Enquesta (\begin{DoxyParamCaption}\item[{String}]{titol}{}\end{DoxyParamCaption})}
+
+
+
+Exporta l\textquotesingle{}enquesta d\textquotesingle{}un usuari per fer-\/la accessible a tothom. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em titol} & Títol de l\textquotesingle{}enquesta a exportar. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+true si s\textquotesingle{}ha exportat l\textquotesingle{}enquesta, o un missatge d\textquotesingle{}error si no existia. 
+\end{DoxyReturn}
+\Hypertarget{classcontroladors_1_1_controlador_domini_ac3b60222901a10fae10f25acfc14ed5c}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!finalitzarResposta@{finalitzarResposta}}
+\index{finalitzarResposta@{finalitzarResposta}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{finalitzarResposta()}{finalitzarResposta()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_ac3b60222901a10fae10f25acfc14ed5c} 
+void controladors.\+Controlador\+Domini.\+finalitzar\+Resposta (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Finalitza una resposta d\textquotesingle{}usuari. 
+
+\begin{DoxyPostcond}{Postcondició}
+S\textquotesingle{}ha finalitzat una resposta d\textquotesingle{}usuari. Si és una resposta vàlida, s\textquotesingle{}ha afegit l\textquotesingle{}enquesta a les analitzables 
+\end{DoxyPostcond}
+\Hypertarget{classcontroladors_1_1_controlador_domini_a7367c252a7d3b545c9397a44e40e402d}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!getInstance@{getInstance}}
+\index{getInstance@{getInstance}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{getInstance()}{getInstance()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_a7367c252a7d3b545c9397a44e40e402d} 
+static \mbox{\hyperlink{classcontroladors_1_1_controlador_domini}{Controlador\+Domini}} controladors.\+Controlador\+Domini.\+get\+Instance (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Obté l\textquotesingle{}única instància del controlador de domini. 
+
+\begin{DoxyReturn}{Retorna}
+La instància del controlador de domini 
+\end{DoxyReturn}
+\Hypertarget{classcontroladors_1_1_controlador_domini_a70f71ce51dc5b567dd25e9c4538cbec8}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!guardarEnquesta@{guardarEnquesta}}
+\index{guardarEnquesta@{guardarEnquesta}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{guardarEnquesta()}{guardarEnquesta()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_a70f71ce51dc5b567dd25e9c4538cbec8} 
+String controladors.\+Controlador\+Domini.\+guardar\+Enquesta (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Guarda els canvis a l\textquotesingle{}enquesta que un usuari està creant. 
+
+\begin{DoxyReturn}{Retorna}
+true si s\textquotesingle{}ha guardat l\textquotesingle{}enquesta o un missatge d\textquotesingle{}error si ja existia. 
+\end{DoxyReturn}
+\Hypertarget{classcontroladors_1_1_controlador_domini_ae412d60fa71b2704f68e957a38438ead}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!importarEnquesta@{importarEnquesta}}
+\index{importarEnquesta@{importarEnquesta}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{importarEnquesta()}{importarEnquesta()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_ae412d60fa71b2704f68e957a38438ead} 
+String controladors.\+Controlador\+Domini.\+importar\+Enquesta (\begin{DoxyParamCaption}\item[{String}]{titol}{}\end{DoxyParamCaption})}
+
+
+
+Importa les preguntes d\textquotesingle{}una enquesta externa. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em titol} & Títol de l\textquotesingle{}enquesta a importar. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+true si s\textquotesingle{}ha afegit l\textquotesingle{}enquesta, false si ja existia. 
+\end{DoxyReturn}
+\Hypertarget{classcontroladors_1_1_controlador_domini_ad846620499d6d2f2a48a32f3750b4b50}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!importarRespostes@{importarRespostes}}
+\index{importarRespostes@{importarRespostes}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{importarRespostes()}{importarRespostes()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_ad846620499d6d2f2a48a32f3750b4b50} 
+String controladors.\+Controlador\+Domini.\+importar\+Respostes (\begin{DoxyParamCaption}\item[{String}]{titol}{}\end{DoxyParamCaption})}
+
+
+
+Importa les respotes externes d\textquotesingle{}una enquesta ja existent. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em titol} & Títol de l\textquotesingle{}enquesta. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPostcond}{Postcondició}
+Si l\textquotesingle{}enquesta existia s\textquotesingle{}ha importat les seves respostes. Si hi havia una resposta o més, és analitzable.
+\end{DoxyPostcond}
+\begin{DoxyReturn}{Retorna}
+true si s\textquotesingle{}han afegit les respostes, false si no existia l\textquotesingle{}enquesta. 
+\end{DoxyReturn}
+\Hypertarget{classcontroladors_1_1_controlador_domini_aaa14a502ed0a187b7dbe83b78ec185cb}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!inicialitzarNovaResposta@{inicialitzarNovaResposta}}
+\index{inicialitzarNovaResposta@{inicialitzarNovaResposta}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{inicialitzarNovaResposta()}{inicialitzarNovaResposta()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_aaa14a502ed0a187b7dbe83b78ec185cb} 
+void controladors.\+Controlador\+Domini.\+inicialitzar\+Nova\+Resposta (\begin{DoxyParamCaption}\item[{String}]{titol}{}\end{DoxyParamCaption})}
+
+
+
+Inicialitza una nova resposta d\textquotesingle{}usuari a l\textquotesingle{}enquesta demanda. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em titol} & Títol d\textquotesingle{}una enquesta\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPostcond}{Postcondició}
+Si l\textquotesingle{}enquesta existeix, s\textquotesingle{}ha inicialitzat una nova resposta d\textquotesingle{}usuari que passa a ser la que s\textquotesingle{}està responent 
+\end{DoxyPostcond}
+\Hypertarget{classcontroladors_1_1_controlador_domini_a7d6ab67a20a447241e707a0ee40cec26}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!isInt@{isInt}}
+\index{isInt@{isInt}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{isInt()}{isInt()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_a7d6ab67a20a447241e707a0ee40cec26} 
+boolean controladors.\+Controlador\+Domini.\+is\+Int (\begin{DoxyParamCaption}\item[{String}]{num}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classcontroladors_1_1_controlador_domini_a88cf6bd7274b9cb60ec4ea4bfe4cc9ce}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!logInUsuari@{logInUsuari}}
+\index{logInUsuari@{logInUsuari}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{logInUsuari()}{logInUsuari()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_a88cf6bd7274b9cb60ec4ea4bfe4cc9ce} 
+String controladors.\+Controlador\+Domini.\+log\+In\+Usuari (\begin{DoxyParamCaption}\item[{String}]{nom}{, }\item[{String}]{contrasenya}{}\end{DoxyParamCaption})}
+
+
+
+Inicia la sessió d\textquotesingle{}un usuari de l\textquotesingle{}app. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em nom} & Nom de l\textquotesingle{}usuari nou. \\
+\hline
+{\em contrasenya} & Contrasenya de l\textquotesingle{}usuari.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+"{}true"{} si la persona inicia sessió sense problemes o un missatje d\textquotesingle{}error en cas contrari. 
+\end{DoxyReturn}
+\Hypertarget{classcontroladors_1_1_controlador_domini_ac5911d9a06da3cce6b32490cf1d85568}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!logOutUsuari@{logOutUsuari}}
+\index{logOutUsuari@{logOutUsuari}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{logOutUsuari()}{logOutUsuari()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_ac5911d9a06da3cce6b32490cf1d85568} 
+void controladors.\+Controlador\+Domini.\+log\+Out\+Usuari (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Tanca la sessió de l\textquotesingle{}usuari. 
+
+\begin{DoxyPostcond}{Postcondició}
+S\textquotesingle{}ha tancat la sessió i reiniciat les estructures de dades. 
+\end{DoxyPostcond}
+\Hypertarget{classcontroladors_1_1_controlador_domini_acf7d651c974201aadd70f29210460018}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!modificarEnquesta@{modificarEnquesta}}
+\index{modificarEnquesta@{modificarEnquesta}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{modificarEnquesta()}{modificarEnquesta()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_acf7d651c974201aadd70f29210460018} 
+String controladors.\+Controlador\+Domini.\+modificar\+Enquesta (\begin{DoxyParamCaption}\item[{String}]{titol}{}\end{DoxyParamCaption})}
+
+
+
+Selecciona l\textquotesingle{}enquesta a modificar. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em titol} & Títol de l\textquotesingle{}enquesta a modificar.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+"{}true"{} si l\textquotesingle{}enquesta és ara la modificable o un missatje d\textquotesingle{}error en cas contrari. 
+\end{DoxyReturn}
+\Hypertarget{classcontroladors_1_1_controlador_domini_a1c6a82b1ad9ded0fc0a725b606a48f2b}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!novaEnquesta@{novaEnquesta}}
+\index{novaEnquesta@{novaEnquesta}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{novaEnquesta()}{novaEnquesta()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_a1c6a82b1ad9ded0fc0a725b606a48f2b} 
+String controladors.\+Controlador\+Domini.\+nova\+Enquesta (\begin{DoxyParamCaption}\item[{String}]{titol}{}\end{DoxyParamCaption})}
+
+
+
+Crea una nova enquesta sense preguntes ni respostes. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em titol} & Títol de la nova enquesta. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+true si s\textquotesingle{}ha creat la nova enquesta. 
+\end{DoxyReturn}
+\Hypertarget{classcontroladors_1_1_controlador_domini_a65a59ca20cbffffbca3ae6013866b238}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!obtenirNumPreguntesEnquesta@{obtenirNumPreguntesEnquesta}}
+\index{obtenirNumPreguntesEnquesta@{obtenirNumPreguntesEnquesta}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{obtenirNumPreguntesEnquesta()}{obtenirNumPreguntesEnquesta()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_a65a59ca20cbffffbca3ae6013866b238} 
+String controladors.\+Controlador\+Domini.\+obtenir\+Num\+Preguntes\+Enquesta (\begin{DoxyParamCaption}\item[{String}]{titol}{}\end{DoxyParamCaption})}
+
+
+
+Obté el número de preguntes d\textquotesingle{}una enquesta modificable. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em titol} & Títol d\textquotesingle{}una enquesta \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+El número de preguntes de l\textquotesingle{}enquesta demanada si aquesta és vàlida, sinó -\/1. 
+\end{DoxyReturn}
+\Hypertarget{classcontroladors_1_1_controlador_domini_a9b60530da0ce7fe34ee9115b16e46c01}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!obtenirNumPreguntesEnquestaResp@{obtenirNumPreguntesEnquestaResp}}
+\index{obtenirNumPreguntesEnquestaResp@{obtenirNumPreguntesEnquestaResp}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{obtenirNumPreguntesEnquestaResp()}{obtenirNumPreguntesEnquestaResp()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_a9b60530da0ce7fe34ee9115b16e46c01} 
+String controladors.\+Controlador\+Domini.\+obtenir\+Num\+Preguntes\+Enquesta\+Resp (\begin{DoxyParamCaption}\item[{String}]{titol}{}\end{DoxyParamCaption})}
+
+
+
+Obté el número de preguntes d\textquotesingle{}una enquesta responible. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em titol} & Títol d\textquotesingle{}una enquesta \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+El número de preguntes de l\textquotesingle{}enquesta demanada si aquesta és vàlida, sinó -\/1. 
+\end{DoxyReturn}
+\Hypertarget{classcontroladors_1_1_controlador_domini_a7c0194fa27c3740d216f140b8b8aa470}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!obtenirPreguntaEnquesta@{obtenirPreguntaEnquesta}}
+\index{obtenirPreguntaEnquesta@{obtenirPreguntaEnquesta}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{obtenirPreguntaEnquesta()}{obtenirPreguntaEnquesta()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_a7c0194fa27c3740d216f140b8b8aa470} 
+String controladors.\+Controlador\+Domini.\+obtenir\+Pregunta\+Enquesta (\begin{DoxyParamCaption}\item[{String}]{titol}{, }\item[{String}]{index}{}\end{DoxyParamCaption})}
+
+
+
+Obté l\textquotesingle{}énunciat d\textquotesingle{}una pregunta d\textquotesingle{}una enquesta modificable. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em titol} & Títol d\textquotesingle{}una enquesta \\
+\hline
+{\em index} & Índex de la pregunta a la llista de preguntes.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+L\textquotesingle{}enunciat de la pregunta demanada. 
+\end{DoxyReturn}
+\Hypertarget{classcontroladors_1_1_controlador_domini_acf69265f1aed4143426512d3bbb287f8}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!obtenirPreguntaEnquestaResp@{obtenirPreguntaEnquestaResp}}
+\index{obtenirPreguntaEnquestaResp@{obtenirPreguntaEnquestaResp}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{obtenirPreguntaEnquestaResp()}{obtenirPreguntaEnquestaResp()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_acf69265f1aed4143426512d3bbb287f8} 
+String controladors.\+Controlador\+Domini.\+obtenir\+Pregunta\+Enquesta\+Resp (\begin{DoxyParamCaption}\item[{String}]{titol}{, }\item[{String}]{index}{}\end{DoxyParamCaption})}
+
+
+
+Obté l\textquotesingle{}énunciat d\textquotesingle{}una pregunta d\textquotesingle{}una enquesta responible. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em titol} & Títol d\textquotesingle{}una enquesta \\
+\hline
+{\em index} & Índex de la pregunta a la llista de preguntes.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+L\textquotesingle{}enunciat de la pregunta demanada. 
+\end{DoxyReturn}
+\Hypertarget{classcontroladors_1_1_controlador_domini_a26eee052cbe6df445b43a909fb44c2c6}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!obtenirTipusPreguntaEnquesta@{obtenirTipusPreguntaEnquesta}}
+\index{obtenirTipusPreguntaEnquesta@{obtenirTipusPreguntaEnquesta}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{obtenirTipusPreguntaEnquesta()}{obtenirTipusPreguntaEnquesta()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_a26eee052cbe6df445b43a909fb44c2c6} 
+String controladors.\+Controlador\+Domini.\+obtenir\+Tipus\+Pregunta\+Enquesta (\begin{DoxyParamCaption}\item[{String}]{titol}{, }\item[{String}]{index}{}\end{DoxyParamCaption})}
+
+
+
+Obté un String amb el tipus de pregunta que s\textquotesingle{}està responent. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em titol} & Títol d\textquotesingle{}una enquesta \\
+\hline
+{\em index} & Índex de la pregunta a la llista de preguntes. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Un String amb el tipus de pregunta que s\textquotesingle{}està responent. 
+\end{DoxyReturn}
+\Hypertarget{classcontroladors_1_1_controlador_domini_a77bfef6dc35c502dc9c86640d19b9592}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!obtenirTipusPreguntaEnquestaResp@{obtenirTipusPreguntaEnquestaResp}}
+\index{obtenirTipusPreguntaEnquestaResp@{obtenirTipusPreguntaEnquestaResp}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{obtenirTipusPreguntaEnquestaResp()}{obtenirTipusPreguntaEnquestaResp()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_a77bfef6dc35c502dc9c86640d19b9592} 
+String controladors.\+Controlador\+Domini.\+obtenir\+Tipus\+Pregunta\+Enquesta\+Resp (\begin{DoxyParamCaption}\item[{String}]{titol}{, }\item[{String}]{index}{}\end{DoxyParamCaption})}
+
+
+
+Obté un String amb el tipus de pregunta que s\textquotesingle{}està responent. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em titol} & Títol d\textquotesingle{}una enquesta \\
+\hline
+{\em index} & Índex de la pregunta a la llista de preguntes. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Un String amb el tipus de pregunta que s\textquotesingle{}està responent. 
+\end{DoxyReturn}
+\Hypertarget{classcontroladors_1_1_controlador_domini_a059049409c811f0d5c1cf861a0415fe8}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!registrarUsuari@{registrarUsuari}}
+\index{registrarUsuari@{registrarUsuari}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{registrarUsuari()}{registrarUsuari()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_a059049409c811f0d5c1cf861a0415fe8} 
+String controladors.\+Controlador\+Domini.\+registrar\+Usuari (\begin{DoxyParamCaption}\item[{String}]{nom}{, }\item[{String}]{contrasenya}{}\end{DoxyParamCaption})}
+
+
+
+Registra usuaris a la app. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em nom} & Nom de l\textquotesingle{}usuari nou. \\
+\hline
+{\em contrasenya} & Contrasenya de l\textquotesingle{}usuari.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+"{}\+Tot correcte"{} si la persona es registra sense problemes o un missatje d\textquotesingle{}error en cas contrari. 
+\end{DoxyReturn}
+\Hypertarget{classcontroladors_1_1_controlador_domini_a698a6d094dff2a283cc1550d1bf72fde}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!respondrePreguntaArray@{respondrePreguntaArray}}
+\index{respondrePreguntaArray@{respondrePreguntaArray}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{respondrePreguntaArray()}{respondrePreguntaArray()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_a698a6d094dff2a283cc1550d1bf72fde} 
+void controladors.\+Controlador\+Domini.\+respondre\+Pregunta\+Array (\begin{DoxyParamCaption}\item[{String}]{index}{, }\item[{Array\+List$<$ String $>$}]{resp}{}\end{DoxyParamCaption})}
+
+
+
+Respon una pregunta de l\textquotesingle{}enquesta actual de tipus Multiple Choice.\texorpdfstring{$\ast$}{*}. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em index} & Índex de la pregunta que s\textquotesingle{}està responent. \\
+\hline
+{\em resp} & Resposta a afegir.\texorpdfstring{$\ast$}{*}, \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPostcond}{Postcondició}
+S\textquotesingle{}ha generat una nova resposta per a la pregunta de l\textquotesingle{}índex i s\textquotesingle{}ha afegit a les respostes de l\textquotesingle{}usuari 
+\end{DoxyPostcond}
+\Hypertarget{classcontroladors_1_1_controlador_domini_a32e519c9fdf1ebe79917abba5b7f6a0d}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!respondrePreguntaNormal@{respondrePreguntaNormal}}
+\index{respondrePreguntaNormal@{respondrePreguntaNormal}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{respondrePreguntaNormal()}{respondrePreguntaNormal()}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_a32e519c9fdf1ebe79917abba5b7f6a0d} 
+void controladors.\+Controlador\+Domini.\+respondre\+Pregunta\+Normal (\begin{DoxyParamCaption}\item[{String}]{index}{, }\item[{String}]{resp}{}\end{DoxyParamCaption})}
+
+
+
+Respon una pregunta de l\textquotesingle{}enquesta actual (excepte Multiple Choice). 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em index} & Índex de la pregunta que s\textquotesingle{}està responent. \\
+\hline
+{\em resp} & Resposta a afegir.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPostcond}{Postcondició}
+S\textquotesingle{}ha generat una nova resposta per a la pregunta de l\textquotesingle{}índex i s\textquotesingle{}ha afegit a les respostes de l\textquotesingle{}usuari 
+\end{DoxyPostcond}
+
+
+\doxysubsection{Documentació de les Dades Membre}
+\Hypertarget{classcontroladors_1_1_controlador_domini_ab6b57e3ccb9c8d9be3c054a351c81272}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!clusterController@{clusterController}}
+\index{clusterController@{clusterController}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{clusterController}{clusterController}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_ab6b57e3ccb9c8d9be3c054a351c81272} 
+\mbox{\hyperlink{classcontroladors_1_1_cluster_analyzer_ctrl}{Cluster\+Analyzer\+Ctrl}} controladors.\+Controlador\+Domini.\+cluster\+Controller\hspace{0.3cm}{\ttfamily [private]}}
+
+Instància de la classe del controlador de l\textquotesingle{}algorisme de clustering \Hypertarget{classcontroladors_1_1_controlador_domini_aa4b1a40023c785f3104794b1210d47a7}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!controlador@{controlador}}
+\index{controlador@{controlador}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{controlador}{controlador}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_aa4b1a40023c785f3104794b1210d47a7} 
+\mbox{\hyperlink{classcontroladors_1_1_controlador_domini}{Controlador\+Domini}} controladors.\+Controlador\+Domini.\+controlador = null\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [private]}}
+
+Instància única per al singleton \Hypertarget{classcontroladors_1_1_controlador_domini_acc0f61111a5207908f878a4f68581c4c}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!controladorPersistencia@{controladorPersistencia}}
+\index{controladorPersistencia@{controladorPersistencia}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{controladorPersistencia}{controladorPersistencia}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_acc0f61111a5207908f878a4f68581c4c} 
+\mbox{\hyperlink{classcontroladors_1_1_controlador_persistencia}{Controlador\+Persistencia}} controladors.\+Controlador\+Domini.\+controlador\+Persistencia\hspace{0.3cm}{\ttfamily [private]}}
+
+Instància de la classe del controlador de persistència \Hypertarget{classcontroladors_1_1_controlador_domini_a0392c25f29490e6bad4844a16ed798ae}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!enquestaActual@{enquestaActual}}
+\index{enquestaActual@{enquestaActual}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{enquestaActual}{enquestaActual}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_a0392c25f29490e6bad4844a16ed798ae} 
+\mbox{\hyperlink{classclasses_1_1enquesta_1_1_enquesta}{Enquesta}} controladors.\+Controlador\+Domini.\+enquesta\+Actual\hspace{0.3cm}{\ttfamily [private]}}
+
+Enquesta modificant actualment \Hypertarget{classcontroladors_1_1_controlador_domini_a48e43505900ff6b26db2183dcf41b563}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!enquestes@{enquestes}}
+\index{enquestes@{enquestes}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{enquestes}{enquestes}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_a48e43505900ff6b26db2183dcf41b563} 
+Hash\+Map$<$String, \mbox{\hyperlink{classclasses_1_1enquesta_1_1_enquesta}{Enquesta}}$>$ controladors.\+Controlador\+Domini.\+enquestes\hspace{0.3cm}{\ttfamily [private]}}
+
+Mapa de les enquestes carregades \Hypertarget{classcontroladors_1_1_controlador_domini_a80b783f1f0445826cb1d5238b895b659}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!enquestesAnalitzables@{enquestesAnalitzables}}
+\index{enquestesAnalitzables@{enquestesAnalitzables}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{enquestesAnalitzables}{enquestesAnalitzables}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_a80b783f1f0445826cb1d5238b895b659} 
+Hash\+Map$<$String, \mbox{\hyperlink{classclasses_1_1enquesta_1_1_enquesta}{Enquesta}}$>$ controladors.\+Controlador\+Domini.\+enquestes\+Analitzables\hspace{0.3cm}{\ttfamily [private]}}
+
+Mapa de les enquestes carregades que són candidates a analitzar \Hypertarget{classcontroladors_1_1_controlador_domini_af9d3c6324bbc6a7646b79f6922a58a9d}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!enquestesResponibles@{enquestesResponibles}}
+\index{enquestesResponibles@{enquestesResponibles}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{enquestesResponibles}{enquestesResponibles}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_af9d3c6324bbc6a7646b79f6922a58a9d} 
+Hash\+Map$<$String, \mbox{\hyperlink{classclasses_1_1enquesta_1_1_enquesta}{Enquesta}}$>$ controladors.\+Controlador\+Domini.\+enquestes\+Responibles\hspace{0.3cm}{\ttfamily [private]}}
+
+Mapa de les enquestes responibles \Hypertarget{classcontroladors_1_1_controlador_domini_aa34681c89a7b3547d566c0731915312b}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!guardar@{guardar}}
+\index{guardar@{guardar}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{guardar}{guardar}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_aa34681c89a7b3547d566c0731915312b} 
+\mbox{\hyperlink{classclasses_1_1guardar_1_1_guardar}{Guardar}} controladors.\+Controlador\+Domini.\+guardar\hspace{0.3cm}{\ttfamily [private]}}
+
+Instància de la classe guardar \Hypertarget{classcontroladors_1_1_controlador_domini_a3c88e207442345b002c438ba2305c5d7}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!importar@{importar}}
+\index{importar@{importar}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{importar}{importar}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_a3c88e207442345b002c438ba2305c5d7} 
+\mbox{\hyperlink{classclasses_1_1importar_1_1_importar}{Importar}} controladors.\+Controlador\+Domini.\+importar\hspace{0.3cm}{\ttfamily [private]}}
+
+Instància de la classe d\textquotesingle{}importació \Hypertarget{classcontroladors_1_1_controlador_domini_ac03408fa24fd27cbffaf994a5ea3a553}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!respostaUsuari@{respostaUsuari}}
+\index{respostaUsuari@{respostaUsuari}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{respostaUsuari}{respostaUsuari}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_ac03408fa24fd27cbffaf994a5ea3a553} 
+\mbox{\hyperlink{classclasses_1_1resposta_usuari_1_1_resposta_usuari}{Resposta\+Usuari}} controladors.\+Controlador\+Domini.\+resposta\+Usuari\hspace{0.3cm}{\ttfamily [private]}}
+
+Resposta que està responent l\textquotesingle{}usuari en aquest moment \Hypertarget{classcontroladors_1_1_controlador_domini_af03bf0d527334c520c1605f813baada6}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!usuariActual@{usuariActual}}
+\index{usuariActual@{usuariActual}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{usuariActual}{usuariActual}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_af03bf0d527334c520c1605f813baada6} 
+\mbox{\hyperlink{classclasses_1_1persona_1_1_persona}{Persona}} controladors.\+Controlador\+Domini.\+usuari\+Actual\hspace{0.3cm}{\ttfamily [private]}}
+
+Usuari que ha fet login \Hypertarget{classcontroladors_1_1_controlador_domini_a357d6d8af2d479020fd14ac6746b1d3e}\index{controladors.ControladorDomini@{controladors.ControladorDomini}!usuarisRegistrats@{usuarisRegistrats}}
+\index{usuarisRegistrats@{usuarisRegistrats}!controladors.ControladorDomini@{controladors.ControladorDomini}}
+\doxysubsubsection{\texorpdfstring{usuarisRegistrats}{usuarisRegistrats}}
+{\footnotesize\ttfamily \label{classcontroladors_1_1_controlador_domini_a357d6d8af2d479020fd14ac6746b1d3e} 
+Hash\+Map$<$String, \mbox{\hyperlink{classclasses_1_1persona_1_1_persona}{Persona}}$>$ controladors.\+Controlador\+Domini.\+usuaris\+Registrats\hspace{0.3cm}{\ttfamily [private]}}
+
+Mapa dels usuaris registrats 
+
+La documentació d\textquotesingle{}aquesta classe es va generar a partir del següent fitxer\+:\begin{DoxyCompactItemize}
+\item 
+C\+:/\+Users/mario/\+Documents/uni/prop/subgrup-\/prop33.\+2/\+FONTS/main/controladors/\mbox{\hyperlink{_controlador_domini_8java}{Controlador\+Domini.\+java}}\end{DoxyCompactItemize}

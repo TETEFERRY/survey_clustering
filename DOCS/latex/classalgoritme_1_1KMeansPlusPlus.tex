@@ -1,0 +1,261 @@
+\doxysection{Referència de la Classe algoritme.\+KMeans\+Plus\+Plus}
+\hypertarget{classalgoritme_1_1KMeansPlusPlus}{}\label{classalgoritme_1_1KMeansPlusPlus}\index{algoritme.KMeansPlusPlus@{algoritme.KMeansPlusPlus}}
+
+
+Implementació de l\textquotesingle{}algorisme k-\/means++ amb inicialització intel·ligent per a Resposta\+Usuari.  
+
+
+
+
+Diagrama d\textquotesingle{}Herència per a algoritme.\+KMeans\+Plus\+Plus\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=226pt]{classalgoritme_1_1KMeansPlusPlus__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Diagrama de col·laboració per a algoritme.\+KMeans\+Plus\+Plus\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=226pt]{classalgoritme_1_1KMeansPlusPlus__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Mètodes públics}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classalgoritme_1_1KMeansPlusPlus_a052d8b8eeaa1adae5100568b4dcff023}{KMeans\+Plus\+Plus}} ()
+\item 
+\mbox{\hyperlink{classalgoritme_1_1KMeansPlusPlus_a5562f38b5abd303ffd64241cb78d6b35}{KMeans\+Plus\+Plus}} (long seed)
+\item 
+List$<$ Cluster $>$ \mbox{\hyperlink{classalgoritme_1_1KMeansPlusPlus_acef69100714e35be53c9268109f64878}{ejecutar}} (Array\+List$<$ Resposta\+Usuari $>$ dataset, int k, Array\+List$<$ Pregunta $>$ preguntes)
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Mètodes Privats}
+\begin{DoxyCompactItemize}
+\item 
+Array\+List$<$ Resposta\+Usuari $>$ \mbox{\hyperlink{classalgoritme_1_1KMeansPlusPlus_a741a2d7ad9d9a3f77a0fff87b17a42f5}{inicialitzar\+Centroides\+Plus\+Plus}} (Array\+List$<$ Resposta\+Usuari $>$ dataset, int k)
+\item 
+double \mbox{\hyperlink{classalgoritme_1_1KMeansPlusPlus_a4806e74080a2e3817f5a2a05f0bc58b3}{calcular\+Distancia\+Minima\+Centroides}} (Resposta\+Usuari resposta, Array\+List$<$ Resposta\+Usuari $>$ centroides)
+\item 
+int \mbox{\hyperlink{classalgoritme_1_1KMeansPlusPlus_a44dbab909001d6c767d3f2b987569151}{seleccionar\+Punt\+Probabilistic}} (double\mbox{[}$\,$\mbox{]} dist\+Quadrat, double suma\+Dist)
+\item 
+int \mbox{\hyperlink{classalgoritme_1_1KMeansPlusPlus_ac5b67a14823cb7a427d85fbe55ce7eb7}{trobar\+Cluster\+Mes\+Proper}} (Resposta\+Usuari resposta, Array\+List$<$ Resposta\+Usuari $>$ centroides)
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Atributs Privats}
+\begin{DoxyCompactItemize}
+\item 
+final Random \mbox{\hyperlink{classalgoritme_1_1KMeansPlusPlus_a07cdc7025b68d972aacefdd3b80a1de1}{random}}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Atributs Privats Estàtics}
+\begin{DoxyCompactItemize}
+\item 
+static final int \mbox{\hyperlink{classalgoritme_1_1KMeansPlusPlus_a3c14f470617dc36444297f6b42eaa15b}{MAX\+\_\+\+ITERACIONS}} = 100
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Descripció Detallada}
+Implementació de l\textquotesingle{}algorisme k-\/means++ amb inicialització intel·ligent per a Resposta\+Usuari. 
+
+Millora el k-\/means tradicional inicialitzant els centroides de manera probabilística per afavorir la seva dispersió inicial i millorar la convergència.
+
+Passos\+:
+\begin{DoxyEnumerate}
+\item Selecciona un centroide aleatori.
+\item Calcula la distància de cada resposta al centroide més proper.
+\item Selecciona el següent centroide amb probabilitat proporcional a la distància².
+\item Repeteix fins a obtenir k centroides.
+\item Executa l’algoritme k-\/means normal amb aquests centroides inicials.
+\end{DoxyEnumerate}
+
+\begin{DoxyAuthor}{Autor}
+Ferran C 
+\end{DoxyAuthor}
+
+
+\doxysubsection{Documentació del Constructor i el Destructor}
+\Hypertarget{classalgoritme_1_1KMeansPlusPlus_a052d8b8eeaa1adae5100568b4dcff023}\label{classalgoritme_1_1KMeansPlusPlus_a052d8b8eeaa1adae5100568b4dcff023} 
+\index{algoritme.KMeansPlusPlus@{algoritme.KMeansPlusPlus}!KMeansPlusPlus@{KMeansPlusPlus}}
+\index{KMeansPlusPlus@{KMeansPlusPlus}!algoritme.KMeansPlusPlus@{algoritme.KMeansPlusPlus}}
+\doxysubsubsection{\texorpdfstring{KMeansPlusPlus()}{KMeansPlusPlus()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily algoritme.\+KMeans\+Plus\+Plus.\+KMeans\+Plus\+Plus (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Creador per defecte.
+
+\begin{DoxyPrecond}{Precondició}
+Cert. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+Es crea una instància amb generador aleatori no determinista. 
+\end{DoxyPostcond}
+\Hypertarget{classalgoritme_1_1KMeansPlusPlus_a5562f38b5abd303ffd64241cb78d6b35}\label{classalgoritme_1_1KMeansPlusPlus_a5562f38b5abd303ffd64241cb78d6b35} 
+\index{algoritme.KMeansPlusPlus@{algoritme.KMeansPlusPlus}!KMeansPlusPlus@{KMeansPlusPlus}}
+\index{KMeansPlusPlus@{KMeansPlusPlus}!algoritme.KMeansPlusPlus@{algoritme.KMeansPlusPlus}}
+\doxysubsubsection{\texorpdfstring{KMeansPlusPlus()}{KMeansPlusPlus()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily algoritme.\+KMeans\+Plus\+Plus.\+KMeans\+Plus\+Plus (\begin{DoxyParamCaption}\item[{long}]{seed }\end{DoxyParamCaption})}
+
+Creador amb llavor aleatòria.
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em seed} & llavor per al generador aleatori\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+Cert. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+Crea una instància amb generador aleatori determinat per la llavor. 
+\end{DoxyPostcond}
+
+
+\doxysubsection{Documentació de les Funcions Membre}
+\Hypertarget{classalgoritme_1_1KMeansPlusPlus_a4806e74080a2e3817f5a2a05f0bc58b3}\label{classalgoritme_1_1KMeansPlusPlus_a4806e74080a2e3817f5a2a05f0bc58b3} 
+\index{algoritme.KMeansPlusPlus@{algoritme.KMeansPlusPlus}!calcularDistanciaMinimaCentroides@{calcularDistanciaMinimaCentroides}}
+\index{calcularDistanciaMinimaCentroides@{calcularDistanciaMinimaCentroides}!algoritme.KMeansPlusPlus@{algoritme.KMeansPlusPlus}}
+\doxysubsubsection{\texorpdfstring{calcularDistanciaMinimaCentroides()}{calcularDistanciaMinimaCentroides()}}
+{\footnotesize\ttfamily double algoritme.\+KMeans\+Plus\+Plus.\+calcular\+Distancia\+Minima\+Centroides (\begin{DoxyParamCaption}\item[{Resposta\+Usuari}]{resposta,  }\item[{Array\+List$<$ Resposta\+Usuari $>$}]{centroides }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+Calcula la distància mínima d\textquotesingle{}una resposta als centroides actuals.
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em resposta} & resposta a avaluar \\
+\hline
+{\em centroides} & llista de centroides existents\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+resposta no és null. centroides no és buit. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+Retorna la distància mínima entre la resposta i qualsevol centroide.
+\end{DoxyPostcond}
+\begin{DoxyReturn}{Retorna}
+distància mínima 
+\end{DoxyReturn}
+\Hypertarget{classalgoritme_1_1KMeansPlusPlus_acef69100714e35be53c9268109f64878}\label{classalgoritme_1_1KMeansPlusPlus_acef69100714e35be53c9268109f64878} 
+\index{algoritme.KMeansPlusPlus@{algoritme.KMeansPlusPlus}!ejecutar@{ejecutar}}
+\index{ejecutar@{ejecutar}!algoritme.KMeansPlusPlus@{algoritme.KMeansPlusPlus}}
+\doxysubsubsection{\texorpdfstring{ejecutar()}{ejecutar()}}
+{\footnotesize\ttfamily List$<$ Cluster $>$ algoritme.\+KMeans\+Plus\+Plus.\+ejecutar (\begin{DoxyParamCaption}\item[{Array\+List$<$ Resposta\+Usuari $>$}]{dataset,  }\item[{int}]{k,  }\item[{Array\+List$<$ Pregunta $>$}]{preguntes }\end{DoxyParamCaption})}
+
+Executa l\textquotesingle{}algorisme k-\/means++ sobre el dataset de respostes.
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em dataset} & conjunt de respostes d\textquotesingle{}usuari \\
+\hline
+{\em k} & nombre de clústers desitjat \\
+\hline
+{\em preguntes} & llista de preguntes associades a les respostes\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+dataset no és null. preguntes no és null. 0 \texorpdfstring{$<$}{<} k ≤ dataset.\+size(). 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+Retorna una llista de k clústers amb les respostes assignades i els centroides refinats. Si k és invàlid o el dataset és buit, retorna una llista buida.
+\end{DoxyPostcond}
+\begin{DoxyReturn}{Retorna}
+llista de clústers generats. 
+\end{DoxyReturn}
+
+
+Implementa \mbox{\hyperlink{interfacealgoritme_1_1Algoritmo_a128954f9b6df498e6acca91df11dd9d5}{algoritme.\+Algoritmo}}.
+
+\Hypertarget{classalgoritme_1_1KMeansPlusPlus_a741a2d7ad9d9a3f77a0fff87b17a42f5}\label{classalgoritme_1_1KMeansPlusPlus_a741a2d7ad9d9a3f77a0fff87b17a42f5} 
+\index{algoritme.KMeansPlusPlus@{algoritme.KMeansPlusPlus}!inicialitzarCentroidesPlusPlus@{inicialitzarCentroidesPlusPlus}}
+\index{inicialitzarCentroidesPlusPlus@{inicialitzarCentroidesPlusPlus}!algoritme.KMeansPlusPlus@{algoritme.KMeansPlusPlus}}
+\doxysubsubsection{\texorpdfstring{inicialitzarCentroidesPlusPlus()}{inicialitzarCentroidesPlusPlus()}}
+{\footnotesize\ttfamily Array\+List$<$ Resposta\+Usuari $>$ algoritme.\+KMeans\+Plus\+Plus.\+inicialitzar\+Centroides\+Plus\+Plus (\begin{DoxyParamCaption}\item[{Array\+List$<$ Resposta\+Usuari $>$}]{dataset,  }\item[{int}]{k }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+Inicialitza els centroides utilitzant el mètode k-\/means++.
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em dataset} & conjunt de respostes disponibles \\
+\hline
+{\em k} & nombre de centroides a inicialitzar\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+dataset no és buit. 0 \texorpdfstring{$<$}{<} k ≤ dataset.\+size(). 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+Retorna k respostes triades amb probabilitat proporcional a distància², garantint centroides inicials més dispersos.
+\end{DoxyPostcond}
+\begin{DoxyReturn}{Retorna}
+llista de centroides inicials segons k-\/means++ 
+\end{DoxyReturn}
+\Hypertarget{classalgoritme_1_1KMeansPlusPlus_a44dbab909001d6c767d3f2b987569151}\label{classalgoritme_1_1KMeansPlusPlus_a44dbab909001d6c767d3f2b987569151} 
+\index{algoritme.KMeansPlusPlus@{algoritme.KMeansPlusPlus}!seleccionarPuntProbabilistic@{seleccionarPuntProbabilistic}}
+\index{seleccionarPuntProbabilistic@{seleccionarPuntProbabilistic}!algoritme.KMeansPlusPlus@{algoritme.KMeansPlusPlus}}
+\doxysubsubsection{\texorpdfstring{seleccionarPuntProbabilistic()}{seleccionarPuntProbabilistic()}}
+{\footnotesize\ttfamily int algoritme.\+KMeans\+Plus\+Plus.\+seleccionar\+Punt\+Probabilistic (\begin{DoxyParamCaption}\item[{double\mbox{[}$\,$\mbox{]}}]{dist\+Quadrat,  }\item[{double}]{suma\+Dist }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+Selecciona un punt probabilísticament segons el pes de distància².
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em dist\+Quadrat} & array de distàncies quadrades \\
+\hline
+{\em suma\+Dist} & suma total de distàncies quadrades\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+dist\+Quadrat no és buit. suma\+Dist \texorpdfstring{$>$}{>} 0. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+Retorna un índex seleccionat segons una distribució proporcional al valor de dist\+Quadrat\mbox{[}i\mbox{]}.
+\end{DoxyPostcond}
+\begin{DoxyReturn}{Retorna}
+índex del punt seleccionat 
+\end{DoxyReturn}
+\Hypertarget{classalgoritme_1_1KMeansPlusPlus_ac5b67a14823cb7a427d85fbe55ce7eb7}\label{classalgoritme_1_1KMeansPlusPlus_ac5b67a14823cb7a427d85fbe55ce7eb7} 
+\index{algoritme.KMeansPlusPlus@{algoritme.KMeansPlusPlus}!trobarClusterMesProper@{trobarClusterMesProper}}
+\index{trobarClusterMesProper@{trobarClusterMesProper}!algoritme.KMeansPlusPlus@{algoritme.KMeansPlusPlus}}
+\doxysubsubsection{\texorpdfstring{trobarClusterMesProper()}{trobarClusterMesProper()}}
+{\footnotesize\ttfamily int algoritme.\+KMeans\+Plus\+Plus.\+trobar\+Cluster\+Mes\+Proper (\begin{DoxyParamCaption}\item[{Resposta\+Usuari}]{resposta,  }\item[{Array\+List$<$ Resposta\+Usuari $>$}]{centroides }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+Determina quin centroide és el més proper a una resposta.
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em resposta} & resposta a avaluar \\
+\hline
+{\em centroides} & centroides actuals\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+resposta no és null. centroides no és buit. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+Retorna l\textquotesingle{}índex del centroide més proper segons distància.
+\end{DoxyPostcond}
+\begin{DoxyReturn}{Retorna}
+índex del millor centroide 
+\end{DoxyReturn}
+
+
+\doxysubsection{Documentació de les Dades Membre}
+\Hypertarget{classalgoritme_1_1KMeansPlusPlus_a3c14f470617dc36444297f6b42eaa15b}\label{classalgoritme_1_1KMeansPlusPlus_a3c14f470617dc36444297f6b42eaa15b} 
+\index{algoritme.KMeansPlusPlus@{algoritme.KMeansPlusPlus}!MAX\_ITERACIONS@{MAX\_ITERACIONS}}
+\index{MAX\_ITERACIONS@{MAX\_ITERACIONS}!algoritme.KMeansPlusPlus@{algoritme.KMeansPlusPlus}}
+\doxysubsubsection{\texorpdfstring{MAX\_ITERACIONS}{MAX\_ITERACIONS}}
+{\footnotesize\ttfamily final int algoritme.\+KMeans\+Plus\+Plus.\+MAX\+\_\+\+ITERACIONS = 100\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [private]}}
+
+\Hypertarget{classalgoritme_1_1KMeansPlusPlus_a07cdc7025b68d972aacefdd3b80a1de1}\label{classalgoritme_1_1KMeansPlusPlus_a07cdc7025b68d972aacefdd3b80a1de1} 
+\index{algoritme.KMeansPlusPlus@{algoritme.KMeansPlusPlus}!random@{random}}
+\index{random@{random}!algoritme.KMeansPlusPlus@{algoritme.KMeansPlusPlus}}
+\doxysubsubsection{\texorpdfstring{random}{random}}
+{\footnotesize\ttfamily final Random algoritme.\+KMeans\+Plus\+Plus.\+random\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+La documentació d\textquotesingle{}aquesta classe es va generar a partir del següent fitxer\+:\begin{DoxyCompactItemize}
+\item 
+main/algoritme/\mbox{\hyperlink{KMeansPlusPlus_8java}{KMeans\+Plus\+Plus.\+java}}\end{DoxyCompactItemize}

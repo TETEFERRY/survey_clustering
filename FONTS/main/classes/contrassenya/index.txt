@@ -1,0 +1,23 @@
+================================================================================
+DIRECTORI CONTRASSENYA
+================================================================================
+
+Aquest directori conte la classe per gestionar contrasenyes de forma segura.
+
+FITXER:
+
+  Contrasenya.java
+    Utilitats per xifrar i validar contrasenyes.
+    
+    Funcionalitats:
+    - Generacio de salt aleatori per xifrat
+    - Xifrat de contrasenyes amb SHA-256 i salt
+    - Validacio de contrasenyes
+    - Comparacio segura de contrasenyes xifrades
+
+NOTES:
+  - Les contrasenyes mai es guarden en text pla
+  - S'utilitza salt unic per cada contrasenya
+  - Algoritme de xifrat: SHA-256
+
+================================================================================

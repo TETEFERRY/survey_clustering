@@ -1,0 +1,67 @@
+================================================================================
+DIRECTORI FONTS
+================================================================================
+
+Aquest directori conte tot el codi font del projecte en Java.
+
+ESTRUCTURA:
+
+  main/
+    Makefile: Fitxer per a la compilacio i execucio dels tests.
+
+    Codi font principal de l'aplicacio:
+    
+    main/algoritme/
+      - KMeans.java: Implementacio de l'algoritme K-Means
+      - KMeansPlusPlus.java: Implementacio de K-Means++
+      - ClusterAnalyzerCtrl.java: Controlador per l'analisi de clusters
+    
+    main/classes/
+      Classes del domini del projecte:
+      - cluster/: Representacio d'un cluster
+      - contrasenya/: Classe per als hash de les contrasenyes
+      - enquesta/: Gestio d'enquestes
+      - guardar/: Guardat de dades a un CSV
+      - importar/: Importacio de dades des de CSV
+      - persistencia/: Classe que interactua amb els fitxers de dades.
+      - persona/: Gestio d'usuaris i administradors (Persona, Admin)
+      - pregunta/: Tipus de preguntes (Numerica, Lliure, MultipleChoice, etc.)
+      - resposta/: Respostes a preguntes
+      - respostaUsuari/: Respostes d'usuaris a enquestes
+    
+    main/controladors/
+      - ControladorDomini.java: Controlador principal del domini
+      - ControladorPersistencia.java: Gestio de persistencia
+      - ControladorPresentacio.java: Controlador de la capa de presentacio
+    
+    main/interficie/
+      Vistes de la interficie grafica (JavaFX):
+      - MainApp.java: Aplicacio principal
+      - LoginView.java, SignUpView.java: Autenticacio
+      - MainPage.java: Pagina principal
+      - CreacioView.java: Creacio d'enquestes
+      - RespondreView.java: Respondre enquestes
+      - AnalisisView.java: Analisi de clusters
+      - GestioRespostesView.java: Gestio de respostes
+      - GestionarUsuarisView.java: Gestio d'usuaris (admin)
+      - SessionManager.java: Gestio de sessions
+    
+    main/persistencia/
+      - Persistencia.java: Gestio de fitxers CSV i persistencia de dades
+
+  test/
+    Tests unitaris del projecte:
+    - enquesta/: Tests de la classe Enquesta
+    - contrasenya/: Tests de la classe Contrasenya
+    - pregunta/: Tests de preguntes
+    - resposta/: Tests de les respostes
+    - respostaUsuari/: Tests de respostes d'usuari
+
+  lib/
+    Llibreries externes (si n'hi ha)
+
+COMPILACIO:
+  Aquest codi es compila amb Maven. Consulteu INSTRUCCIONS_COMPILACIO.txt
+  a l'arrel del projecte per mes informacio.
+
+================================================================================

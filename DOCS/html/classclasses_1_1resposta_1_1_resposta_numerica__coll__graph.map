@@ -1,0 +1,9 @@
+<map id="classes.resposta.RespostaNumerica" name="classes.resposta.RespostaNumerica">
+<area shape="rect" id="Node000001" title="Resposta Numerica." alt="" coords="27,188,207,231"/>
+<area shape="rect" id="Node000002" href="$classclasses_1_1resposta_1_1_resposta.html" title="Classe abstracta que representa una resposta genèrica." alt="" coords="5,89,186,116"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="103,129,115,188,110,187,99,133"/>
+<area shape="rect" id="Node000003" href="$classclasses_1_1pregunta_1_1_pregunta_numerica.html" title="Representació d&#39;una pregunta numèrica." alt="" coords="210,81,386,124"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="252,132,154,190,151,185,247,132"/>
+<area shape="rect" id="Node000004" href="$classclasses_1_1pregunta_1_1_pregunta.html" title="Representació abstracta d&#39;una pregunta qualsevol." alt="" coords="210,5,386,32"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="300,45,301,82,296,80,297,50"/>
+</map>

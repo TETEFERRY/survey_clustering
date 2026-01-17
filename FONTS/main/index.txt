@@ -1,0 +1,48 @@
+================================================================================
+DIRECTORI MAIN
+================================================================================
+
+Aquest directori conte els arxius font principals del projecte, organitzats
+per funcionalitat.
+
+ESTRUCTURA:
+
+  algoritme/
+    Implementacions dels algoritmes de clustering:
+    - KMeans.java
+    - KMeansPlusPlus.java
+    - ClusterAnalyzerCtrl.java
+
+  classes/
+    Classes del domini del projecte, organitzades per tipus:
+    - cluster/
+    - contrassenya/
+    - enquesta/
+    - guardar/
+    - importar/
+    - persistencia
+    - persona/
+    - pregunta/
+    - resposta/
+    - respostaUsuari/
+
+  controladors/
+    Controladors de les diferents capes:
+    - ControladorDomini.java
+    - ControladorPersistencia.java
+    - ControladorPresentacio.java
+
+  interficie/
+    Vistes de la interficie grafica JavaFX:
+    - MainApp.java (aplicacio principal)
+    - Vistes d'autenticacio (Login, SignUp)
+    - Vistes funcionals (MainPage, Creacio, Respondre, Analisis, etc.)
+    - SessionManager.java
+
+  persistencia/
+    Gestio de persistencia de dades:
+    - Persistencia.java
+
+Consulteu els index.txt de cada subdirectori per mes detalls.
+
+================================================================================

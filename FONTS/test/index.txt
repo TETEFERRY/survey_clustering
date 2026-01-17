@@ -1,0 +1,20 @@
+================================================================================
+DIRECTORI TEST
+================================================================================
+
+Aquest directori conte tot el codi font dels tests.
+
+ESTRUCTURA:
+
+  Tests unitaris del projecte:
+  - enquesta/: Tests de la classe Enquesta
+  - contrasenya/: Tests de la classe Contrasenya
+  - pregunta/: Tests de preguntes
+  - resposta/: Tests de les respostes
+  - respostaUsuari/: Tests de respostes d'usuari
+
+COMPILACIO:
+  Aquest codi es compila amb el Makefile. Consulteu INSTRUCCIONS_COMPILACIO.txt
+  a l'arrel del projecte per mes informacio.
+
+================================================================================

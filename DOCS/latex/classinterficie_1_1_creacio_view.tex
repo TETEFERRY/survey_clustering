@@ -1,0 +1,470 @@
+\doxysection{Referència de la Classe interficie.\+Creacio\+View}
+\hypertarget{classinterficie_1_1_creacio_view}{}\label{classinterficie_1_1_creacio_view}\index{interficie.CreacioView@{interficie.CreacioView}}
+
+
+Vista de la creació d\textquotesingle{}enquestes.  
+
+
+
+
+Diagrama d\textquotesingle{}Herència per a interficie.\+Creacio\+View\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=191pt]{classinterficie_1_1_creacio_view__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Diagrama de col·laboració per a interficie.\+Creacio\+View\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classinterficie_1_1_creacio_view__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Mètodes públics}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classinterficie_1_1_creacio_view_a1ab02d450d2b1b1819f6791d491e71d8}{Creacio\+View}} (String modificar\+\_\+enquesta)
+\begin{DoxyCompactList}\small\item\em Constructor principal de la vista \doxylink{classinterficie_1_1_creacio_view}{Creacio\+View}. Inicialitza tota la vista, els seus paràmetres i crida a totes les funcions per generar la UI. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Mètodes Privats}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classinterficie_1_1_creacio_view_af9ac78f7131c08d01680f70710e50545}{initialize\+UI}} ()
+\begin{DoxyCompactList}\small\item\em Genera les diferents seccions de la interfície. \end{DoxyCompactList}\item 
+HBox \mbox{\hyperlink{classinterficie_1_1_creacio_view_ab6ac448545f0647439955b3a19cf250d}{create\+Top\+Bar}} ()
+\begin{DoxyCompactList}\small\item\em Genera la part superior de la interfície. Afegeix l\textquotesingle{}usuari que ha fet login i la lògica necessària per fer logout. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_creacio_view_af7bad711b1aa577c7564aa32397f92df}{handle\+Logout}} ()
+\begin{DoxyCompactList}\small\item\em Gestiona el log out de l\textquotesingle{}usuari actual. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_creacio_view_a63f264081f14dcab294af7b87c7f465b}{navigate\+To\+Login}} ()
+\begin{DoxyCompactList}\small\item\em Canvia a la vista \doxylink{classinterficie_1_1_login_view}{Login\+View} Es crida quan l\textquotesingle{}usuari actual fa logout. \end{DoxyCompactList}\item 
+VBox \mbox{\hyperlink{classinterficie_1_1_creacio_view_a79284adcb1660866f77a3b5cc55d4799}{create\+Center\+Content}} ()
+\begin{DoxyCompactList}\small\item\em Genera el contingut del centre de la pantalla. Conté la lògica necessària per posar títol a l\textquotesingle{}enquesta i les preguntes que es creïn. \end{DoxyCompactList}\item 
+HBox \mbox{\hyperlink{classinterficie_1_1_creacio_view_a7a29afec04a2c2064f8c4f3c82d04bc4}{crear\+Titol}} ()
+\begin{DoxyCompactList}\small\item\em Crea el títol de la secció crear / modificar enquesta. \end{DoxyCompactList}\item 
+HBox \mbox{\hyperlink{classinterficie_1_1_creacio_view_a89fc9bd9d9b74418c069ed1759496f2f}{crear\+Botons}} ()
+\begin{DoxyCompactList}\small\item\em Crea els botons necessaris per afegir preguntes de diferents tipus. Crea una secció abaix amb diferents botons per anar creant les preguntes una a una. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_creacio_view_a9dd4a494dd6217ff9f8a2c076bedc912}{add\+Pregunta}} (String tipus)
+\begin{DoxyCompactList}\small\item\em Botó d\textquotesingle{}afegir pregunta. Afegeix una pregunta de tipus lliure o numèrica, amb el seu camp per escriure la pregunta. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_creacio_view_ad07401ad5930403d8a4c469b14d95abd}{add\+Pregunta\+Opcions}} (String tipus)
+\begin{DoxyCompactList}\small\item\em Botó d\textquotesingle{}afegir pregunta amb opcions. Afegeix una pregunta de tipus ordenada, no ordenada o múltiple. Afegeix el camp perquè l\textquotesingle{}usuari pugui escriure el text. Afegeix botons perquè l\textquotesingle{}usuari pugui afegir opcions a la pregunta. Haurà d\textquotesingle{}afegir almenys dues opcions perquè la pugui guardar. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_creacio_view_a7bc4918c5c5666374321dacb785f0da2}{afg\+Opcio}} (HBox opcions, VBox container)
+\begin{DoxyCompactList}\small\item\em Afegeix una opció a una pregunta. Mecànica principal per afegir opcions a preguntes. Cada vegada que es crida s\textquotesingle{}afegeix una amb el seu respectiu camp perquè l\textquotesingle{}usuari la pugui escriure. S\textquotesingle{}afegeix també als atributs corresponents per més tard guardar l\textquotesingle{}enequesta. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_creacio_view_a12511d19447593849ea840b0bf2cd3ea}{elim\+Opcio}} (HBox opcions, VBox container)
+\begin{DoxyCompactList}\small\item\em Elimina la última opció que ha afegit l\textquotesingle{}usuari a una pregunta. Permet eliminar les opcions si l\textquotesingle{}usuari s\textquotesingle{}equivoca o vol canviar-\/la. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_creacio_view_a6ecaa1c11ea04638e692d1faf2f989eb}{eliminar\+Pregunta}} (VBox container)
+\begin{DoxyCompactList}\small\item\em Elimina una pregunta sencera de la llista de preguntes que conformen l\textquotesingle{}enquesta. Elimina la pregunta amb les seves opcions. \end{DoxyCompactList}\item 
+HBox \mbox{\hyperlink{classinterficie_1_1_creacio_view_aa71000cdf9660e49f431592c5a289c15}{lower\+Buttons}} ()
+\begin{DoxyCompactList}\small\item\em Genera els botons inferiors per guardar l\textquotesingle{}enquesta o cancel·lar el procés. Genera un botó que crida a la funció guardar enquesta i un altre que cancel·la el procés i torna al menú principal. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_creacio_view_a4a98698c2f8653a4507d3d8c3d1435c3}{guardar\+Enquesta}} ()
+\begin{DoxyCompactList}\small\item\em Guarda l\textquotesingle{}enquesta que ha creat l\textquotesingle{}usuari. Recorre tots els paràmetres on l\textquotesingle{}usuari ha anat afegint les preguntes i les opcions per pasar-\/les al controlador de presentació i que es guardin. Es mostren pop-\/ups de confirmació en tot moment. Excepte quan s\textquotesingle{}està creant una enquesta de zero, que es dona per suposat que l\textquotesingle{}usuari no borrarà ninguna enquesta ja creada. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_creacio_view_a497b58b9f13aed6d2199aa2e4b27a2ec}{tornar\+Menu\+Principal}} ()
+\begin{DoxyCompactList}\small\item\em Canvia a la vista \doxylink{classinterficie_1_1_main_page}{Main\+Page} Es crida quan l\textquotesingle{}usuari prem el botó inferior Cancel·lar o quan es guarda una enquesta. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_creacio_view_a3290402ae17508b6ac428d76dd804160}{afegir\+\_\+preguntes\+\_\+existents}} (String nom\+\_\+enquesta)
+\begin{DoxyCompactList}\small\item\em Afegeix les preguntes i opcions que ja contenia l\textquotesingle{}enquesta si es vol modificar. En el cas que es vulgui utilitzar la view per modificar una enquesta, aquesta funció afegeix les preguntes que ja existien en l\textquotesingle{}enquesta amb les seves respectives opcions, per a que l\textquotesingle{}usuari les pugui modificar. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classinterficie_1_1_creacio_view_afab0c603d2c266a6564b2af789de59db}{mostra\+Alerta\+Error}} (String titol, String missatge)
+\begin{DoxyCompactList}\small\item\em Mostra un pop-\/up d\textquotesingle{}error. L\textquotesingle{}usuari no pot fer res més que acceptar l\textquotesingle{}error. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Atributs Privats}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classinterficie_1_1_session_manager}{Session\+Manager}} \mbox{\hyperlink{classinterficie_1_1_creacio_view_adddbcb662eb5f145d48c11eebdb12068}{session\+Manager}}
+\item 
+\mbox{\hyperlink{classcontroladors_1_1_controlador_presentacio}{Controlador\+Presentacio}} \mbox{\hyperlink{classinterficie_1_1_creacio_view_ab2f32c8e63a85f3a2c0239cc7a5478fb}{controlador\+Presentacio}}
+\item 
+Text\+Field \mbox{\hyperlink{classinterficie_1_1_creacio_view_a25f2848f652c1523959bdcbd168060ae}{titol\+\_\+enquesta}}
+\item 
+Array\+List$<$ Text\+Field $>$ \mbox{\hyperlink{classinterficie_1_1_creacio_view_a175f37036028fab731a8db70cd748b1a}{preguntes}}
+\item 
+Array\+List$<$ Check\+Box $>$ \mbox{\hyperlink{classinterficie_1_1_creacio_view_a5bda7da3c5ebf8314284035164feae86}{preg\+\_\+opcionals}}
+\item 
+Array\+List$<$ Array\+List$<$ Text\+Field $>$ $>$ \mbox{\hyperlink{classinterficie_1_1_creacio_view_ae66151d60066462bd57e65186f4f4292}{opcions\+\_\+preguntes}}
+\item 
+Array\+List$<$ String $>$ \mbox{\hyperlink{classinterficie_1_1_creacio_view_a5ba5122c61692f5b96186d8a7e07722e}{tipus\+\_\+preguntes}}
+\item 
+VBox \mbox{\hyperlink{classinterficie_1_1_creacio_view_a691ae5e07ef8c70bb1f64d4287ecbe00}{llista\+\_\+preguntes}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Descripció Detallada}
+Vista de la creació d\textquotesingle{}enquestes. 
+
+\begin{DoxyVerb}   Guia a l'usuari en la creació d'una nova enquesta.
+   L'usuari pot posar un títol a la nova enquesta, afegir
+   preguntes de diferents tipus i finalment guardar-la o
+   cancel·lar el procés.
+
+   També s'utilitza per a la modificació d'enquestes.
+   En aquest cas s'inicialitza la vista amb preguntes ja
+   creades.
+\end{DoxyVerb}
+ \begin{DoxyAuthor}{Autor}
+Adrián Rodríguez 
+\end{DoxyAuthor}
+
+
+\doxysubsection{Documentació del Constructor i el Destructor}
+\Hypertarget{classinterficie_1_1_creacio_view_a1ab02d450d2b1b1819f6791d491e71d8}\index{interficie.CreacioView@{interficie.CreacioView}!CreacioView@{CreacioView}}
+\index{CreacioView@{CreacioView}!interficie.CreacioView@{interficie.CreacioView}}
+\doxysubsubsection{\texorpdfstring{CreacioView()}{CreacioView()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_creacio_view_a1ab02d450d2b1b1819f6791d491e71d8} 
+interficie.\+Creacio\+View.\+Creacio\+View (\begin{DoxyParamCaption}\item[{String}]{modificar\+\_\+enquesta}{}\end{DoxyParamCaption})}
+
+
+
+Constructor principal de la vista \doxylink{classinterficie_1_1_creacio_view}{Creacio\+View}. Inicialitza tota la vista, els seus paràmetres i crida a totes les funcions per generar la UI. 
+
+Inicialitza la vista amb preguntes ja creades en el cas de que s\textquotesingle{}estigui modificant una enquesta.
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em modificar\+\_\+enquesta} & Nom de l\textquotesingle{}enquesta a modificar (si no es vol crear de zero). \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+Si s\textquotesingle{}utilitza la view per modificar una enquesta, el títol de l\textquotesingle{}enquesta de l\textquotesingle{}atribut {\ttfamily modificar\+\_\+enquesta} ha de correspondre a una enquesta que ja està carregada a memòria. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+Interfície construida. 
+\end{DoxyPostcond}
+
+
+\doxysubsection{Documentació de les Funcions Membre}
+\Hypertarget{classinterficie_1_1_creacio_view_a9dd4a494dd6217ff9f8a2c076bedc912}\index{interficie.CreacioView@{interficie.CreacioView}!addPregunta@{addPregunta}}
+\index{addPregunta@{addPregunta}!interficie.CreacioView@{interficie.CreacioView}}
+\doxysubsubsection{\texorpdfstring{addPregunta()}{addPregunta()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_creacio_view_a9dd4a494dd6217ff9f8a2c076bedc912} 
+void interficie.\+Creacio\+View.\+add\+Pregunta (\begin{DoxyParamCaption}\item[{String}]{tipus}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Botó d\textquotesingle{}afegir pregunta. Afegeix una pregunta de tipus lliure o numèrica, amb el seu camp per escriure la pregunta. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em tipus} & Tipus de la pregunta, que pot ser lliure o numèrica. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+{\ttfamily tipus} ha de ser "{}\+Lliure"{} o "{}\+Numerica"{}. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+S\textquotesingle{}ha creat la pregunta, amb el seu camp per que l\textquotesingle{}usuari la escrigui. S\textquotesingle{}ha afegit als atributs corresponents per guardar-\/la. 
+\end{DoxyPostcond}
+\Hypertarget{classinterficie_1_1_creacio_view_ad07401ad5930403d8a4c469b14d95abd}\index{interficie.CreacioView@{interficie.CreacioView}!addPreguntaOpcions@{addPreguntaOpcions}}
+\index{addPreguntaOpcions@{addPreguntaOpcions}!interficie.CreacioView@{interficie.CreacioView}}
+\doxysubsubsection{\texorpdfstring{addPreguntaOpcions()}{addPreguntaOpcions()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_creacio_view_ad07401ad5930403d8a4c469b14d95abd} 
+void interficie.\+Creacio\+View.\+add\+Pregunta\+Opcions (\begin{DoxyParamCaption}\item[{String}]{tipus}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Botó d\textquotesingle{}afegir pregunta amb opcions. Afegeix una pregunta de tipus ordenada, no ordenada o múltiple. Afegeix el camp perquè l\textquotesingle{}usuari pugui escriure el text. Afegeix botons perquè l\textquotesingle{}usuari pugui afegir opcions a la pregunta. Haurà d\textquotesingle{}afegir almenys dues opcions perquè la pugui guardar. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em tipus} & Tipus de la pregunta, que pot ser Qualitativa\+Ordenada, Qualitativa\+No\+Ordenada o Multiple\+Choice. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+{\ttfamily tipus} ha de ser "{}\+Qualitativa\+Ordenada"{}, "{}\+Qualitativa\+No\+Ordenada"{} o "{}\+Multiple\+Choice"{}. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+S\textquotesingle{}ha creat la pregunta, amb el seu camp perquè l\textquotesingle{}usuari la escrigui. S\textquotesingle{}han afegit als atributs corresponents per guardar-\/la. 
+\end{DoxyPostcond}
+\Hypertarget{classinterficie_1_1_creacio_view_a3290402ae17508b6ac428d76dd804160}\index{interficie.CreacioView@{interficie.CreacioView}!afegir\_preguntes\_existents@{afegir\_preguntes\_existents}}
+\index{afegir\_preguntes\_existents@{afegir\_preguntes\_existents}!interficie.CreacioView@{interficie.CreacioView}}
+\doxysubsubsection{\texorpdfstring{afegir\_preguntes\_existents()}{afegir\_preguntes\_existents()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_creacio_view_a3290402ae17508b6ac428d76dd804160} 
+void interficie.\+Creacio\+View.\+afegir\+\_\+preguntes\+\_\+existents (\begin{DoxyParamCaption}\item[{String}]{nom\+\_\+enquesta}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Afegeix les preguntes i opcions que ja contenia l\textquotesingle{}enquesta si es vol modificar. En el cas que es vulgui utilitzar la view per modificar una enquesta, aquesta funció afegeix les preguntes que ja existien en l\textquotesingle{}enquesta amb les seves respectives opcions, per a que l\textquotesingle{}usuari les pugui modificar. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em nom\+\_\+enquesta} & Nom de l\textquotesingle{}enquesta que es vol modificar. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+{\ttfamily nom\+\_\+enquesta} ha de ser una enquesta vàlida, que contingui preguntes, o sigui, que no estigui buida. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+S\textquotesingle{}han afegit les preguntes i les opcions d\textquotesingle{}aquestes que contingui l\textquotesingle{}enquesta {\ttfamily nom\+\_\+enquesta}. 
+\end{DoxyPostcond}
+\Hypertarget{classinterficie_1_1_creacio_view_a7bc4918c5c5666374321dacb785f0da2}\index{interficie.CreacioView@{interficie.CreacioView}!afgOpcio@{afgOpcio}}
+\index{afgOpcio@{afgOpcio}!interficie.CreacioView@{interficie.CreacioView}}
+\doxysubsubsection{\texorpdfstring{afgOpcio()}{afgOpcio()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_creacio_view_a7bc4918c5c5666374321dacb785f0da2} 
+void interficie.\+Creacio\+View.\+afg\+Opcio (\begin{DoxyParamCaption}\item[{HBox}]{opcions}{, }\item[{VBox}]{container}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Afegeix una opció a una pregunta. Mecànica principal per afegir opcions a preguntes. Cada vegada que es crida s\textquotesingle{}afegeix una amb el seu respectiu camp perquè l\textquotesingle{}usuari la pugui escriure. S\textquotesingle{}afegeix també als atributs corresponents per més tard guardar l\textquotesingle{}enequesta. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em opcions} & Contenidor que conté les opcions ja afegides de la pregunta. \\
+\hline
+{\em container} & Contenidor que conté tota la pregunta, per saber quin número de pregunta és. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+{\ttfamily opcions} i {\ttfamily container} han de ser contenidors vàlids. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+S\textquotesingle{}ha afegit una opció a la pregunta que correspon al botó. 
+\end{DoxyPostcond}
+\Hypertarget{classinterficie_1_1_creacio_view_a89fc9bd9d9b74418c069ed1759496f2f}\index{interficie.CreacioView@{interficie.CreacioView}!crearBotons@{crearBotons}}
+\index{crearBotons@{crearBotons}!interficie.CreacioView@{interficie.CreacioView}}
+\doxysubsubsection{\texorpdfstring{crearBotons()}{crearBotons()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_creacio_view_a89fc9bd9d9b74418c069ed1759496f2f} 
+HBox interficie.\+Creacio\+View.\+crear\+Botons (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Crea els botons necessaris per afegir preguntes de diferents tipus. Crea una secció abaix amb diferents botons per anar creant les preguntes una a una. 
+
+\begin{DoxyReturn}{Retorna}
+Contenidor amb tota la lògica necessària per afegir preguntes. 
+\end{DoxyReturn}
+\Hypertarget{classinterficie_1_1_creacio_view_a7a29afec04a2c2064f8c4f3c82d04bc4}\index{interficie.CreacioView@{interficie.CreacioView}!crearTitol@{crearTitol}}
+\index{crearTitol@{crearTitol}!interficie.CreacioView@{interficie.CreacioView}}
+\doxysubsubsection{\texorpdfstring{crearTitol()}{crearTitol()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_creacio_view_a7a29afec04a2c2064f8c4f3c82d04bc4} 
+HBox interficie.\+Creacio\+View.\+crear\+Titol (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Crea el títol de la secció crear / modificar enquesta. 
+
+\begin{DoxyReturn}{Retorna}
+Contenidor que conté el títol. 
+\end{DoxyReturn}
+\Hypertarget{classinterficie_1_1_creacio_view_a79284adcb1660866f77a3b5cc55d4799}\index{interficie.CreacioView@{interficie.CreacioView}!createCenterContent@{createCenterContent}}
+\index{createCenterContent@{createCenterContent}!interficie.CreacioView@{interficie.CreacioView}}
+\doxysubsubsection{\texorpdfstring{createCenterContent()}{createCenterContent()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_creacio_view_a79284adcb1660866f77a3b5cc55d4799} 
+VBox interficie.\+Creacio\+View.\+create\+Center\+Content (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Genera el contingut del centre de la pantalla. Conté la lògica necessària per posar títol a l\textquotesingle{}enquesta i les preguntes que es creïn. 
+
+\begin{DoxyReturn}{Retorna}
+Retorna el contenidor que conté tota la implementació. 
+\end{DoxyReturn}
+\Hypertarget{classinterficie_1_1_creacio_view_ab6ac448545f0647439955b3a19cf250d}\index{interficie.CreacioView@{interficie.CreacioView}!createTopBar@{createTopBar}}
+\index{createTopBar@{createTopBar}!interficie.CreacioView@{interficie.CreacioView}}
+\doxysubsubsection{\texorpdfstring{createTopBar()}{createTopBar()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_creacio_view_ab6ac448545f0647439955b3a19cf250d} 
+HBox interficie.\+Creacio\+View.\+create\+Top\+Bar (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Genera la part superior de la interfície. Afegeix l\textquotesingle{}usuari que ha fet login i la lògica necessària per fer logout. 
+
+\begin{DoxyReturn}{Retorna}
+Objecte per posar a la part superior. 
+\end{DoxyReturn}
+\Hypertarget{classinterficie_1_1_creacio_view_a6ecaa1c11ea04638e692d1faf2f989eb}\index{interficie.CreacioView@{interficie.CreacioView}!eliminarPregunta@{eliminarPregunta}}
+\index{eliminarPregunta@{eliminarPregunta}!interficie.CreacioView@{interficie.CreacioView}}
+\doxysubsubsection{\texorpdfstring{eliminarPregunta()}{eliminarPregunta()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_creacio_view_a6ecaa1c11ea04638e692d1faf2f989eb} 
+void interficie.\+Creacio\+View.\+eliminar\+Pregunta (\begin{DoxyParamCaption}\item[{VBox}]{container}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Elimina una pregunta sencera de la llista de preguntes que conformen l\textquotesingle{}enquesta. Elimina la pregunta amb les seves opcions. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em container} & Contenidor que conté tota la pregunta i les seves opcions que es vol eliminar. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+{\ttfamily container} ha de ser un contenidor vàlid, i ha de correspondre a la pregunta que es vol eliminar. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+S\textquotesingle{}ha eliminat la pregunta de la llista de preguntes. S\textquotesingle{}ha eliminat també dels atributs, juntament amb les seves opcions. 
+\end{DoxyPostcond}
+\Hypertarget{classinterficie_1_1_creacio_view_a12511d19447593849ea840b0bf2cd3ea}\index{interficie.CreacioView@{interficie.CreacioView}!elimOpcio@{elimOpcio}}
+\index{elimOpcio@{elimOpcio}!interficie.CreacioView@{interficie.CreacioView}}
+\doxysubsubsection{\texorpdfstring{elimOpcio()}{elimOpcio()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_creacio_view_a12511d19447593849ea840b0bf2cd3ea} 
+void interficie.\+Creacio\+View.\+elim\+Opcio (\begin{DoxyParamCaption}\item[{HBox}]{opcions}{, }\item[{VBox}]{container}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Elimina la última opció que ha afegit l\textquotesingle{}usuari a una pregunta. Permet eliminar les opcions si l\textquotesingle{}usuari s\textquotesingle{}equivoca o vol canviar-\/la. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em opcions} & Contenidor que conté les opcions ja afegides de la pregunta. \\
+\hline
+{\em container} & Contenidor que conté tota la pregunta, per saber quin número de pregunta és. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondició}
+{\ttfamily opcions} i {\ttfamily container} han de ser contenidors vàlids. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondició}
+S\textquotesingle{}ha eliminat la última opció de la pregunta que correspon el botó. S\textquotesingle{}elimina també dels atributs. 
+\end{DoxyPostcond}
+\Hypertarget{classinterficie_1_1_creacio_view_a4a98698c2f8653a4507d3d8c3d1435c3}\index{interficie.CreacioView@{interficie.CreacioView}!guardarEnquesta@{guardarEnquesta}}
+\index{guardarEnquesta@{guardarEnquesta}!interficie.CreacioView@{interficie.CreacioView}}
+\doxysubsubsection{\texorpdfstring{guardarEnquesta()}{guardarEnquesta()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_creacio_view_a4a98698c2f8653a4507d3d8c3d1435c3} 
+void interficie.\+Creacio\+View.\+guardar\+Enquesta (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Guarda l\textquotesingle{}enquesta que ha creat l\textquotesingle{}usuari. Recorre tots els paràmetres on l\textquotesingle{}usuari ha anat afegint les preguntes i les opcions per pasar-\/les al controlador de presentació i que es guardin. Es mostren pop-\/ups de confirmació en tot moment. Excepte quan s\textquotesingle{}està creant una enquesta de zero, que es dona per suposat que l\textquotesingle{}usuari no borrarà ninguna enquesta ja creada. 
+
+\begin{DoxyPostcond}{Postcondició}
+Si l\textquotesingle{}usuari ha introduit correctament les dades s\textquotesingle{}ha guardat l\textquotesingle{}enquesta. 
+\end{DoxyPostcond}
+\Hypertarget{classinterficie_1_1_creacio_view_af7bad711b1aa577c7564aa32397f92df}\index{interficie.CreacioView@{interficie.CreacioView}!handleLogout@{handleLogout}}
+\index{handleLogout@{handleLogout}!interficie.CreacioView@{interficie.CreacioView}}
+\doxysubsubsection{\texorpdfstring{handleLogout()}{handleLogout()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_creacio_view_af7bad711b1aa577c7564aa32397f92df} 
+void interficie.\+Creacio\+View.\+handle\+Logout (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Gestiona el log out de l\textquotesingle{}usuari actual. 
+
+\begin{DoxyPostcond}{Postcondició}
+L\textquotesingle{}usuari actual ha deixat de ser l\textquotesingle{}usuari actual. 
+\end{DoxyPostcond}
+\Hypertarget{classinterficie_1_1_creacio_view_af9ac78f7131c08d01680f70710e50545}\index{interficie.CreacioView@{interficie.CreacioView}!initializeUI@{initializeUI}}
+\index{initializeUI@{initializeUI}!interficie.CreacioView@{interficie.CreacioView}}
+\doxysubsubsection{\texorpdfstring{initializeUI()}{initializeUI()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_creacio_view_af9ac78f7131c08d01680f70710e50545} 
+void interficie.\+Creacio\+View.\+initialize\+UI (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Genera les diferents seccions de la interfície. 
+
+\Hypertarget{classinterficie_1_1_creacio_view_aa71000cdf9660e49f431592c5a289c15}\index{interficie.CreacioView@{interficie.CreacioView}!lowerButtons@{lowerButtons}}
+\index{lowerButtons@{lowerButtons}!interficie.CreacioView@{interficie.CreacioView}}
+\doxysubsubsection{\texorpdfstring{lowerButtons()}{lowerButtons()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_creacio_view_aa71000cdf9660e49f431592c5a289c15} 
+HBox interficie.\+Creacio\+View.\+lower\+Buttons (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Genera els botons inferiors per guardar l\textquotesingle{}enquesta o cancel·lar el procés. Genera un botó que crida a la funció guardar enquesta i un altre que cancel·la el procés i torna al menú principal. 
+
+\begin{DoxyReturn}{Retorna}
+Retorna el contenidor amb les funcionalitats. 
+\end{DoxyReturn}
+\begin{DoxyPostcond}{Postcondició}
+S\textquotesingle{}han creat els botons i s\textquotesingle{}han afegit a la interfície. 
+\end{DoxyPostcond}
+\Hypertarget{classinterficie_1_1_creacio_view_afab0c603d2c266a6564b2af789de59db}\index{interficie.CreacioView@{interficie.CreacioView}!mostraAlertaError@{mostraAlertaError}}
+\index{mostraAlertaError@{mostraAlertaError}!interficie.CreacioView@{interficie.CreacioView}}
+\doxysubsubsection{\texorpdfstring{mostraAlertaError()}{mostraAlertaError()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_creacio_view_afab0c603d2c266a6564b2af789de59db} 
+void interficie.\+Creacio\+View.\+mostra\+Alerta\+Error (\begin{DoxyParamCaption}\item[{String}]{titol}{, }\item[{String}]{missatge}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Mostra un pop-\/up d\textquotesingle{}error. L\textquotesingle{}usuari no pot fer res més que acceptar l\textquotesingle{}error. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em titol} & Títol de l\textquotesingle{}error. \\
+\hline
+{\em missatge} & Missatge informatiu de l\textquotesingle{}error. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPostcond}{Postcondició}
+L\textquotesingle{}usuari queda informat de l\textquotesingle{}estat actual de l\textquotesingle{}aplicació. 
+\end{DoxyPostcond}
+\Hypertarget{classinterficie_1_1_creacio_view_a63f264081f14dcab294af7b87c7f465b}\index{interficie.CreacioView@{interficie.CreacioView}!navigateToLogin@{navigateToLogin}}
+\index{navigateToLogin@{navigateToLogin}!interficie.CreacioView@{interficie.CreacioView}}
+\doxysubsubsection{\texorpdfstring{navigateToLogin()}{navigateToLogin()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_creacio_view_a63f264081f14dcab294af7b87c7f465b} 
+void interficie.\+Creacio\+View.\+navigate\+To\+Login (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Canvia a la vista \doxylink{classinterficie_1_1_login_view}{Login\+View} Es crida quan l\textquotesingle{}usuari actual fa logout. 
+
+\begin{DoxyPostcond}{Postcondició}
+La vista actual és \doxylink{classinterficie_1_1_login_view}{Login\+View}. 
+\end{DoxyPostcond}
+\Hypertarget{classinterficie_1_1_creacio_view_a497b58b9f13aed6d2199aa2e4b27a2ec}\index{interficie.CreacioView@{interficie.CreacioView}!tornarMenuPrincipal@{tornarMenuPrincipal}}
+\index{tornarMenuPrincipal@{tornarMenuPrincipal}!interficie.CreacioView@{interficie.CreacioView}}
+\doxysubsubsection{\texorpdfstring{tornarMenuPrincipal()}{tornarMenuPrincipal()}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_creacio_view_a497b58b9f13aed6d2199aa2e4b27a2ec} 
+void interficie.\+Creacio\+View.\+tornar\+Menu\+Principal (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Canvia a la vista \doxylink{classinterficie_1_1_main_page}{Main\+Page} Es crida quan l\textquotesingle{}usuari prem el botó inferior Cancel·lar o quan es guarda una enquesta. 
+
+\begin{DoxyPostcond}{Postcondició}
+La vista actual és \doxylink{classinterficie_1_1_main_page}{Main\+Page} 
+\end{DoxyPostcond}
+
+
+\doxysubsection{Documentació de les Dades Membre}
+\Hypertarget{classinterficie_1_1_creacio_view_ab2f32c8e63a85f3a2c0239cc7a5478fb}\index{interficie.CreacioView@{interficie.CreacioView}!controladorPresentacio@{controladorPresentacio}}
+\index{controladorPresentacio@{controladorPresentacio}!interficie.CreacioView@{interficie.CreacioView}}
+\doxysubsubsection{\texorpdfstring{controladorPresentacio}{controladorPresentacio}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_creacio_view_ab2f32c8e63a85f3a2c0239cc7a5478fb} 
+\mbox{\hyperlink{classcontroladors_1_1_controlador_presentacio}{Controlador\+Presentacio}} interficie.\+Creacio\+View.\+controlador\+Presentacio\hspace{0.3cm}{\ttfamily [private]}}
+
+Instància del controlador de Presentació. \Hypertarget{classinterficie_1_1_creacio_view_a691ae5e07ef8c70bb1f64d4287ecbe00}\index{interficie.CreacioView@{interficie.CreacioView}!llista\_preguntes@{llista\_preguntes}}
+\index{llista\_preguntes@{llista\_preguntes}!interficie.CreacioView@{interficie.CreacioView}}
+\doxysubsubsection{\texorpdfstring{llista\_preguntes}{llista\_preguntes}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_creacio_view_a691ae5e07ef8c70bb1f64d4287ecbe00} 
+VBox interficie.\+Creacio\+View.\+llista\+\_\+preguntes\hspace{0.3cm}{\ttfamily [private]}}
+
+Contenidor principal que conté totes les preguntes de l\textquotesingle{}enquesta. \Hypertarget{classinterficie_1_1_creacio_view_ae66151d60066462bd57e65186f4f4292}\index{interficie.CreacioView@{interficie.CreacioView}!opcions\_preguntes@{opcions\_preguntes}}
+\index{opcions\_preguntes@{opcions\_preguntes}!interficie.CreacioView@{interficie.CreacioView}}
+\doxysubsubsection{\texorpdfstring{opcions\_preguntes}{opcions\_preguntes}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_creacio_view_ae66151d60066462bd57e65186f4f4292} 
+Array\+List$<$Array\+List$<$Text\+Field$>$ $>$ interficie.\+Creacio\+View.\+opcions\+\_\+preguntes\hspace{0.3cm}{\ttfamily [private]}}
+
+Vector que guarda els camps on l\textquotesingle{}usuari introdueix les opcions de les preguntes (si en té). \Hypertarget{classinterficie_1_1_creacio_view_a5bda7da3c5ebf8314284035164feae86}\index{interficie.CreacioView@{interficie.CreacioView}!preg\_opcionals@{preg\_opcionals}}
+\index{preg\_opcionals@{preg\_opcionals}!interficie.CreacioView@{interficie.CreacioView}}
+\doxysubsubsection{\texorpdfstring{preg\_opcionals}{preg\_opcionals}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_creacio_view_a5bda7da3c5ebf8314284035164feae86} 
+Array\+List$<$Check\+Box$>$ interficie.\+Creacio\+View.\+preg\+\_\+opcionals\hspace{0.3cm}{\ttfamily [private]}}
+
+Vector on es guarden els check-\/box on l\textquotesingle{}usuari selecciona si aquella pregunta és opcional. \Hypertarget{classinterficie_1_1_creacio_view_a175f37036028fab731a8db70cd748b1a}\index{interficie.CreacioView@{interficie.CreacioView}!preguntes@{preguntes}}
+\index{preguntes@{preguntes}!interficie.CreacioView@{interficie.CreacioView}}
+\doxysubsubsection{\texorpdfstring{preguntes}{preguntes}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_creacio_view_a175f37036028fab731a8db70cd748b1a} 
+Array\+List$<$Text\+Field$>$ interficie.\+Creacio\+View.\+preguntes\hspace{0.3cm}{\ttfamily [private]}}
+
+Vector dels camps on l\textquotesingle{}usuari introdueix les preguntes que ha afegit. \Hypertarget{classinterficie_1_1_creacio_view_adddbcb662eb5f145d48c11eebdb12068}\index{interficie.CreacioView@{interficie.CreacioView}!sessionManager@{sessionManager}}
+\index{sessionManager@{sessionManager}!interficie.CreacioView@{interficie.CreacioView}}
+\doxysubsubsection{\texorpdfstring{sessionManager}{sessionManager}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_creacio_view_adddbcb662eb5f145d48c11eebdb12068} 
+\mbox{\hyperlink{classinterficie_1_1_session_manager}{Session\+Manager}} interficie.\+Creacio\+View.\+session\+Manager\hspace{0.3cm}{\ttfamily [private]}}
+
+Instància del gestor de sessió. \Hypertarget{classinterficie_1_1_creacio_view_a5ba5122c61692f5b96186d8a7e07722e}\index{interficie.CreacioView@{interficie.CreacioView}!tipus\_preguntes@{tipus\_preguntes}}
+\index{tipus\_preguntes@{tipus\_preguntes}!interficie.CreacioView@{interficie.CreacioView}}
+\doxysubsubsection{\texorpdfstring{tipus\_preguntes}{tipus\_preguntes}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_creacio_view_a5ba5122c61692f5b96186d8a7e07722e} 
+Array\+List$<$String$>$ interficie.\+Creacio\+View.\+tipus\+\_\+preguntes\hspace{0.3cm}{\ttfamily [private]}}
+
+Vector que guarda els tipus de preguntes que afegeix l\textquotesingle{}usuari. \Hypertarget{classinterficie_1_1_creacio_view_a25f2848f652c1523959bdcbd168060ae}\index{interficie.CreacioView@{interficie.CreacioView}!titol\_enquesta@{titol\_enquesta}}
+\index{titol\_enquesta@{titol\_enquesta}!interficie.CreacioView@{interficie.CreacioView}}
+\doxysubsubsection{\texorpdfstring{titol\_enquesta}{titol\_enquesta}}
+{\footnotesize\ttfamily \label{classinterficie_1_1_creacio_view_a25f2848f652c1523959bdcbd168060ae} 
+Text\+Field interficie.\+Creacio\+View.\+titol\+\_\+enquesta\hspace{0.3cm}{\ttfamily [private]}}
+
+Camp que conté el títol de l\textquotesingle{}enquesta introduit per l\textquotesingle{}usuari. 
+
+La documentació d\textquotesingle{}aquesta classe es va generar a partir del següent fitxer\+:\begin{DoxyCompactItemize}
+\item 
+C\+:/\+Users/mario/\+Documents/uni/prop/subgrup-\/prop33.\+2/\+FONTS/main/interficie/\mbox{\hyperlink{_creacio_view_8java}{Creacio\+View.\+java}}\end{DoxyCompactItemize}

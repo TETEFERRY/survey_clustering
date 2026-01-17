@@ -1,0 +1,159 @@
+\doxysection{Referència de la Classe classes.\+persona.\+Persona}
+\hypertarget{classclasses_1_1persona_1_1_persona}{}\label{classclasses_1_1persona_1_1_persona}\index{classes.persona.Persona@{classes.persona.Persona}}
+
+
+Diagrama d\textquotesingle{}Herència per a classes.\+persona.\+Persona\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=206pt]{classclasses_1_1persona_1_1_persona__inherit__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Mètodes públics}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classclasses_1_1persona_1_1_persona_a35fc1dceae6a57688a83f071b4524309}{Persona}} (String \mbox{\hyperlink{classclasses_1_1persona_1_1_persona_a0cd6339e9678342d3c74a49c1a848b91}{nom}}, byte\mbox{[}$\,$\mbox{]} hash, byte\mbox{[}$\,$\mbox{]} \mbox{\hyperlink{classclasses_1_1persona_1_1_persona_acb882a5b67f91cc26b4ed6f7b96f9212}{salt}})
+\item 
+String \mbox{\hyperlink{classclasses_1_1persona_1_1_persona_a093912722a5248fa8ea67e348c992784}{get\+Nom}} ()
+\item 
+String \mbox{\hyperlink{classclasses_1_1persona_1_1_persona_adf01b3e8ee6613610d58bbd0d65bcc1a}{get\+Hash}} ()
+\item 
+String \mbox{\hyperlink{classclasses_1_1persona_1_1_persona_a048527b674a64e544bafdfc7054b7704}{get\+Salt}} ()
+\item 
+boolean \mbox{\hyperlink{classclasses_1_1persona_1_1_persona_ae2917f87588c396e8711d3b1674400c1}{comparar\+Contrasenya}} (String contrasenya\+Proporcionada)
+\item 
+boolean \mbox{\hyperlink{classclasses_1_1persona_1_1_persona_a1e2332800915a9e16c34362a29aa3495}{es\+Admin}} ()
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Atributs Protegits}
+\begin{DoxyCompactItemize}
+\item 
+String \mbox{\hyperlink{classclasses_1_1persona_1_1_persona_a0cd6339e9678342d3c74a49c1a848b91}{nom}}
+\item 
+byte\mbox{[}$\,$\mbox{]} \mbox{\hyperlink{classclasses_1_1persona_1_1_persona_a156867600f90b9e7ea49ebb6198a4c95}{hashed\+PW}}
+\item 
+byte\mbox{[}$\,$\mbox{]} \mbox{\hyperlink{classclasses_1_1persona_1_1_persona_acb882a5b67f91cc26b4ed6f7b96f9212}{salt}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Descripció Detallada}
+Representa una persona usuaria de l\textquotesingle{}aplicaciÃ³
+
+Cada \doxylink{classclasses_1_1persona_1_1_persona}{Persona} tÃ© un identificador, un nom, una puntuaciÃ³ i unes fitxes. TambÃ© es gestionen els torns passats consecutius, els torns invÃ lids consecutius i la contrasenya associada al \doxylink{classclasses_1_1persona_1_1_persona}{Persona}. 
+
+\doxysubsection{Documentació del Constructor i el Destructor}
+\Hypertarget{classclasses_1_1persona_1_1_persona_a35fc1dceae6a57688a83f071b4524309}\index{classes.persona.Persona@{classes.persona.Persona}!Persona@{Persona}}
+\index{Persona@{Persona}!classes.persona.Persona@{classes.persona.Persona}}
+\doxysubsubsection{\texorpdfstring{Persona()}{Persona()}}
+{\footnotesize\ttfamily \label{classclasses_1_1persona_1_1_persona_a35fc1dceae6a57688a83f071b4524309} 
+classes.\+persona.\+Persona.\+Persona (\begin{DoxyParamCaption}\item[{String}]{nom}{, }\item[{byte\mbox{[}$\,$\mbox{]}}]{hash}{, }\item[{byte\mbox{[}$\,$\mbox{]}}]{salt}{}\end{DoxyParamCaption})}
+
+Constructor de la classe \doxylink{classclasses_1_1persona_1_1_persona}{Persona}.
+
+Inicialitza un \doxylink{classclasses_1_1persona_1_1_persona}{Persona} amb un identificador, un nom i una contrasenya.
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em nom} & L\textquotesingle{}identificador de l\textquotesingle{}Usuari. \\
+\hline
+{\em hash} & La contrasenya de l\textquotesingle{}Usuari feta hash. \\
+\hline
+{\em salt} & La part afegida a la contrasenya de l\textquotesingle{}Usuari. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyAuthor}{Autor}
+Ferran C 
+\end{DoxyAuthor}
+
+
+\doxysubsection{Documentació de les Funcions Membre}
+\Hypertarget{classclasses_1_1persona_1_1_persona_ae2917f87588c396e8711d3b1674400c1}\index{classes.persona.Persona@{classes.persona.Persona}!compararContrasenya@{compararContrasenya}}
+\index{compararContrasenya@{compararContrasenya}!classes.persona.Persona@{classes.persona.Persona}}
+\doxysubsubsection{\texorpdfstring{compararContrasenya()}{compararContrasenya()}}
+{\footnotesize\ttfamily \label{classclasses_1_1persona_1_1_persona_ae2917f87588c396e8711d3b1674400c1} 
+boolean classes.\+persona.\+Persona.\+comparar\+Contrasenya (\begin{DoxyParamCaption}\item[{String}]{contrasenya\+Proporcionada}{}\end{DoxyParamCaption})}
+
+Compara la contrasenya proporcionada amb la contrasenya del \doxylink{classclasses_1_1persona_1_1_persona}{Persona}.
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em contrasenya\+Proporcionada} & La contrasenya a comparar. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+true si les contrasenyes coincideixen, false en cas contrari. 
+\end{DoxyReturn}
+\Hypertarget{classclasses_1_1persona_1_1_persona_a1e2332800915a9e16c34362a29aa3495}\index{classes.persona.Persona@{classes.persona.Persona}!esAdmin@{esAdmin}}
+\index{esAdmin@{esAdmin}!classes.persona.Persona@{classes.persona.Persona}}
+\doxysubsubsection{\texorpdfstring{esAdmin()}{esAdmin()}}
+{\footnotesize\ttfamily \label{classclasses_1_1persona_1_1_persona_a1e2332800915a9e16c34362a29aa3495} 
+boolean classes.\+persona.\+Persona.\+es\+Admin (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+Indica si aquesta persona és un administrador. Per defecte retorna false. Les subclasses poden sobreescriure aquest mètode.
+
+\begin{DoxyReturn}{Retorna}
+false per defecte (Usuari normal), true si és \doxylink{classclasses_1_1persona_1_1_admin}{Admin} (sobreescrit) 
+\end{DoxyReturn}
+
+
+Reimplementat a \mbox{\hyperlink{classclasses_1_1persona_1_1_admin_ad38e974981d2dc8da202df71999168f0}{classes.\+persona.\+Admin}}.
+
+\Hypertarget{classclasses_1_1persona_1_1_persona_adf01b3e8ee6613610d58bbd0d65bcc1a}\index{classes.persona.Persona@{classes.persona.Persona}!getHash@{getHash}}
+\index{getHash@{getHash}!classes.persona.Persona@{classes.persona.Persona}}
+\doxysubsubsection{\texorpdfstring{getHash()}{getHash()}}
+{\footnotesize\ttfamily \label{classclasses_1_1persona_1_1_persona_adf01b3e8ee6613610d58bbd0d65bcc1a} 
+String classes.\+persona.\+Persona.\+get\+Hash (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+Retorna el hash de la contrasenya de la \doxylink{classclasses_1_1persona_1_1_persona}{Persona}.
+
+\begin{DoxyReturn}{Retorna}
+Torna el hash de la contrasenya de la \doxylink{classclasses_1_1persona_1_1_persona}{Persona} 
+\end{DoxyReturn}
+\Hypertarget{classclasses_1_1persona_1_1_persona_a093912722a5248fa8ea67e348c992784}\index{classes.persona.Persona@{classes.persona.Persona}!getNom@{getNom}}
+\index{getNom@{getNom}!classes.persona.Persona@{classes.persona.Persona}}
+\doxysubsubsection{\texorpdfstring{getNom()}{getNom()}}
+{\footnotesize\ttfamily \label{classclasses_1_1persona_1_1_persona_a093912722a5248fa8ea67e348c992784} 
+String classes.\+persona.\+Persona.\+get\+Nom (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+Retorna el nom de la \doxylink{classclasses_1_1persona_1_1_persona}{Persona}.
+
+\begin{DoxyReturn}{Retorna}
+Torna el nom del \doxylink{classclasses_1_1persona_1_1_persona}{Persona} 
+\end{DoxyReturn}
+\Hypertarget{classclasses_1_1persona_1_1_persona_a048527b674a64e544bafdfc7054b7704}\index{classes.persona.Persona@{classes.persona.Persona}!getSalt@{getSalt}}
+\index{getSalt@{getSalt}!classes.persona.Persona@{classes.persona.Persona}}
+\doxysubsubsection{\texorpdfstring{getSalt()}{getSalt()}}
+{\footnotesize\ttfamily \label{classclasses_1_1persona_1_1_persona_a048527b674a64e544bafdfc7054b7704} 
+String classes.\+persona.\+Persona.\+get\+Salt (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+Retorna els caracters afegits (salt) a la contrasenya de la \doxylink{classclasses_1_1persona_1_1_persona}{Persona}.
+
+\begin{DoxyReturn}{Retorna}
+Torna els caracters afegits (salt) a la contrasenya de la \doxylink{classclasses_1_1persona_1_1_persona}{Persona} 
+\end{DoxyReturn}
+
+
+\doxysubsection{Documentació de les Dades Membre}
+\Hypertarget{classclasses_1_1persona_1_1_persona_a156867600f90b9e7ea49ebb6198a4c95}\index{classes.persona.Persona@{classes.persona.Persona}!hashedPW@{hashedPW}}
+\index{hashedPW@{hashedPW}!classes.persona.Persona@{classes.persona.Persona}}
+\doxysubsubsection{\texorpdfstring{hashedPW}{hashedPW}}
+{\footnotesize\ttfamily \label{classclasses_1_1persona_1_1_persona_a156867600f90b9e7ea49ebb6198a4c95} 
+byte \mbox{[}$\,$\mbox{]} classes.\+persona.\+Persona.\+hashed\+PW\hspace{0.3cm}{\ttfamily [protected]}}
+
+\Hypertarget{classclasses_1_1persona_1_1_persona_a0cd6339e9678342d3c74a49c1a848b91}\index{classes.persona.Persona@{classes.persona.Persona}!nom@{nom}}
+\index{nom@{nom}!classes.persona.Persona@{classes.persona.Persona}}
+\doxysubsubsection{\texorpdfstring{nom}{nom}}
+{\footnotesize\ttfamily \label{classclasses_1_1persona_1_1_persona_a0cd6339e9678342d3c74a49c1a848b91} 
+String classes.\+persona.\+Persona.\+nom\hspace{0.3cm}{\ttfamily [protected]}}
+
+\Hypertarget{classclasses_1_1persona_1_1_persona_acb882a5b67f91cc26b4ed6f7b96f9212}\index{classes.persona.Persona@{classes.persona.Persona}!salt@{salt}}
+\index{salt@{salt}!classes.persona.Persona@{classes.persona.Persona}}
+\doxysubsubsection{\texorpdfstring{salt}{salt}}
+{\footnotesize\ttfamily \label{classclasses_1_1persona_1_1_persona_acb882a5b67f91cc26b4ed6f7b96f9212} 
+byte \mbox{[}$\,$\mbox{]} classes.\+persona.\+Persona.\+salt\hspace{0.3cm}{\ttfamily [protected]}}
+
+
+
+La documentació d\textquotesingle{}aquesta classe es va generar a partir del següent fitxer\+:\begin{DoxyCompactItemize}
+\item 
+C\+:/\+Users/mario/\+Documents/uni/prop/subgrup-\/prop33.\+2/\+FONTS/main/classes/persona/\mbox{\hyperlink{_persona_8java}{Persona.\+java}}\end{DoxyCompactItemize}

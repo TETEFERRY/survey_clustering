@@ -1,0 +1,5 @@
+Numerica;¿Quantes hores al dia utilitzes el mòbil?;obligatoria
+Lliure;Explica com és la teva aplicació preferida;opcional
+MultipleChoice;¿Quines xarxes socials utilitzes més?;opcional;Instagram;TikTok;YouTube;Twitter;Facebook
+QualitativaOrdenada;T'agrada el teu mòbil? Escriu com de content estàs.;obligatoria;molt baix;baix;mitg;alt;molt_alt
+QualitativaNoOrdenada;¿Quines funcions utilitzes més?;opcional;càmera;xarxes socials;jocs;productivitat;música

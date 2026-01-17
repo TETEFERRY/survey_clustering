@@ -1,0 +1,229 @@
+\doxysection{Referència de la Classe classes.\+pregunta.\+Pregunta}
+\hypertarget{classclasses_1_1pregunta_1_1Pregunta}{}\label{classclasses_1_1pregunta_1_1Pregunta}\index{classes.pregunta.Pregunta@{classes.pregunta.Pregunta}}
+
+
+Representació abstracta d\textquotesingle{}una pregunta qualsevol.  
+
+
+
+
+Diagrama d\textquotesingle{}Herència per a classes.\+pregunta.\+Pregunta\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classclasses_1_1pregunta_1_1Pregunta__inherit__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Mètodes públics}
+\begin{DoxyCompactItemize}
+\item 
+abstract Resposta \mbox{\hyperlink{classclasses_1_1pregunta_1_1Pregunta_a190860eaf033dedbc6b78f624d107101}{mitjana}} (Array\+List$<$ Resposta\+Usuari $>$ punts, final int index)
+\begin{DoxyCompactList}\small\item\em Calcula la mitjana d\textquotesingle{}una columna (equivalent a un tipus de resposta) \end{DoxyCompactList}\item 
+abstract void \mbox{\hyperlink{classclasses_1_1pregunta_1_1Pregunta_a7daeaf366856eeb9562241c86fc8b1af}{arreglar\+Opcionals\+Nuls}} (Hash\+Map$<$ Persona, Resposta\+Usuari $>$ enquesta, final int index)
+\begin{DoxyCompactList}\small\item\em Calcula la mitjana d\textquotesingle{}una columna sense tenir en compte els nulls, als que dóna aquest valor mitjà \end{DoxyCompactList}\item 
+abstract Resposta \mbox{\hyperlink{classclasses_1_1pregunta_1_1Pregunta_a693deae211b28d118b102ee4b79783d6}{generar\+Resposta}} ()
+\begin{DoxyCompactList}\small\item\em Genera una resposta del tipus de la pregunta. \end{DoxyCompactList}\item 
+abstract String \mbox{\hyperlink{classclasses_1_1pregunta_1_1Pregunta_a14a20bbf4245ca91bdb90f06e7bbff2f}{get\+Tipus}} ()
+\begin{DoxyCompactList}\small\item\em Obté de quin tipus és la pregunta. \end{DoxyCompactList}\item 
+abstract void \mbox{\hyperlink{classclasses_1_1pregunta_1_1Pregunta_af9e10839ada038f950b109b1032c0ebd}{imprimir}} ()
+\begin{DoxyCompactList}\small\item\em Treu per pantalla la pregunta (i les possibilitats, si en té). \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classclasses_1_1pregunta_1_1Pregunta_a47fb198dbef3c1ee0c01029ac63f4184}{set\+Enunciat}} (String text)
+\begin{DoxyCompactList}\small\item\em Canvia l\textquotesingle{}enunciat que hi havia per un de nou. \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classclasses_1_1pregunta_1_1Pregunta_ac4983356b82a9200b573330dd2150c61}{get\+Enunciat}} ()
+\begin{DoxyCompactList}\small\item\em Obté l\textquotesingle{}enunciat. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classclasses_1_1pregunta_1_1Pregunta_ab64ffee33e66b9933721ba751e8133f3}{set\+Opcional}} (boolean \mbox{\hyperlink{classclasses_1_1pregunta_1_1Pregunta_aae56c23e2aa365f05f95db850fbb53fc}{opcional}})
+\begin{DoxyCompactList}\small\item\em Canvia la opcinalitat de la pregunta. \end{DoxyCompactList}\item 
+boolean \mbox{\hyperlink{classclasses_1_1pregunta_1_1Pregunta_a493082ff997111c2ec8fa8d4d2e1ad1b}{es\+Opcional}} ()
+\begin{DoxyCompactList}\small\item\em Obté si la pregunta és opcional o no. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Atributs Protegits}
+\begin{DoxyCompactItemize}
+\item 
+String \mbox{\hyperlink{classclasses_1_1pregunta_1_1Pregunta_a9935b739dc584caffd31260e83416d15}{enunciat}}
+\item 
+boolean \mbox{\hyperlink{classclasses_1_1pregunta_1_1Pregunta_aae56c23e2aa365f05f95db850fbb53fc}{opcional}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Descripció Detallada}
+Representació abstracta d\textquotesingle{}una pregunta qualsevol. 
+
+\doxysubsection{Documentació de les Funcions Membre}
+\Hypertarget{classclasses_1_1pregunta_1_1Pregunta_a7daeaf366856eeb9562241c86fc8b1af}\label{classclasses_1_1pregunta_1_1Pregunta_a7daeaf366856eeb9562241c86fc8b1af} 
+\index{classes.pregunta.Pregunta@{classes.pregunta.Pregunta}!arreglarOpcionalsNuls@{arreglarOpcionalsNuls}}
+\index{arreglarOpcionalsNuls@{arreglarOpcionalsNuls}!classes.pregunta.Pregunta@{classes.pregunta.Pregunta}}
+\doxysubsubsection{\texorpdfstring{arreglarOpcionalsNuls()}{arreglarOpcionalsNuls()}}
+{\footnotesize\ttfamily abstract void classes.\+pregunta.\+Pregunta.\+arreglar\+Opcionals\+Nuls (\begin{DoxyParamCaption}\item[{Hash\+Map$<$ Persona, Resposta\+Usuari $>$}]{enquesta,  }\item[{final int}]{index }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [abstract]}}
+
+
+
+Calcula la mitjana d\textquotesingle{}una columna sense tenir en compte els nulls, als que dóna aquest valor mitjà 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em enquesta} & Enquesta a arreglar. \\
+\hline
+{\em index} & Índex per determinar la columna a utilitzar.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPostcond}{Postcondició}
+L\textquotesingle{}enquesta no té respostes nules a l\textquotesingle{}índex. Aqueslles que eren nules ara tenen el valor mitjà de les que no ho eren des d\textquotesingle{}un principi. 
+\end{DoxyPostcond}
+
+
+Reimplementat a \mbox{\hyperlink{classclasses_1_1pregunta_1_1PreguntaLliure_a85d3c793fcb0f582d1ad1511880e19a0}{classes.\+pregunta.\+Pregunta\+Lliure}}, \mbox{\hyperlink{classclasses_1_1pregunta_1_1PreguntaMultipleChoice_a5b376629e75e096a3a66f1b9c918ec8e}{classes.\+pregunta.\+Pregunta\+Multiple\+Choice}}, \mbox{\hyperlink{classclasses_1_1pregunta_1_1PreguntaNumerica_adc4ce76f1dd79d5de67accf64ad90e9a}{classes.\+pregunta.\+Pregunta\+Numerica}}, \mbox{\hyperlink{classclasses_1_1pregunta_1_1PreguntaQualitativaNoOrdenada_a2a55f1676fe3ecbd7777e5c882370a1e}{classes.\+pregunta.\+Pregunta\+Qualitativa\+No\+Ordenada}} i \mbox{\hyperlink{classclasses_1_1pregunta_1_1PreguntaQualitativaOrdenada_ac7e5d6bcc9120ac36959d4985c42b926}{classes.\+pregunta.\+Pregunta\+Qualitativa\+Ordenada}}.
+
+\Hypertarget{classclasses_1_1pregunta_1_1Pregunta_a493082ff997111c2ec8fa8d4d2e1ad1b}\label{classclasses_1_1pregunta_1_1Pregunta_a493082ff997111c2ec8fa8d4d2e1ad1b} 
+\index{classes.pregunta.Pregunta@{classes.pregunta.Pregunta}!esOpcional@{esOpcional}}
+\index{esOpcional@{esOpcional}!classes.pregunta.Pregunta@{classes.pregunta.Pregunta}}
+\doxysubsubsection{\texorpdfstring{esOpcional()}{esOpcional()}}
+{\footnotesize\ttfamily boolean classes.\+pregunta.\+Pregunta.\+es\+Opcional (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Obté si la pregunta és opcional o no. 
+
+\begin{DoxyReturn}{Retorna}
+true si la pregunta és opcinal i false si no ho és. 
+\end{DoxyReturn}
+\Hypertarget{classclasses_1_1pregunta_1_1Pregunta_a693deae211b28d118b102ee4b79783d6}\label{classclasses_1_1pregunta_1_1Pregunta_a693deae211b28d118b102ee4b79783d6} 
+\index{classes.pregunta.Pregunta@{classes.pregunta.Pregunta}!generarResposta@{generarResposta}}
+\index{generarResposta@{generarResposta}!classes.pregunta.Pregunta@{classes.pregunta.Pregunta}}
+\doxysubsubsection{\texorpdfstring{generarResposta()}{generarResposta()}}
+{\footnotesize\ttfamily abstract Resposta classes.\+pregunta.\+Pregunta.\+generar\+Resposta (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [abstract]}}
+
+
+
+Genera una resposta del tipus de la pregunta. 
+
+\begin{DoxyReturn}{Retorna}
+Una resposta del tipus de la pregunta. 
+\end{DoxyReturn}
+
+
+Reimplementat a \mbox{\hyperlink{classclasses_1_1pregunta_1_1PreguntaLliure_a506dc6381a8592d71955fa375cfb8d7f}{classes.\+pregunta.\+Pregunta\+Lliure}}, \mbox{\hyperlink{classclasses_1_1pregunta_1_1PreguntaMultipleChoice_a51973dd16598bca9a3d93364add2cf87}{classes.\+pregunta.\+Pregunta\+Multiple\+Choice}}, \mbox{\hyperlink{classclasses_1_1pregunta_1_1PreguntaNumerica_aee725fa4f7ff16d979f29efe8f3b29ab}{classes.\+pregunta.\+Pregunta\+Numerica}}, \mbox{\hyperlink{classclasses_1_1pregunta_1_1PreguntaQualitativaNoOrdenada_a981f3f2b6e2e7eee6439402cc52d6ab3}{classes.\+pregunta.\+Pregunta\+Qualitativa\+No\+Ordenada}} i \mbox{\hyperlink{classclasses_1_1pregunta_1_1PreguntaQualitativaOrdenada_a817503edaf788d959df4ae3b3cadc147}{classes.\+pregunta.\+Pregunta\+Qualitativa\+Ordenada}}.
+
+\Hypertarget{classclasses_1_1pregunta_1_1Pregunta_ac4983356b82a9200b573330dd2150c61}\label{classclasses_1_1pregunta_1_1Pregunta_ac4983356b82a9200b573330dd2150c61} 
+\index{classes.pregunta.Pregunta@{classes.pregunta.Pregunta}!getEnunciat@{getEnunciat}}
+\index{getEnunciat@{getEnunciat}!classes.pregunta.Pregunta@{classes.pregunta.Pregunta}}
+\doxysubsubsection{\texorpdfstring{getEnunciat()}{getEnunciat()}}
+{\footnotesize\ttfamily String classes.\+pregunta.\+Pregunta.\+get\+Enunciat (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Obté l\textquotesingle{}enunciat. 
+
+\begin{DoxyReturn}{Retorna}
+L\textquotesingle{}enunciat de la pregunta. 
+\end{DoxyReturn}
+\Hypertarget{classclasses_1_1pregunta_1_1Pregunta_a14a20bbf4245ca91bdb90f06e7bbff2f}\label{classclasses_1_1pregunta_1_1Pregunta_a14a20bbf4245ca91bdb90f06e7bbff2f} 
+\index{classes.pregunta.Pregunta@{classes.pregunta.Pregunta}!getTipus@{getTipus}}
+\index{getTipus@{getTipus}!classes.pregunta.Pregunta@{classes.pregunta.Pregunta}}
+\doxysubsubsection{\texorpdfstring{getTipus()}{getTipus()}}
+{\footnotesize\ttfamily abstract String classes.\+pregunta.\+Pregunta.\+get\+Tipus (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [abstract]}}
+
+
+
+Obté de quin tipus és la pregunta. 
+
+\begin{DoxyReturn}{Retorna}
+Un String amb el tipus de la pregunta en minúscula. 
+\end{DoxyReturn}
+
+
+Reimplementat a \mbox{\hyperlink{classclasses_1_1pregunta_1_1PreguntaLliure_afbd9af85965ed16daa62326659a40391}{classes.\+pregunta.\+Pregunta\+Lliure}}, \mbox{\hyperlink{classclasses_1_1pregunta_1_1PreguntaMultipleChoice_a377d789795c7518c7fb4a0b764db2a0e}{classes.\+pregunta.\+Pregunta\+Multiple\+Choice}}, \mbox{\hyperlink{classclasses_1_1pregunta_1_1PreguntaNumerica_a21144378a36d0c2a5340c27ee33b78ee}{classes.\+pregunta.\+Pregunta\+Numerica}}, \mbox{\hyperlink{classclasses_1_1pregunta_1_1PreguntaQualitativaNoOrdenada_aeacaa26c44a644a733425a68590a1af2}{classes.\+pregunta.\+Pregunta\+Qualitativa\+No\+Ordenada}} i \mbox{\hyperlink{classclasses_1_1pregunta_1_1PreguntaQualitativaOrdenada_a117edc1dee712fc022a3def090b9d987}{classes.\+pregunta.\+Pregunta\+Qualitativa\+Ordenada}}.
+
+\Hypertarget{classclasses_1_1pregunta_1_1Pregunta_af9e10839ada038f950b109b1032c0ebd}\label{classclasses_1_1pregunta_1_1Pregunta_af9e10839ada038f950b109b1032c0ebd} 
+\index{classes.pregunta.Pregunta@{classes.pregunta.Pregunta}!imprimir@{imprimir}}
+\index{imprimir@{imprimir}!classes.pregunta.Pregunta@{classes.pregunta.Pregunta}}
+\doxysubsubsection{\texorpdfstring{imprimir()}{imprimir()}}
+{\footnotesize\ttfamily abstract void classes.\+pregunta.\+Pregunta.\+imprimir (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [abstract]}}
+
+
+
+Treu per pantalla la pregunta (i les possibilitats, si en té). 
+
+
+
+Reimplementat a \mbox{\hyperlink{classclasses_1_1pregunta_1_1PreguntaLliure_a7e90664bf9fe3f193bd40af1cd98106e}{classes.\+pregunta.\+Pregunta\+Lliure}}, \mbox{\hyperlink{classclasses_1_1pregunta_1_1PreguntaMultipleChoice_a4f620ca9b9eab303e382a10ebcdc4051}{classes.\+pregunta.\+Pregunta\+Multiple\+Choice}}, \mbox{\hyperlink{classclasses_1_1pregunta_1_1PreguntaNumerica_a49fe28b607901f749bf7e7dbff654dca}{classes.\+pregunta.\+Pregunta\+Numerica}}, \mbox{\hyperlink{classclasses_1_1pregunta_1_1PreguntaQualitativaNoOrdenada_a8edb0e387e2e0e8ad6a8f59e7a1536f8}{classes.\+pregunta.\+Pregunta\+Qualitativa\+No\+Ordenada}} i \mbox{\hyperlink{classclasses_1_1pregunta_1_1PreguntaQualitativaOrdenada_a544d1f2220d9c19bb01fc286fc7c796f}{classes.\+pregunta.\+Pregunta\+Qualitativa\+Ordenada}}.
+
+\Hypertarget{classclasses_1_1pregunta_1_1Pregunta_a190860eaf033dedbc6b78f624d107101}\label{classclasses_1_1pregunta_1_1Pregunta_a190860eaf033dedbc6b78f624d107101} 
+\index{classes.pregunta.Pregunta@{classes.pregunta.Pregunta}!mitjana@{mitjana}}
+\index{mitjana@{mitjana}!classes.pregunta.Pregunta@{classes.pregunta.Pregunta}}
+\doxysubsubsection{\texorpdfstring{mitjana()}{mitjana()}}
+{\footnotesize\ttfamily abstract Resposta classes.\+pregunta.\+Pregunta.\+mitjana (\begin{DoxyParamCaption}\item[{Array\+List$<$ Resposta\+Usuari $>$}]{punts,  }\item[{final int}]{index }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [abstract]}}
+
+
+
+Calcula la mitjana d\textquotesingle{}una columna (equivalent a un tipus de resposta) 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em punts} & Els punts d\textquotesingle{}un cluster. \\
+\hline
+{\em index} & Índex per determinar la columna a utilitzar.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Una resposta amb la mitjana de les respostes a l\textquotesingle{}índex donat 
+\end{DoxyReturn}
+
+
+Reimplementat a \mbox{\hyperlink{classclasses_1_1pregunta_1_1PreguntaLliure_a786e15dd4d3504362bed43785b720b19}{classes.\+pregunta.\+Pregunta\+Lliure}}, \mbox{\hyperlink{classclasses_1_1pregunta_1_1PreguntaMultipleChoice_af2fb82cbfa30d8f75d239d29ebc3cde2}{classes.\+pregunta.\+Pregunta\+Multiple\+Choice}}, \mbox{\hyperlink{classclasses_1_1pregunta_1_1PreguntaNumerica_a6ae2de17741a51949004f3eee230f023}{classes.\+pregunta.\+Pregunta\+Numerica}}, \mbox{\hyperlink{classclasses_1_1pregunta_1_1PreguntaQualitativaNoOrdenada_a044f33b7c58da4760870c299dfd01a71}{classes.\+pregunta.\+Pregunta\+Qualitativa\+No\+Ordenada}} i \mbox{\hyperlink{classclasses_1_1pregunta_1_1PreguntaQualitativaOrdenada_a8c555cc6ad57abf4a21127887db1761d}{classes.\+pregunta.\+Pregunta\+Qualitativa\+Ordenada}}.
+
+\Hypertarget{classclasses_1_1pregunta_1_1Pregunta_a47fb198dbef3c1ee0c01029ac63f4184}\label{classclasses_1_1pregunta_1_1Pregunta_a47fb198dbef3c1ee0c01029ac63f4184} 
+\index{classes.pregunta.Pregunta@{classes.pregunta.Pregunta}!setEnunciat@{setEnunciat}}
+\index{setEnunciat@{setEnunciat}!classes.pregunta.Pregunta@{classes.pregunta.Pregunta}}
+\doxysubsubsection{\texorpdfstring{setEnunciat()}{setEnunciat()}}
+{\footnotesize\ttfamily void classes.\+pregunta.\+Pregunta.\+set\+Enunciat (\begin{DoxyParamCaption}\item[{String}]{text }\end{DoxyParamCaption})}
+
+
+
+Canvia l\textquotesingle{}enunciat que hi havia per un de nou. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em text} & Nou enunciat\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPostcond}{Postcondició}
+L\textquotesingle{}enunciat ara és el del text proporcionat. 
+\end{DoxyPostcond}
+\Hypertarget{classclasses_1_1pregunta_1_1Pregunta_ab64ffee33e66b9933721ba751e8133f3}\label{classclasses_1_1pregunta_1_1Pregunta_ab64ffee33e66b9933721ba751e8133f3} 
+\index{classes.pregunta.Pregunta@{classes.pregunta.Pregunta}!setOpcional@{setOpcional}}
+\index{setOpcional@{setOpcional}!classes.pregunta.Pregunta@{classes.pregunta.Pregunta}}
+\doxysubsubsection{\texorpdfstring{setOpcional()}{setOpcional()}}
+{\footnotesize\ttfamily void classes.\+pregunta.\+Pregunta.\+set\+Opcional (\begin{DoxyParamCaption}\item[{boolean}]{opcional }\end{DoxyParamCaption})}
+
+
+
+Canvia la opcinalitat de la pregunta. 
+
+
+\begin{DoxyParams}{Paràmetres}
+{\em opcional} & Booleà per saber si la pregunta és opcional o no.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPostcond}{Postcondició}
+opcional té el valor proporiconat. 
+\end{DoxyPostcond}
+
+
+\doxysubsection{Documentació de les Dades Membre}
+\Hypertarget{classclasses_1_1pregunta_1_1Pregunta_a9935b739dc584caffd31260e83416d15}\label{classclasses_1_1pregunta_1_1Pregunta_a9935b739dc584caffd31260e83416d15} 
+\index{classes.pregunta.Pregunta@{classes.pregunta.Pregunta}!enunciat@{enunciat}}
+\index{enunciat@{enunciat}!classes.pregunta.Pregunta@{classes.pregunta.Pregunta}}
+\doxysubsubsection{\texorpdfstring{enunciat}{enunciat}}
+{\footnotesize\ttfamily String classes.\+pregunta.\+Pregunta.\+enunciat\hspace{0.3cm}{\ttfamily [protected]}}
+
+Enunciat de la pregunta \Hypertarget{classclasses_1_1pregunta_1_1Pregunta_aae56c23e2aa365f05f95db850fbb53fc}\label{classclasses_1_1pregunta_1_1Pregunta_aae56c23e2aa365f05f95db850fbb53fc} 
+\index{classes.pregunta.Pregunta@{classes.pregunta.Pregunta}!opcional@{opcional}}
+\index{opcional@{opcional}!classes.pregunta.Pregunta@{classes.pregunta.Pregunta}}
+\doxysubsubsection{\texorpdfstring{opcional}{opcional}}
+{\footnotesize\ttfamily boolean classes.\+pregunta.\+Pregunta.\+opcional\hspace{0.3cm}{\ttfamily [protected]}}
+
+Booleà per saber si és opcinal 
+
+La documentació d\textquotesingle{}aquesta classe es va generar a partir del següent fitxer\+:\begin{DoxyCompactItemize}
+\item 
+main/classes/pregunta/\mbox{\hyperlink{Pregunta_8java}{Pregunta.\+java}}\end{DoxyCompactItemize}

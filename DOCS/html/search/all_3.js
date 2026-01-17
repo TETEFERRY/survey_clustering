@@ -1,0 +1,5 @@
+var searchData=
+[
+  ['dataset_0',['dataset',['../classcontroladors_1_1_cluster_analyzer_ctrl.html#a001aa93a5826738192d67cb9ac697bcf',1,'controladors::ClusterAnalyzerCtrl']]],
+  ['distancia_1',['distancia',['../classclasses_1_1resposta_1_1_resposta.html#a2d94218dd07464674153140c15109d49',1,'classes.resposta.Resposta.distancia()'],['../classclasses_1_1resposta_1_1_resposta_lliure.html#a337de90def96880458e215a7baa3c98a',1,'classes.resposta.RespostaLliure.distancia()'],['../classclasses_1_1resposta_1_1_resposta_multiple_choice.html#a30b4c388ec0af75af50f47cb4e5b6118',1,'classes.resposta.RespostaMultipleChoice.distancia()'],['../classclasses_1_1resposta_1_1_resposta_numerica.html#a3b94f98ea5ddf6cce1d7804c6593dfa8',1,'classes.resposta.RespostaNumerica.distancia()'],['../classclasses_1_1resposta_1_1_resposta_qualitativa_no_ordenada.html#ae32f6056ca82b50cc44a21fdb03585b2',1,'classes.resposta.RespostaQualitativaNoOrdenada.distancia()'],['../classclasses_1_1resposta_1_1_resposta_qualitativa_ordenada.html#aa3c665f4c8fde9eaa20620e2a91569e2',1,'classes.resposta.RespostaQualitativaOrdenada.distancia()']]]
+];

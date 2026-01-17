@@ -1,0 +1,7 @@
+<map id="algoritme.Algoritmo" name="algoritme.Algoritmo">
+<area shape="rect" id="Node000001" title="Contracte per a algoritmes de clustering." alt="" coords="90,5,223,32"/>
+<area shape="rect" id="Node000002" href="$classalgoritme_1_1_k_means.html" title="Implementació de K&#45;means amb multi&#45;start per a objectes de tipus RespostaUsuari." alt="" coords="5,80,132,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="132,42,85,82,82,77,127,43"/>
+<area shape="rect" id="Node000003" href="$classalgoritme_1_1_k_means_plus_plus.html" title="Implementació de K&#45;means++ millorat amb multi&#45;start i gestió intel·ligent." alt="" coords="155,80,334,107"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="184,40,232,80,227,80,183,45"/>
+</map>

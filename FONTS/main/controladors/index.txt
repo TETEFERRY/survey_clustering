@@ -1,0 +1,56 @@
+================================================================================
+DIRECTORI CONTROLADORS
+================================================================================
+
+Aquest directori conte els controladors que gestionen la logica de les
+diferents capes del projecte.
+
+FITXERS:
+
+  ControladorDomini.java
+    Controlador principal de la capa de domini.
+    
+    Responsabilitats:
+    - Gestio d'enquestes (crear, importar, exportar, eliminar)
+    - Gestio de respostes d'usuaris
+    - Gestio d'usuaris i autenticacio
+    - Coordinacio amb el controlador de persistencia
+    - Interficie entre presentacio i domini
+    
+    Metodes principals:
+    - crearEnquesta(), importarEnquesta(), exportarEnquesta()
+    - importarRespostes(), exportarRespostes()
+    - registrarUsuari(), autenticarUsuari()
+    - consultarEnquestesPerAnalisi(), analitzarEnquesta()
+
+  ControladorPersistencia.java
+    Controlador de la capa de persistencia.
+    
+    Responsabilitats:
+    - Gestio de lectura/escriptura de fitxers CSV
+    - Coordinacio amb la classe Persistencia
+    - Conversio entre objectes del domini i format CSV
+
+  ControladorPresentacio.java
+    Controlador de la capa de presentacio.
+    
+    Responsabilitats:
+    - Interficie entre les vistes JavaFX i el domini
+    - Gestio de sessions d'usuari
+    - Coordinacio de les accions de la interficie grafica
+
+  ClusterAnalyzerCtrl.java
+    Controlador dels algoritmes de clustering.
+    
+    Responsabilitats:
+    - Execucio dels algoritmes K-Means i K-Means++
+    - Calcul del K optim (metode del colze, silhouette)
+    - Normalitzacio de dades per clustering
+    - Generacio de perfils agrupats
+    - Analisi i presentacio de resultats
+
+ARQUITECTURA:
+  El projecte segueix una arquitectura en 3 capes:
+  Presentacio -> Controladors -> Domini -> Persistencia
+
+================================================================================
